@@ -1,0 +1,7923 @@
+/* ===== blok style ===== */
+    html,
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, sans-serif;
+      background: #f8f8fe
+    }
+
+    /* ===== HALAMAN 1: LOGIN (gaya asli) ===== */
+    #v-login {
+      --bg: #f6f6ff;
+      --card: #fff;
+      --tint: #eceefd;
+      --ink: #141a33;
+      --mut: #5b6280;
+      --pri: #2563eb;
+      --dpri: #0b4fcf;
+      --teal: #0b6b57;
+      --mint: #7df0d6;
+      --red: #b91c1c;
+      --pink: #fee2e2;
+      --amb: #fde8c8;
+      --line: #e3e5f3
+    }
+
+    #v-login * {
+      box-sizing: border-box;
+      margin: 0
+    }
+
+    #v-login {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 14px
+    }
+
+    #v-login h1 {
+      font-size: 28px;
+      font-weight: 700
+    }
+
+    #v-login h2 {
+      font-size: 17px;
+      font-weight: 700
+    }
+
+    #v-login h3 {
+      font-size: 15px;
+      font-weight: 700
+    }
+
+    #v-login small,
+    #v-login .s {
+      font-size: 12px;
+      color: var(--mut)
+    }
+
+    #v-login button {
+      font: inherit;
+      cursor: pointer;
+      border: 0;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-weight: 600;
+      background: var(--tint);
+      color: var(--ink)
+    }
+
+    #v-login .bp {
+      background: var(--pri);
+      color: #fff
+    }
+
+    #v-login .bg {
+      background: var(--teal);
+      color: #fff
+    }
+
+    #v-login .bd {
+      background: var(--red);
+      color: #fff
+    }
+
+    #v-login input,
+    #v-login select,
+    #v-login textarea {
+      font: inherit;
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #fff
+    }
+
+    #v-login label {
+      display: block;
+      font-weight: 600;
+      margin: 12px 0 6px
+    }
+
+    #v-login .c {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 2px 10px #2a2f7a14
+    }
+
+    #v-login .g {
+      display: grid;
+      gap: 16px
+    }
+
+    #v-login .g2 {
+      grid-template-columns: 1fr 1fr
+    }
+
+    #v-login .g3 {
+      grid-template-columns: repeat(3, 1fr)
+    }
+
+    #v-login .g4 {
+      grid-template-columns: repeat(4, 1fr)
+    }
+
+    #v-login .r {
+      display: flex;
+      align-items: center;
+      gap: 10px
+    }
+
+    #v-login .sb {
+      justify-content: space-between
+    }
+
+    #v-login .w {
+      flex-wrap: wrap
+    }
+
+    #v-login .b {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 99px;
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--tint)
+    }
+
+    #v-login .bm {
+      background: var(--mint);
+      color: var(--teal)
+    }
+
+    #v-login .br {
+      background: var(--pink);
+      color: var(--red)
+    }
+
+    #v-login .ba {
+      background: var(--amb);
+      color: #8a4b00
+    }
+
+    #v-login .bb {
+      background: var(--pri);
+      color: #fff
+    }
+
+    #v-login .in {
+      background: var(--tint);
+      border-radius: 12px;
+      padding: 12px;
+      margin-top: 10px
+    }
+
+    #v-login .big {
+      font-size: 26px;
+      font-weight: 800
+    }
+
+    #v-login .gr {
+      color: var(--teal)
+    }
+
+    #v-login .rd {
+      color: var(--red)
+    }
+
+    #v-login hr {
+      border: 0;
+      border-top: 1px solid var(--line);
+      margin: 12px 0
+    }
+
+    #v-login #login {
+      min-height: 111.11vh;
+      display: flex;
+      flex-direction: column
+    }
+
+    #v-login .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 24px;
+      background: #fff;
+      box-shadow: 0 1px 6px #2a2f7a14;
+      gap: 12px;
+      flex-wrap: wrap
+    }
+
+    #v-login .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800
+    }
+
+    #v-login .lg {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--pri);
+      color: #fff;
+      display: grid;
+      place-items: center
+    }
+
+    #v-login .lw {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 28px;
+      padding: 48px 40px;
+      max-width: 1200px;
+      margin: auto;
+      width: 100%
+    }
+
+    #v-login #app {
+      display: none
+    }
+
+    #v-login .shell {
+      display: flex;
+      min-height: calc(111.11vh - 64px)
+    }
+
+    #v-login aside {
+      width: 250px;
+      background: #fff;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      flex-shrink: 0
+    }
+
+    #v-login .nv {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 11px 12px;
+      border-radius: 10px;
+      color: var(--mut);
+      font-weight: 500;
+      cursor: pointer
+    }
+
+    #v-login .nv.on {
+      background: var(--pri);
+      color: #fff
+    }
+
+    #v-login .nv .b {
+      font-size: 10px
+    }
+
+    #v-login .lo {
+      margin-top: auto;
+      background: var(--pink);
+      color: var(--red);
+      text-align: center;
+      width: 100%
+    }
+
+    #v-login main {
+      flex: 1;
+      padding: 22px 26px;
+      min-width: 0
+    }
+
+    #v-login .pg {
+      display: none
+    }
+
+    #v-login .pg.on {
+      display: block
+    }
+
+    #v-login .pg>*+* {
+      margin-top: 16px
+    }
+
+    #v-login table {
+      width: 100%;
+      border-collapse: collapse
+    }
+
+    #v-login th {
+      text-align: left;
+      font-size: 11px;
+      color: var(--mut);
+      padding: 10px;
+      background: var(--tint)
+    }
+
+    #v-login td {
+      padding: 12px 10px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top
+    }
+
+    #v-login .up {
+      border: 2px dashed var(--line);
+      border-radius: 14px;
+      padding: 22px;
+      text-align: center;
+      background: #fff
+    }
+
+    #v-login .bar {
+      height: 8px;
+      background: var(--tint);
+      border-radius: 9px;
+      overflow: hidden
+    }
+
+    #v-login .bar i {
+      display: block;
+      height: 100%;
+      background: var(--pri)
+    }
+
+    #v-login .day {
+      min-width: 150px;
+      flex: 1;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px
+    }
+
+    #v-login .day.on {
+      border: 2px solid var(--pri);
+      background: #f3f6ff
+    }
+
+    #v-login .tg {
+      display: inline-block;
+      background: var(--tint);
+      padding: 5px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      margin: 3px 3px 0 0
+    }
+
+    #v-login .sw {
+      width: 42px;
+      height: 24px;
+      border-radius: 99px;
+      background: var(--teal);
+      position: relative;
+      display: inline-block
+    }
+
+    #v-login .sw:after {
+      content: "";
+      position: absolute;
+      right: 3px;
+      top: 3px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #fff
+    }
+
+    #v-login .md {
+      position: fixed;
+      inset: 0;
+      background: #141a3380;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 9
+    }
+
+    #v-login .md.on {
+      display: flex
+    }
+
+    #v-login .md>div {
+      background: #fff;
+      border-radius: 20px;
+      padding: 24px;
+      max-width: 600px;
+      width: 100%;
+      max-height: 102.22vh;
+      overflow: auto
+    }
+
+    @media(max-width:900px) {
+
+      #v-login .lw,
+      #v-login .g2,
+      #v-login .g3,
+      #v-login .g4 {
+        grid-template-columns: 1fr
+      }
+
+      #v-login .shell {
+        flex-direction: column
+      }
+
+      #v-login aside {
+        width: 100%;
+        flex-direction: row;
+        overflow-x: auto
+      }
+
+      #v-login .nv {
+        white-space: nowrap
+      }
+
+      #v-login .lo {
+        margin: 0;
+        width: auto
+      }
+
+      #v-login main {
+        padding: 16px
+      }
+
+      #v-login .lw {
+        padding: 20px
+      }
+    }
+
+    #v-login .sw.off {
+      background: var(--line)
+    }
+
+    #v-login .sw.off:after {
+      right: auto;
+      left: 3px
+    }
+
+    #v-login .rowb {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+      align-items: center
+    }
+
+    #v-login button:disabled {
+      opacity: .5;
+      cursor: not-allowed
+    }
+
+    @media print {
+
+      #v-login aside,
+      #v-login .top,
+      #v-login .rowb,
+      #v-login button {
+        display: none !important
+      }
+
+      #v-login .pg {
+        display: none !important
+      }
+
+      #v-login #p-riwayat {
+        display: block !important
+      }
+    }
+
+    #v-login {
+      min-height: 111.11vh
+    }
+
+    /* ===== HALAMAN 2: DASHBOARD ===== */
+    #v-dash * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    #v-dash {
+      --ink: #111827;
+      --muted: #4b5563;
+      --blue: #1d4ed8;
+      --green: #047857;
+      --red: #b91c1c;
+      --bg: #f8f8fe
+    }
+
+    #v-dash {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 13px
+    }
+
+    #v-dash svg {
+      flex-shrink: 0;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    #v-dash a {
+      text-decoration: none;
+      color: inherit
+    }
+
+    #v-dash button {
+      font: inherit;
+      cursor: pointer;
+      border: 0
+    }
+
+    #v-dash header {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      padding: 10px 20px 10px 26px;
+      background: #fbfbff;
+      border-bottom: 1px solid #eef0f6;
+      height: 66px
+    }
+
+    #v-dash .logo {
+      display: flex;
+      align-items: center;
+      gap: 5px
+    }
+
+    #v-dash .logo i {
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+      background: #2563eb;
+      display: grid;
+      place-items: center;
+      color: #fff
+    }
+
+    #v-dash .logo b {
+      display: block;
+      font-size: 13px;
+      line-height: 1
+    }
+
+    #v-dash .logo b span {
+      color: #2563eb
+    }
+
+    #v-dash .logo small {
+      display: block;
+      font-size: 5px;
+      letter-spacing: .1em;
+      color: var(--muted);
+      margin-top: 2px
+    }
+
+    #v-dash .ttl strong {
+      display: block;
+      font-size: 16px;
+      font-weight: 500
+    }
+
+    #v-dash .ttl span {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      color: var(--muted);
+      max-width: 80px;
+      line-height: 1.3
+    }
+
+    #v-dash .status {
+      margin-left: 60px;
+      background: #eef2f7;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 8px
+    }
+
+    #v-dash .status:before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #047857
+    }
+
+    #v-dash .status b {
+      color: var(--green);
+      font-weight: 600
+    }
+
+    #v-dash .sop {
+      background: #e0e7fb;
+      color: var(--blue);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 11px 14px;
+      border-radius: 8px;
+      display: flex;
+      gap: 8px;
+      align-items: center
+    }
+
+    #v-dash .bell {
+      position: relative;
+      margin-left: 4px;
+      color: #374151;
+      display: grid
+    }
+
+    #v-dash .bell:after {
+      content: "";
+      position: absolute;
+      top: -2px;
+      right: -2px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #dc2626
+    }
+
+    #v-dash .me {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: right
+    }
+
+    #v-dash .me b {
+      display: block;
+      font-size: 13px;
+      font-weight: 500
+    }
+
+    #v-dash .me small {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: .03em;
+      color: var(--muted)
+    }
+
+    #v-dash .me i {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #1d4ed8;
+      color: #fff;
+      display: grid;
+      place-items: center
+    }
+
+    #v-dash .wrap {
+      display: grid;
+      grid-template-columns: 288px 1fr;
+      min-height: calc(111.11vh - 66px)
+    }
+
+    #v-dash aside {
+      background: #fff;
+      padding: 24px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 2px 0 8px rgba(0, 0, 0, .03)
+    }
+
+    #v-dash .nav {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1
+    }
+
+    #v-dash .nav a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 8px;
+      font-size: 15px;
+      color: #1f2937;
+      border-radius: 8px;
+      line-height: 1.45
+    }
+
+    #v-dash .nav a svg {
+      color: #374151
+    }
+
+    #v-dash .nav a.on {
+      background: #2563eb;
+      color: #fff;
+      font-size: 17px;
+      font-weight: 500;
+      padding: 14px 16px;
+      gap: 12px;
+      line-height: 1.4
+    }
+
+    #v-dash .nav a.on svg {
+      color: #fff
+    }
+
+    #v-dash .pill {
+      margin-left: auto;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      white-space: nowrap
+    }
+
+    #v-dash .p1 {
+      background: #e0e4fa;
+      color: #1e3a8a
+    }
+
+    #v-dash .p2 {
+      background: #99f6e4;
+      color: #065f46
+    }
+
+    #v-dash .p3 {
+      background: #fecaca;
+      color: #991b1b
+    }
+
+    #v-dash .logout {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      background: #fee2e2;
+      color: var(--red);
+      font-weight: 500;
+      font-size: 13px;
+      padding: 13px;
+      border-radius: 6px
+    }
+
+    #v-dash section.main {
+      padding: 0 24px 40px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px
+    }
+
+    #v-dash .card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 1px 8px rgba(17, 24, 39, .05)
+    }
+
+    #v-dash .prof {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      border-radius: 0 0 14px 14px
+    }
+
+    #v-dash .av {
+      position: relative;
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      background: #cbd5e1;
+      display: grid;
+      place-items: center;
+      font-weight: 600;
+      color: #475569
+    }
+
+    #v-dash .av:after {
+      content: "";
+      position: absolute;
+      right: -4px;
+      bottom: -4px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #047857;
+      border: 2px solid #fff
+    }
+
+    #v-dash .prof h2 {
+      font-size: 17px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 8px
+    }
+
+    #v-dash .chip {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--green);
+      background: #d1fae5;
+      padding: 2px 8px;
+      border-radius: 999px
+    }
+
+    #v-dash .prof p {
+      font-size: 12px;
+      color: #374151;
+      margin-top: 4px
+    }
+
+    #v-dash .prof p b {
+      color: var(--green);
+      font-weight: 600
+    }
+
+    #v-dash .kpis {
+      margin-left: auto;
+      display: flex;
+      gap: 12px
+    }
+
+    #v-dash .kpi {
+      background: #f1f2fb;
+      border-radius: 8px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 116px;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 500
+    }
+
+    #v-dash .kpi b {
+      display: block;
+      font-size: 13px;
+      color: var(--ink);
+      font-weight: 500
+    }
+
+    #v-dash .cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      align-items: start
+    }
+
+    #v-dash .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px
+    }
+
+    #v-dash .hd {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px
+    }
+
+    #v-dash .hd h3 {
+      font-size: 17px;
+      font-weight: 500
+    }
+
+    #v-dash .hd>svg {
+      color: #1d4ed8
+    }
+
+    #v-dash .tag {
+      margin-left: auto;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap
+    }
+
+    #v-dash .amber {
+      background: #fde7c8;
+      color: #9a3412
+    }
+
+    #v-dash .rose {
+      background: #fee2e2;
+      color: #b91c1c
+    }
+
+    #v-dash .box {
+      background: #f4f5fc;
+      border-radius: 10px;
+      padding: 14px
+    }
+
+    #v-dash .ord {
+      display: inline-block;
+      background: #1d4ed8;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 3px
+    }
+
+    #v-dash .r {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      align-items: flex-start
+    }
+
+    #v-dash .chat {
+      background: #fff;
+      padding: 7px 12px;
+      border-radius: 8px;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      font-size: 13px
+    }
+
+    #v-dash .box h4 {
+      font-size: 13px;
+      font-weight: 500;
+      margin: 6px 0 2px;
+      line-height: 1.4
+    }
+
+    #v-dash .box .m {
+      font-size: 12px;
+      color: #374151;
+      line-height: 1.5
+    }
+
+    #v-dash .box .m b {
+      color: var(--green);
+      font-weight: 600
+    }
+
+    #v-dash .files {
+      background: #fff;
+      border-radius: 8px;
+      padding: 8px 10px;
+      margin: 12px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: #1f2937
+    }
+
+    #v-dash .files span {
+      flex: 1;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: clip
+    }
+
+    #v-dash .dl {
+      background: #dbe4fb;
+      color: var(--blue);
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 5px;
+      display: flex;
+      gap: 5px;
+      align-items: center;
+      white-space: nowrap
+    }
+
+    #v-dash .st {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+      letter-spacing: .04em
+    }
+
+    #v-dash .st div {
+      flex: 1;
+      background: #fff;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-weight: 400;
+      letter-spacing: 0;
+      color: #1f2937;
+      line-height: 1.2
+    }
+
+    #v-dash .btn {
+      background: #0a47b8;
+      color: #fff;
+      font-size: 13px;
+      padding: 10px 14px;
+      border-radius: 6px;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      white-space: nowrap
+    }
+
+    #v-dash .btn.g {
+      background: #065f46;
+      padding: 10px 12px;
+      font-weight: 500
+    }
+
+    #v-dash .rev .id {
+      color: var(--red);
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.4
+    }
+
+    #v-dash .rev .who {
+      font-size: 13px;
+      font-weight: 500;
+      color: #374151;
+      line-height: 1.4;
+      max-width: 260px
+    }
+
+    #v-dash .rev i {
+      display: block;
+      font-size: 12px;
+      color: #4b5563;
+      margin: 10px 0 18px
+    }
+
+    #v-dash .rev .ft {
+      display: flex;
+      justify-content: space-between;
+      align-items: center
+    }
+
+    #v-dash .rev .ft a {
+      color: var(--blue);
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      font-weight: 500
+    }
+
+    #v-dash .all {
+      margin-left: auto;
+      color: #1d4ed8;
+      font-size: 12px;
+      font-weight: 500;
+      display: flex;
+      align-items: center
+    }
+
+    #v-dash .hist {
+      display: flex;
+      flex-direction: column
+    }
+
+    #v-dash .h {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0;
+      border-top: 1px solid #eef0f6
+    }
+
+    #v-dash .h:first-child {
+      border-top: 0
+    }
+
+    #v-dash .h b {
+      font-weight: 500;
+      font-size: 13px;
+      display: block
+    }
+
+    #v-dash .h small {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--muted);
+      letter-spacing: .02em
+    }
+
+    #v-dash .h .rt {
+      text-align: right;
+      color: var(--green);
+      font-weight: 600;
+      font-size: 13px;
+      white-space: nowrap
+    }
+
+    #v-dash .h .rt span {
+      display: block;
+      margin-top: 6px
+    }
+
+    @media(max-width:1100px) {
+      #v-dash .cols {
+        grid-template-columns: 1fr
+      }
+
+      #v-dash .prof {
+        flex-wrap: wrap
+      }
+
+      #v-dash .kpis {
+        margin-left: 0
+      }
+
+      #v-dash .status,
+      #v-dash .sop {
+        display: none
+      }
+    }
+
+    @media(max-width:760px) {
+      #v-dash .wrap {
+        grid-template-columns: 1fr
+      }
+
+      #v-dash aside {
+        display: none
+      }
+
+      #v-dash .me div {
+        display: none
+      }
+
+      #v-dash section.main {
+        padding: 12px
+      }
+
+      #v-dash .ttl {
+        display: none
+      }
+    }
+
+    /* ===== HALAMAN 3: BURSA TUGAS MASUK ===== */
+    #v-dash [hidden] {
+      display: none !important
+    }
+
+    #v-dash .nav a.first {
+      font-size: 17px;
+      font-weight: 500;
+      padding: 14px 16px;
+      gap: 12px
+    }
+
+    #v-dash .pb {
+      padding-top: 24px
+    }
+
+    #v-dash .bh {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      flex-wrap: wrap
+    }
+
+    #v-dash .bh h1 {
+      font-size: 24px;
+      font-weight: 500;
+      margin-bottom: 8px
+    }
+
+    #v-dash .bh .chip2 {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #a7f3e0;
+      color: #065f46;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px
+    }
+
+    #v-dash .bh .chip2:before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #047857
+    }
+
+    #v-dash .bh p {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+      margin-top: 8px;
+      max-width: 270px
+    }
+
+    #v-dash .ctl {
+      display: flex;
+      gap: 22px;
+      align-items: center;
+      margin-top: 34px
+    }
+
+    #v-dash .ctl>div {
+      background: #eef0fb;
+      border-radius: 8px;
+      padding: 9px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px
+    }
+
+    #v-dash .ctl .ar {
+      background: #e0e4fa;
+      font-weight: 600
+    }
+
+    #v-dash .tg {
+      width: 32px;
+      height: 18px;
+      border-radius: 999px;
+      background: #1d4ed8;
+      position: relative
+    }
+
+    #v-dash .tg:after {
+      content: "";
+      position: absolute;
+      right: 2px;
+      top: 2px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #fff
+    }
+
+    #v-dash .stats3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px
+    }
+
+    #v-dash .sc {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 16px
+    }
+
+    #v-dash .sc small {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .05em;
+      color: var(--muted);
+      margin-bottom: 4px
+    }
+
+    #v-dash .sc strong {
+      font-size: 28px;
+      font-weight: 600
+    }
+
+    #v-dash .sc strong span {
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--muted);
+      margin-left: 2px
+    }
+
+    #v-dash .ic {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: #e0e4fa;
+      display: grid;
+      place-items: center;
+      color: #1d4ed8
+    }
+
+    #v-dash .ic.t {
+      background: #6ee7d0;
+      color: #065f46
+    }
+
+    #v-dash .tasks {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px
+    }
+
+    #v-dash .tk {
+      padding: 24px 24px 20px;
+      display: flex;
+      flex-direction: column
+    }
+
+    #v-dash .tags {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+      flex-wrap: wrap
+    }
+
+    #v-dash .tags span {
+      font-size: 12px;
+      font-weight: 700;
+      background: #eef0fb;
+      padding: 3px 10px;
+      border-radius: 999px
+    }
+
+    #v-dash .tags .c {
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      color: #1e3a8a;
+      background: #dbe4fb
+    }
+
+    #v-dash .tags .c:before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor
+    }
+
+    #v-dash .tags .c.g {
+      background: #a7f3e0;
+      color: #065f46
+    }
+
+    #v-dash .tags .c.o {
+      background: #fde7c8;
+      color: #7c2d12
+    }
+
+    #v-dash .tk h4 {
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.4;
+      margin-bottom: 6px
+    }
+
+    #v-dash .tk .sb {
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      margin-bottom: 16px
+    }
+
+    #v-dash .ib {
+      background: #f1f2fb;
+      border-radius: 8px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 13px;
+      margin-bottom: auto;
+      min-height: 122px
+    }
+
+    #v-dash .ib>div {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      color: #374151
+    }
+
+    #v-dash .ib .hn {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--green)
+    }
+
+    #v-dash .ib .dl2 {
+      font-weight: 600;
+      display: flex;
+      gap: 5px;
+      align-items: center
+    }
+
+    #v-dash .ib .rd {
+      color: #b91c1c
+    }
+
+    #v-dash .fl {
+      font-size: 11px;
+      font-weight: 700;
+      color: #1e40af;
+      background: #dbe4fb;
+      padding: 4px 8px;
+      border-radius: 4px;
+      max-width: 150px;
+      line-height: 1.3
+    }
+
+    #v-dash .acts {
+      display: flex;
+      gap: 8px;
+      margin-top: 36px
+    }
+
+    #v-dash .acts a {
+      flex: 1;
+      text-align: center;
+      font-size: 13px;
+      padding: 12px 8px;
+      border-radius: 8px;
+      background: #e0e4fa;
+      color: #1f2937;
+      font-weight: 500;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px
+    }
+
+    #v-dash .acts a.k {
+      flex: 0 0 80px;
+      background: #2563eb;
+      color: #fff;
+      font-weight: 600
+    }
+
+    #v-dash .quota {
+      background: #eef0fb;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px
+    }
+
+    #v-dash .quota h5 {
+      font-size: 17px;
+      font-weight: 500
+    }
+
+    #v-dash .quota p {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px
+    }
+
+    #v-dash .quota .sl {
+      margin-left: auto;
+      color: var(--green);
+      font-weight: 600;
+      font-size: 13px
+    }
+
+    @media(max-width:1100px) {
+
+      #v-dash .tasks,
+      #v-dash .stats3 {
+        grid-template-columns: 1fr
+      }
+
+      #v-dash .ctl {
+        margin-top: 8px
+      }
+    }
+
+    /* ===== HALAMAN 4: TUGAS SEDANG DIKERJAKAN ===== */
+    #v-dash .eb {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      color: #1d4ed8;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 6px
+    }
+
+    #v-dash .eb i {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #cbd5e1
+    }
+
+    #v-dash .eb span {
+      color: #4b5563
+    }
+
+    #v-dash .ah {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    #v-dash .ah h1 {
+      font-size: 34px;
+      font-weight: 500;
+      letter-spacing: -.01em;
+      margin-bottom: 10px
+    }
+
+    #v-dash .mini {
+      display: flex;
+      gap: 12px
+    }
+
+    #v-dash .mini .card {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      font-size: 11px;
+      color: #374151;
+      font-weight: 600
+    }
+
+    #v-dash .mini b {
+      display: block;
+      font-size: 17px;
+      font-weight: 500;
+      color: var(--ink)
+    }
+
+    #v-dash .mini .iso b {
+      font-size: 20px;
+      color: var(--green);
+      line-height: 1.2
+    }
+
+    #v-dash .mini .ic {
+      width: 32px;
+      height: 32px
+    }
+
+    #v-dash .oc {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 26px 24px
+    }
+
+    #v-dash .bd {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 6px;
+      background: #e0e4fa;
+      display: flex;
+      gap: 5px;
+      align-items: center;
+      white-space: nowrap
+    }
+
+    #v-dash .bd.r {
+      background: #fee2e2;
+      color: #b91c1c
+    }
+
+    #v-dash .oid {
+      font-size: 19px;
+      color: #1d4ed8;
+      font-weight: 500
+    }
+
+    #v-dash .oid small {
+      font-size: 12px;
+      color: #374151;
+      font-weight: 500;
+      margin-left: 8px
+    }
+
+    #v-dash .oc h2,
+    #v-dash .big h2 {
+      font-size: 21px;
+      font-weight: 500;
+      line-height: 1.35;
+      margin-top: 4px;
+      max-width: 380px
+    }
+
+    #v-dash .oc .rt2 {
+      margin-left: auto;
+      text-align: right;
+      font-size: 12px
+    }
+
+    #v-dash .oc .rt2 b {
+      color: var(--green);
+      font-weight: 600;
+      display: block;
+      margin: 4px 0 14px
+    }
+
+    #v-dash .oc .qb {
+      display: inline-block;
+      background: #e0e4fa;
+      color: #1d4ed8;
+      font-size: 15px;
+      font-weight: 500;
+      padding: 10px 16px;
+      border-radius: 8px
+    }
+
+    #v-dash .big {
+      padding: 0;
+      overflow: hidden;
+      position: relative;
+      background: #fff
+    }
+
+    #v-dash .bt {
+      background: #eef0fb;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 28px 24px 20px
+    }
+
+    #v-dash .tm {
+      margin-left: auto;
+      background: #fff;
+      border-radius: 999px;
+      padding: 8px 14px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      font-size: 12px;
+      text-align: right
+    }
+
+    #v-dash .tm b {
+      display: block;
+      color: #b91c1c;
+      font-weight: 600
+    }
+
+    #v-dash .strip {
+      background: #e3e7fb;
+      padding: 12px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      align-items: center;
+      font-size: 12.5px;
+      color: #374151
+    }
+
+    #v-dash .strip>span {
+      display: flex;
+      gap: 8px;
+      align-items: center
+    }
+
+    #v-dash .strip b {
+      font-weight: 600;
+      color: var(--ink)
+    }
+
+    #v-dash .strip .g {
+      color: var(--green);
+      font-weight: 600
+    }
+
+    #v-dash .strip .w {
+      background: #fff;
+      padding: 3px 8px;
+      font-weight: 500;
+      color: var(--ink)
+    }
+
+    #v-dash .strip .cb {
+      background: #fff;
+      color: #1d4ed8;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 4px;
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    #v-dash .bb {
+      display: grid;
+      grid-template-columns: 1fr 344px;
+      gap: 24px;
+      padding: 24px 24px 0
+    }
+
+    #v-dash .lab {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .05em;
+      color: #374151;
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 12px
+    }
+
+    #v-dash .lab span {
+      font-weight: 400;
+      letter-spacing: 0;
+      color: var(--muted);
+      font-size: 12px
+    }
+
+    #v-dash .fs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 24px
+    }
+
+    #v-dash .fs div {
+      background: #f1f2fb;
+      border-radius: 8px;
+      padding: 12px;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 500;
+      min-width: 0
+    }
+
+    #v-dash .fs div span {
+      min-width: 0;
+      overflow: hidden;
+      white-space: nowrap
+    }
+
+    #v-dash .fs small {
+      display: block;
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--muted);
+      margin-top: 2px
+    }
+
+    #v-dash .fs i {
+      width: 32px;
+      height: 32px;
+      border-radius: 6px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      background: #fee2e2;
+      color: #dc2626
+    }
+
+    #v-dash .fs i.b {
+      background: #dbe4fb;
+      color: #1d4ed8
+    }
+
+    #v-dash .tp {
+      background: #f1f2fb;
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 24px
+    }
+
+    #v-dash .tp .t1 {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px
+    }
+
+    #v-dash .tp h5 {
+      font-size: 16px;
+      font-weight: 500
+    }
+
+    #v-dash .tp p {
+      font-size: 12px;
+      color: #374151;
+      line-height: 1.5;
+      margin-top: 4px
+    }
+
+    #v-dash .tp .pl {
+      background: #dbe4fb;
+      color: #1d4ed8;
+      font-weight: 600;
+      font-size: 12px;
+      padding: 5px 10px;
+      border-radius: 12px;
+      height: fit-content;
+      line-height: 1.2;
+      max-width: 98px
+    }
+
+    #v-dash .stp {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      text-align: center;
+      margin: 18px 0;
+      font-size: 12px;
+      gap: 4px
+    }
+
+    #v-dash .stp .n {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      margin: 0 auto 8px;
+      display: grid;
+      place-items: center;
+      background: #e0e4fa;
+      color: #6b7280;
+      font-weight: 600
+    }
+
+    #v-dash .stp .d .n {
+      background: #065f46;
+      color: #fff
+    }
+
+    #v-dash .stp .a .n {
+      background: #1d4ed8;
+      color: #fff
+    }
+
+    #v-dash .stp b {
+      display: block;
+      font-weight: 600;
+      color: #9ca3af;
+      margin-bottom: 10px
+    }
+
+    #v-dash .stp .d b {
+      color: var(--ink)
+    }
+
+    #v-dash .stp .a b {
+      color: #1d4ed8
+    }
+
+    #v-dash .stp em {
+      font-style: normal;
+      color: #9ca3af
+    }
+
+    #v-dash .stp .d em {
+      color: var(--green)
+    }
+
+    #v-dash .stp .a em {
+      color: #1d4ed8;
+      font-weight: 500
+    }
+
+    #v-dash .sel {
+      background: #fff;
+      border-radius: 6px;
+      padding: 8px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px
+    }
+
+    #v-dash .sel>div {
+      flex: 1;
+      background: #f1f2fb;
+      border-radius: 4px;
+      padding: 8px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px
+    }
+
+    #v-dash .sel .sv {
+      background: #1d4ed8;
+      color: #fff;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 5px;
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    #v-dash .cat {
+      background: #eef0fb;
+      border-radius: 10px;
+      padding: 16px;
+      display: flex;
+      gap: 10px;
+      font-size: 12px;
+      color: #374151;
+      line-height: 1.5;
+      height: 126px;
+      overflow: hidden
+    }
+
+    #v-dash .cat b {
+      display: block;
+      font-size: 13px;
+      color: var(--ink);
+      font-weight: 600;
+      margin-bottom: 4px
+    }
+
+    #v-dash .cat p {
+      max-width: 240px
+    }
+
+    #v-dash .up {
+      background: #f1f2fb;
+      border-radius: 10px;
+      padding: 16px;
+      min-height: 520px
+    }
+
+    #v-dash .up .t {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 14px
+    }
+
+    #v-dash .up h5 {
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.5;
+      max-width: 180px
+    }
+
+    #v-dash .up .t span {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      color: var(--green);
+      max-width: 90px;
+      margin-top: 4px
+    }
+
+    #v-dash .dz {
+      background: #fff;
+      border-radius: 10px;
+      padding: 24px 16px 20px;
+      text-align: center;
+      margin-bottom: 26px
+    }
+
+    #v-dash .dz .ic {
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      width: 48px;
+      height: 48px;
+      background: #e0e4fa
+    }
+
+    #v-dash .dz b {
+      display: block;
+      font-size: 14px;
+      font-weight: 500;
+      margin-bottom: 4px
+    }
+
+    #v-dash .dz small {
+      font-size: 12px;
+      color: var(--muted)
+    }
+
+    #v-dash .ck {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .04em;
+      color: #374151;
+      margin-bottom: 12px
+    }
+
+    #v-dash .ci {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      font-size: 12.5px;
+      margin-bottom: 12px;
+      color: #1f2937
+    }
+
+    #v-dash .ci:before {
+      content: "";
+      width: 16px;
+      height: 16px;
+      border-radius: 3px;
+      background: #0b6bff;
+      flex-shrink: 0
+    }
+
+    #v-dash .ckgap {
+      height: 56px
+    }
+
+    #v-dash .bub {
+      position: absolute;
+      right: 7px;
+      bottom: 0;
+      width: 385px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 4px 18px rgba(17, 24, 39, .15);
+      font-size: 12px
+    }
+
+    #v-dash .bub .av2 {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: #99f6e4;
+      color: #065f46;
+      font-weight: 600;
+      display: grid;
+      place-items: center;
+      font-size: 14px
+    }
+
+    #v-dash .bub b {
+      display: block;
+      font-weight: 500;
+      margin-bottom: 2px
+    }
+
+    #v-dash .bub small {
+      color: var(--muted);
+      font-size: 12px
+    }
+
+    #v-dash .bub a {
+      margin-left: auto;
+      background: #1d4ed8;
+      color: #fff;
+      font-weight: 600;
+      padding: 9px 14px;
+      border-radius: 6px;
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    @media(max-width:1100px) {
+      #v-dash .bb {
+        grid-template-columns: 1fr
+      }
+
+      #v-dash .oc,
+      #v-dash .bt {
+        flex-wrap: wrap
+      }
+
+      #v-dash .fs {
+        grid-template-columns: 1fr
+      }
+
+      #v-dash .bub {
+        position: static;
+        width: auto;
+        margin: 12px
+      }
+    }
+
+    /* ===== HALAMAN 5: PERMINTAAN REVISI ===== */
+    #v-dash .rv-h {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    #v-dash .rv-h h1 {
+      font-size: 34px;
+      font-weight: 500;
+      letter-spacing: -.01em
+    }
+
+    #v-dash .rv-h .eb i {
+      background: #dc2626
+    }
+
+    #v-dash .rv-ch {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 6px
+    }
+
+    #v-dash .rv-ch span {
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 9px 14px;
+      border-radius: 999px;
+      display: flex;
+      gap: 8px;
+      align-items: center
+    }
+
+    #v-dash .rv-ch .r {
+      background: #fee2e2;
+      color: #b91c1c
+    }
+
+    #v-dash .rv-ch .b {
+      background: #e0e4fa;
+      color: #374151;
+      font-weight: 500
+    }
+
+    #v-dash .rv-ch .b b {
+      color: #b91c1c;
+      font-weight: 600
+    }
+
+    #v-dash .pr {
+      background: #eef0fb;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 24px 24px 24px 24px;
+      border-radius: 14px
+    }
+
+    #v-dash .pr .ic {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: #6ee7d0;
+      color: #065f46;
+      align-self: flex-start
+    }
+
+    #v-dash .pr h3 {
+      font-size: 17px;
+      font-weight: 500;
+      display: flex;
+      gap: 8px;
+      align-items: center
+    }
+
+    #v-dash .pr h3 span {
+      font-size: 11px;
+      font-weight: 700;
+      background: #065f46;
+      color: #fff;
+      padding: 2px 8px;
+      border-radius: 4px;
+      letter-spacing: .04em
+    }
+
+    #v-dash .pr p {
+      font-size: 14px;
+      line-height: 1.65;
+      color: #374151;
+      max-width: 540px;
+      margin-top: 2px
+    }
+
+    #v-dash .pr p b {
+      color: #1d4ed8;
+      font-weight: 600
+    }
+
+    #v-dash .pr .sm {
+      margin-left: auto;
+      text-align: right;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .03em;
+      color: #4b5563;
+      white-space: nowrap
+    }
+
+    #v-dash .pr .sm b {
+      display: block;
+      color: var(--green);
+      font-size: 12.5px;
+      margin-top: 2px
+    }
+
+    #v-dash .pr .pg {
+      background: #fff;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 11px 16px;
+      border-radius: 8px;
+      white-space: nowrap
+    }
+
+    #v-dash .tkt {
+      padding: 0;
+      overflow: hidden
+    }
+
+    #v-dash .tkh {
+      background: #eef0fb;
+      padding: 24px;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px
+    }
+
+    #v-dash .tkh h3 {
+      font-size: 17px;
+      font-weight: 500;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 12px;
+      flex-wrap: wrap
+    }
+
+    #v-dash .mono {
+      font-family: ui-monospace, Menlo, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      background: #e0e4fa;
+      color: #374151;
+      padding: 4px 10px;
+      border-radius: 6px;
+      letter-spacing: .03em
+    }
+
+    #v-dash .urg {
+      display: inline-block;
+      background: #fee2e2;
+      color: #b91c1c;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px
+    }
+
+    #v-dash .when {
+      display: flex;
+      gap: 8px;
+      font-size: 12px;
+      color: #374151;
+      max-width: 210px;
+      line-height: 1.5;
+      align-items: center;
+      align-self: center
+    }
+
+    #v-dash .tkb {
+      display: grid;
+      grid-template-columns: 1fr 330px;
+      gap: 32px;
+      padding: 24px;
+      align-items: start
+    }
+
+    #v-dash .pm {
+      background: #f1f2fb;
+      border-radius: 10px;
+      padding: 16px;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 26px
+    }
+
+    #v-dash .pm .rf {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #dbe4fb;
+      color: #1e3a8a;
+      font-weight: 700;
+      display: grid;
+      place-items: center
+    }
+
+    #v-dash .pm small {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      color: #4b5563;
+      display: block
+    }
+
+    #v-dash .pm b {
+      font-size: 15px;
+      font-weight: 500;
+      display: block;
+      margin: 2px 0
+    }
+
+    #v-dash .pm span {
+      font-size: 12px;
+      color: #374151
+    }
+
+    #v-dash .fk {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .05em;
+      color: #4b5563;
+      margin-bottom: 10px
+    }
+
+    #v-dash .tkb h3.t {
+      font-size: 22px;
+      font-weight: 500;
+      line-height: 1.35;
+      margin-bottom: 26px
+    }
+
+    #v-dash .nh {
+      display: flex;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.5;
+      align-items: flex-start;
+      margin-bottom: 12px
+    }
+
+    #v-dash .nh span {
+      margin-left: auto;
+      font-size: 12px;
+      color: #4b5563;
+      font-weight: 500;
+      max-width: 70px;
+      line-height: 1.4
+    }
+
+    #v-dash .qt {
+      background: #eef0fb;
+      border-radius: 10px;
+      padding: 18px 16px;
+      font-style: italic;
+      font-size: 14px;
+      line-height: 1.65;
+      color: #1f2937;
+      margin-bottom: 16px;
+      position: relative
+    }
+
+    #v-dash .qt:after {
+      content: "99";
+      position: absolute;
+      right: 10px;
+      top: 2px;
+      font-size: 34px;
+      font-weight: 700;
+      color: #e3e7fb;
+      font-style: normal
+    }
+
+    #v-dash .dlb {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      background: #eef0fb;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 12px 14px;
+      border-radius: 8px;
+      margin-bottom: 16px
+    }
+
+    #v-dash .dlb svg {
+      color: #1d4ed8
+    }
+
+    #v-dash .op {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      font-size: 12px;
+      padding: 0 12px;
+      margin-bottom: 32px;
+      color: #1f2937
+    }
+
+    #v-dash .vf {
+      background: #eef0fb;
+      border-radius: 10px;
+      padding: 16px;
+      display: flex;
+      gap: 14px;
+      align-items: center
+    }
+
+    #v-dash .vf .ic {
+      background: #fff;
+      border-radius: 8px
+    }
+
+    #v-dash .vf h5 {
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.5
+    }
+
+    #v-dash .vf p {
+      font-size: 12px;
+      color: #374151;
+      line-height: 1.5;
+      margin-top: 2px;
+      max-width: 290px
+    }
+
+    #v-dash .vf .ok {
+      background: #6ee7d0;
+      color: #065f46;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+      align-self: flex-start;
+      margin-top: 14px
+    }
+
+    #v-dash .fm {
+      background: #f1f2fb;
+      border-radius: 12px;
+      padding: 16px
+    }
+
+    #v-dash .fm .t {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      margin-bottom: 12px
+    }
+
+    #v-dash .fm h5 {
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.5;
+      max-width: 150px
+    }
+
+    #v-dash .fm .t small {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      color: #4b5563;
+      margin: 4px 0 0 auto;
+      max-width: 70px
+    }
+
+    #v-dash .fm .lb {
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 8px
+    }
+
+    #v-dash .fm .tx {
+      background: #fff;
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 13px;
+      line-height: 1.7;
+      color: #1f2937;
+      height: 112px;
+      overflow: hidden;
+      margin-bottom: 20px
+    }
+
+    #v-dash .fm .fc {
+      background: #fff;
+      border-radius: 8px;
+      padding: 12px;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin: 8px 0 14px;
+      font-size: 12px;
+      color: #4b5563
+    }
+
+    #v-dash .fm .fc b {
+      display: block;
+      font-weight: 500;
+      color: var(--ink);
+      font-size: 12px;
+      max-width: 150px;
+      overflow: hidden;
+      white-space: nowrap
+    }
+
+    #v-dash .fm .fc .ic {
+      background: #dbe4fb;
+      width: 36px;
+      height: 36px
+    }
+
+    #v-dash .fm .up2 {
+      background: #fff;
+      border-radius: 8px;
+      padding: 16px 14px;
+      text-align: center;
+      font-size: 12px;
+      color: #6b7280;
+      line-height: 1.6;
+      margin-bottom: 20px
+    }
+
+    #v-dash .fm .up2 b {
+      display: block;
+      color: var(--ink);
+      font-weight: 500;
+      margin: 4px 0 6px
+    }
+
+    #v-dash .fm .go {
+      width: 100%;
+      background: #1d4ed8;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 14px;
+      border-radius: 8px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px
+    }
+
+    #v-dash .fm .nt {
+      display: flex;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #374151;
+      letter-spacing: .02em;
+      line-height: 1.5
+    }
+
+    #v-dash .hs {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      margin-top: 10px
+    }
+
+    #v-dash .hs h2 {
+      font-size: 22px;
+      font-weight: 500
+    }
+
+    #v-dash .hs p {
+      font-size: 12px;
+      color: #4b5563;
+      margin-top: 2px
+    }
+
+    #v-dash .tbl {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 1px 8px rgba(17, 24, 39, .05)
+    }
+
+    #v-dash .tr {
+      display: grid;
+      grid-template-columns: 130px 160px 1fr 130px 130px 80px;
+      gap: 12px;
+      padding: 0 16px;
+      align-items: center
+    }
+
+    #v-dash .tr.th {
+      background: #eef0fb;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .05em;
+      color: #374151;
+      padding: 14px 16px;
+      line-height: 1.4
+    }
+
+    #v-dash .tr:not(.th) {
+      padding: 20px 16px;
+      font-size: 14px;
+      line-height: 1.55;
+      min-height: 112px
+    }
+
+    #v-dash .tr small {
+      display: block;
+      font-size: 12px;
+      color: #4b5563
+    }
+
+    #v-dash .tr .mo {
+      font-family: ui-monospace, Menlo, monospace;
+      font-size: 11px;
+      color: #6b7280;
+      letter-spacing: .04em;
+      display: block;
+      line-height: 1.7;
+      word-break: break-all
+    }
+
+    #v-dash .tr b {
+      font-weight: 500
+    }
+
+    #v-dash .tr .wk {
+      font-size: 12px;
+      color: var(--green);
+      font-weight: 600;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      margin-bottom: 6px
+    }
+
+    #v-dash .tr .ac {
+      background: #6ee7d0;
+      color: #065f46;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 10px 12px;
+      border-radius: 999px;
+      line-height: 1.3;
+      display: inline-block
+    }
+
+    #v-dash .tr .rt3 {
+      background: #eef0fb;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+      text-align: center;
+      color: #1f2937
+    }
+
+    @media(max-width:1100px) {
+      #v-dash .tkb {
+        grid-template-columns: 1fr
+      }
+
+      #v-dash .pr {
+        flex-wrap: wrap
+      }
+
+      #v-dash .pr .sm,
+      #v-dash .pr .pg {
+        margin-left: 0
+      }
+
+      #v-dash .tr {
+        grid-template-columns: 1fr 1fr
+      }
+
+      #v-dash .tr.th {
+        display: none
+      }
+    }
+
+    /* ===== POPUP: SOP SHIFT (tombol Panduan SOP Pengerjaan) ===== */
+    #v-dash .sopm {
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, .35);
+      display: grid;
+      place-items: center;
+      z-index: 50;
+      padding: 16px
+    }
+
+    #v-dash .sopc {
+      width: 100%;
+      max-width: 372px;
+      background: #eef0fb;
+      border-radius: 24px;
+      padding: 30px 28px 28px;
+      box-shadow: 0 20px 50px rgba(17, 24, 39, .25)
+    }
+
+    #v-dash .sopc h3 {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 17px;
+      font-weight: 600;
+      color: #1d4ed8;
+      line-height: 1.55;
+      margin-bottom: 22px
+    }
+
+    #v-dash .sopc h3 svg {
+      color: #1d4ed8;
+      margin-top: 4px
+    }
+
+    #v-dash .sopc ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 18px
+    }
+
+    #v-dash .sopc li {
+      display: flex;
+      gap: 12px;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #4b5563
+    }
+
+    #v-dash .sopc li svg {
+      color: #047857;
+      margin-top: 3px
+    }
+
+    #v-dash .sopc li b {
+      color: #1f2937;
+      font-weight: 600
+    }
+
+    /* ===== POPUP: KONFIRMASI KELUAR AKUN ===== */
+    #v-dash .lgm {
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, .4);
+      display: grid;
+      place-items: center;
+      z-index: 60;
+      padding: 16px;
+      overflow: auto
+    }
+
+    #v-dash .lgc {
+      width: 100%;
+      max-width: 576px;
+      background: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(17, 24, 39, .3)
+    }
+
+    #v-dash .lgb {
+      padding: 32px 32px 28px
+    }
+
+    #v-dash .lgt {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start
+    }
+
+    #v-dash .lgt .ic {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: #fee2e2;
+      color: #b91c1c;
+      flex-shrink: 0
+    }
+
+    #v-dash .lgt small {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      color: #b91c1c;
+      display: block;
+      margin-top: 2px
+    }
+
+    #v-dash .lgt h2 {
+      font-size: 24px;
+      font-weight: 500;
+      margin: 4px 0 8px
+    }
+
+    #v-dash .lgt p {
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: #374151
+    }
+
+    #v-dash .lgt .eid {
+      margin-left: auto;
+      font-size: 12px;
+      font-weight: 600;
+      color: #4b5563;
+      background: #eef0fb;
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+      letter-spacing: .02em
+    }
+
+    #v-dash .lgs {
+      background: #f1f2fe;
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 28px
+    }
+
+    #v-dash .lgs .h {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      font-size: 15px;
+      font-weight: 500
+    }
+
+    #v-dash .lgs .h span {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .05em;
+      color: #065f46;
+      background: #99f6e4;
+      padding: 3px 8px;
+      border-radius: 4px
+    }
+
+    #v-dash .lr {
+      background: #fff;
+      border-radius: 8px;
+      padding: 12px;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 14px;
+      box-shadow: 0 1px 4px rgba(17, 24, 39, .05)
+    }
+
+    #v-dash .lr>svg {
+      color: #047857
+    }
+
+    #v-dash .lr small {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .05em;
+      color: #4b5563;
+      margin-bottom: 2px
+    }
+
+    #v-dash .lr b {
+      font-size: 13px;
+      font-weight: 600
+    }
+
+    #v-dash .lr .st {
+      margin-left: auto;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      white-space: nowrap
+    }
+
+    #v-dash .lr .st.g {
+      background: #d1fae5;
+      color: #065f46
+    }
+
+    #v-dash .lr .st.r {
+      background: #fecaca;
+      color: #b91c1c
+    }
+
+    #v-dash .lr .st.n {
+      font-weight: 400;
+      color: #374151;
+      padding-right: 0
+    }
+
+    #v-dash .lgk {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: #1f2937;
+      cursor: pointer;
+      margin-top: 18px
+    }
+
+    #v-dash .lgk input {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 16px;
+      height: 16px;
+      border-radius: 3px;
+      background: #1d4ed8;
+      flex-shrink: 0;
+      margin-top: 2px;
+      cursor: pointer
+    }
+
+    #v-dash .lgk input:not(:checked) {
+      background: #fff;
+      border: 2px solid #9ca3af
+    }
+
+    #v-dash .lgk b {
+      color: #b91c1c;
+      font-weight: 600
+    }
+
+    #v-dash .lgn {
+      background: #e5eafc;
+      border-radius: 12px;
+      padding: 16px;
+      margin-top: 24px;
+      display: flex;
+      gap: 10px;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #374151
+    }
+
+    #v-dash .lgn svg {
+      color: #1d4ed8;
+      margin-top: 2px
+    }
+
+    #v-dash .lga {
+      display: flex;
+      justify-content: flex-end;
+      gap: 12px;
+      margin-top: 32px
+    }
+
+    #v-dash .lga button {
+      font-size: 13px;
+      font-weight: 600;
+      padding: 13px 20px;
+      border-radius: 8px;
+      display: flex;
+      gap: 8px;
+      align-items: center
+    }
+
+    #v-dash .lga .c {
+      background: #dfe4fa;
+      color: #1f2937
+    }
+
+    #v-dash .lga .y {
+      background: #b91c1c;
+      color: #fff;
+      box-shadow: 0 3px 8px rgba(185, 28, 28, .3)
+    }
+
+    #v-dash .lgf {
+      background: #eef0fb;
+      padding: 14px 32px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: .02em;
+      color: #4b5563;
+      flex-wrap: wrap
+    }
+
+    @media(max-width:560px) {
+      #v-dash .lgb {
+        padding: 20px
+      }
+
+      #v-dash .lgt {
+        flex-wrap: wrap
+      }
+
+      #v-dash .lgt .eid {
+        margin-left: 0
+      }
+    }
+
+    /* ===== HALAMAN 6: RIWAYAT PEKERJAAN & AUDIT ===== */
+    #v-dash .rw-h {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    #v-dash .rw-h h1 {
+      font-size: 34px;
+      font-weight: 500;
+      letter-spacing: -.01em;
+      margin-bottom: 10px
+    }
+
+    #v-dash .rw-h .eb i {
+      background: #cbd5e1
+    }
+
+    #v-dash .rw-h .eb span {
+      font-weight: 600
+    }
+
+    #v-dash .bchip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #dbe4fb;
+      color: #1d4ed8;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px
+    }
+
+    #v-dash .bchip:before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #1d4ed8
+    }
+
+    #v-dash .rw-b {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 8px
+    }
+
+    #v-dash .rw-b a {
+      font-size: 13px;
+      font-weight: 600;
+      padding: 11px 14px;
+      border-radius: 6px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      background: #fff;
+      box-shadow: 0 1px 4px rgba(17, 24, 39, .06)
+    }
+
+    #v-dash .rw-b a.p {
+      background: #1d4ed8;
+      color: #fff
+    }
+
+    #v-dash .kp4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      align-items: start
+    }
+
+    #v-dash .kp {
+      padding: 20px 16px;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px
+    }
+
+    #v-dash .kp small {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .05em;
+      color: #374151;
+      margin-bottom: 6px
+    }
+
+    #v-dash .kp .n {
+      font-size: 30px;
+      font-weight: 600;
+      line-height: 1.1;
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      flex-wrap: wrap
+    }
+
+    #v-dash .kp .n em {
+      font-style: normal;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #047857;
+      line-height: 1.3
+    }
+
+    #v-dash .kp .n span {
+      font-size: 13px;
+      font-weight: 400;
+      color: #4b5563
+    }
+
+    #v-dash .kp p {
+      font-size: 12px;
+      color: #4b5563;
+      line-height: 1.6;
+      margin-top: 8px
+    }
+
+    #v-dash .kp p.am {
+      color: #92400e;
+      font-weight: 500
+    }
+
+    #v-dash .kp .ic {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+      margin-top: 10px
+    }
+
+    #v-dash .fb {
+      display: grid;
+      grid-template-columns: 1fr 248px 150px 107px;
+      gap: 8px;
+      padding: 16px
+    }
+
+    #v-dash .fb>div {
+      background: #f1f2fb;
+      border-radius: 6px;
+      padding: 0 14px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: #1f2937
+    }
+
+    #v-dash .fb>div.s {
+      color: #9ca3af
+    }
+
+    #v-dash .fb>div.rs {
+      font-weight: 500;
+      justify-content: center;
+      gap: 8px
+    }
+
+    #v-dash .rt {
+      padding: 0;
+      overflow: hidden
+    }
+
+    #v-dash .rr {
+      display: grid;
+      grid-template-columns: 115px 280px 188px 90px 1fr;
+      gap: 12px;
+      padding: 20px 16px;
+      align-items: start
+    }
+
+    #v-dash .rr.th {
+      background: #eef0fb;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .05em;
+      color: #374151;
+      padding: 14px 16px;
+      align-items: center;
+      line-height: 1.5
+    }
+
+    #v-dash .rr .id {
+      font-size: 15px;
+      font-weight: 500;
+      color: #1d4ed8
+    }
+
+    #v-dash .rr small {
+      display: block;
+      font-size: 12px;
+      color: #4b5563;
+      margin-top: 4px
+    }
+
+    #v-dash .rr .au {
+      color: var(--green);
+      font-weight: 600;
+      font-size: 11.5px;
+      margin-top: 8px
+    }
+
+    #v-dash .rr h4 {
+      font-size: 14px;
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-bottom: 6px
+    }
+
+    #v-dash .rr h4+small {
+      margin: 0;
+      font-size: 12.5px;
+      color: #374151
+    }
+
+    #v-dash .rr h4+small i {
+      display: inline-block;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #cbd5e1;
+      margin: 0 8px 1px;
+      vertical-align: middle
+    }
+
+    #v-dash .rr h4+small i+span {
+      color: #6b7280
+    }
+
+    #v-dash .cat2 {
+      display: inline-block;
+      background: #dbe4fb;
+      color: #1f2937;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      white-space: nowrap
+    }
+
+    #v-dash .tn {
+      display: inline-flex;
+      gap: 5px;
+      align-items: center;
+      background: #8eead5;
+      color: #065f46;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px
+    }
+
+    #v-dash .rv2 .t {
+      display: flex;
+      gap: 10px;
+      align-items: baseline;
+      font-size: 15px;
+      font-weight: 500;
+      margin-bottom: 6px
+    }
+
+    #v-dash .rv2 .t span {
+      font-size: 12px;
+      color: #6b7280;
+      font-weight: 400
+    }
+
+    #v-dash .rv2 .t i {
+      color: #92400e;
+      font-style: normal
+    }
+
+    #v-dash .rv2 p {
+      font-size: 12.5px;
+      font-style: italic;
+      color: #374151;
+      line-height: 1.6;
+      max-width: 215px
+    }
+
+    #v-dash .pg2 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 24px 16px 16px;
+      font-size: 12px;
+      color: #374151
+    }
+
+    #v-dash .pg2 div {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 500
+    }
+
+    #v-dash .pg2 a {
+      width: 32px;
+      height: 32px;
+      display: grid;
+      place-items: center;
+      border-radius: 6px
+    }
+
+    #v-dash .pg2 a.on {
+      background: #1d4ed8;
+      color: #fff
+    }
+
+    @media(max-width:1100px) {
+      #v-dash .kp4 {
+        grid-template-columns: 1fr 1fr
+      }
+
+      #v-dash .fb {
+        grid-template-columns: 1fr
+      }
+
+      #v-dash .rr {
+        grid-template-columns: 1fr
+      }
+
+      #v-dash .rr.th {
+        display: none
+      }
+    }
+
+    /* ===== HALAMAN 7: KOLEKSI & REFERENSI AKADEMIK ===== */
+    #v-dash .kl-h {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    #v-dash .kl-h h1 {
+      font-size: 25px;
+      font-weight: 500;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap
+    }
+
+    #v-dash .kl-h h1 span {
+      font-size: 12px;
+      font-weight: 600;
+      color: #065f46;
+      background: #99f6e4;
+      padding: 3px 10px;
+      border-radius: 999px
+    }
+
+    #v-dash .kl-h p {
+      font-size: 14px;
+      color: #374151;
+      line-height: 1.65;
+      margin-top: 8px;
+      max-width: 500px
+    }
+
+    #v-dash .kl-b {
+      display: flex;
+      gap: 12px
+    }
+
+    #v-dash .kl-b a {
+      font-size: 13px;
+      font-weight: 500;
+      padding: 13px 16px;
+      border-radius: 8px;
+      background: #e0e4fa;
+      display: flex;
+      gap: 10px;
+      align-items: center
+    }
+
+    #v-dash .kl-b a.p {
+      background: #1d4ed8;
+      color: #fff;
+      box-shadow: 0 3px 8px rgba(29, 78, 216, .3)
+    }
+
+    #v-dash .ks {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px
+    }
+
+    #v-dash .ks .card {
+      padding: 20px 20px 18px;
+      display: flex;
+      flex-direction: column;
+      min-height: 156px
+    }
+
+    #v-dash .ks .top {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px
+    }
+
+    #v-dash .ks small {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .05em;
+      color: #374151;
+      line-height: 1.5;
+      max-width: 130px
+    }
+
+    #v-dash .ks .num {
+      font-size: 30px;
+      font-weight: 600;
+      line-height: 1.1;
+      margin-top: 4px
+    }
+
+    #v-dash .ks .ic {
+      width: 40px;
+      height: 40px
+    }
+
+    #v-dash .ks .ic.t {
+      background: #a7f3e0;
+      color: #065f46
+    }
+
+    #v-dash .ks .ic.o {
+      background: #fde7c8;
+      color: #92400e
+    }
+
+    #v-dash .ks p {
+      margin-top: auto;
+      font-size: 12.5px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      line-height: 1.5
+    }
+
+    #v-dash .ks p.g {
+      color: var(--green)
+    }
+
+    #v-dash .ks p.m {
+      color: #374151
+    }
+
+    #v-dash .ks p.a {
+      color: #92400e;
+      font-weight: 500
+    }
+
+    #v-dash .ks p i {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+      flex-shrink: 0;
+      margin: 0 3px
+    }
+
+    #v-dash .sb2 {
+      padding: 16px
+    }
+
+    #v-dash .sbr {
+      display: grid;
+      grid-template-columns: 1fr 322px 40px;
+      gap: 12px
+    }
+
+    #v-dash .sbr>div {
+      background: #f1f2fb;
+      border-radius: 10px;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 0 16px;
+      font-size: 14px;
+      color: #6b7280
+    }
+
+    #v-dash .sbr>div b {
+      color: #111827;
+      font-weight: 500
+    }
+
+    #v-dash .sbr>div.gr {
+      padding: 0;
+      justify-content: center;
+      background: #e0e4fa;
+      color: #4b5563
+    }
+
+    #v-dash .chs {
+      display: flex;
+      gap: 12px;
+      margin-top: 16px;
+      overflow: hidden
+    }
+
+    #v-dash .chs span {
+      flex-shrink: 0;
+      font-size: 13px;
+      color: #374151;
+      background: #f1f2fb;
+      border-radius: 999px;
+      padding: 10px 16px
+    }
+
+    #v-dash .chs span.on {
+      background: #1d4ed8;
+      color: #fff;
+      font-weight: 600
+    }
+
+    #v-dash .kg {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px
+    }
+
+    #v-dash .kc {
+      padding: 20px;
+      display: flex;
+      flex-direction: column
+    }
+
+    #v-dash .th2 {
+      height: 160px;
+      border-radius: 10px;
+      position: relative;
+      margin-bottom: 16px;
+      background: #eef0fb repeating-linear-gradient(0deg, rgba(100, 116, 139, .12) 0 1px, transparent 1px 14px), repeating-linear-gradient(90deg, rgba(100, 116, 139, .12) 0 1px, transparent 1px 22px);
+      overflow: hidden
+    }
+
+    #v-dash .th2.dk {
+      background: #111827 repeating-linear-gradient(0deg, rgba(255, 255, 255, .07) 0 1px, transparent 1px 14px), repeating-linear-gradient(90deg, rgba(255, 255, 255, .07) 0 1px, transparent 1px 22px)
+    }
+
+    #v-dash .th2 .bt1 {
+      position: absolute;
+      left: 8px;
+      top: 8px;
+      background: #fff;
+      color: #1d4ed8;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 6px;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, .15)
+    }
+
+    #v-dash .th2 .bt2 {
+      position: absolute;
+      right: 8px;
+      top: 8px;
+      background: #fff;
+      color: #111827;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 6px
+    }
+
+    #v-dash .th2 .ph {
+      position: absolute;
+      left: 16%;
+      right: 16%;
+      top: 34%;
+      bottom: 14%;
+      background: rgba(255, 255, 255, .55);
+      border-radius: 6px;
+      border: 1px solid rgba(100, 116, 139, .2)
+    }
+
+    #v-dash .th2.dk .ph {
+      background: rgba(255, 255, 255, .1);
+      border-color: rgba(255, 255, 255, .2)
+    }
+
+    #v-dash .mt {
+      font-size: 12px;
+      color: #4b5563;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 8px;
+      min-height: 30px
+    }
+
+    #v-dash .mt b {
+      font-weight: 600;
+      color: #1d4ed8
+    }
+
+    #v-dash .mt b.am {
+      color: #92400e
+    }
+
+    #v-dash .mt b.gr {
+      color: #047857
+    }
+
+    #v-dash .mt i {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #9ca3af;
+      flex-shrink: 0
+    }
+
+    #v-dash .kc h4 {
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.45;
+      margin-bottom: 10px
+    }
+
+    #v-dash .kc .ds {
+      font-size: 13px;
+      color: #4b5563;
+      line-height: 1.5;
+      margin-bottom: 14px;
+      min-height: 40px
+    }
+
+    #v-dash .tgs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: auto;
+      min-height: 56px;
+      align-content: flex-start
+    }
+
+    #v-dash .tgs span {
+      font-size: 12px;
+      font-weight: 600;
+      color: #374151;
+      background: #eef0fb;
+      padding: 4px 8px;
+      border-radius: 4px
+    }
+
+    #v-dash .inf {
+      background: #f1f2fb;
+      border-radius: 10px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      margin: 18px 0 16px;
+      color: #1f2937
+    }
+
+    #v-dash .inf>svg {
+      color: #1d4ed8
+    }
+
+    #v-dash .inf .pl {
+      margin-left: auto;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #7eead2;
+      color: #065f46;
+      max-width: 140px;
+      line-height: 1.25
+    }
+
+    #v-dash .inf .pl.b {
+      background: #e0e4fa;
+      color: #1f2937
+    }
+
+    #v-dash .kb {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px
+    }
+
+    #v-dash .kb a {
+      font-size: 13px;
+      font-weight: 600;
+      padding: 12px 8px;
+      border-radius: 8px;
+      background: #e0e4fa;
+      color: #1f2937;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      justify-content: center
+    }
+
+    #v-dash .kb a.p {
+      background: #1d4ed8;
+      color: #fff
+    }
+
+    #v-dash .kb a.g {
+      background: #065f46;
+      color: #fff
+    }
+
+    #v-dash .bn {
+      background: linear-gradient(90deg, #dfe5fb, #e8f4f1 70%, #dff3ee);
+      border-radius: 14px;
+      padding: 26px 24px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      box-shadow: 0 1px 8px rgba(17, 24, 39, .05)
+    }
+
+    #v-dash .bn h5 {
+      font-size: 17px;
+      font-weight: 600
+    }
+
+    #v-dash .bn p {
+      font-size: 13px;
+      color: #374151;
+      margin-top: 2px
+    }
+
+    #v-dash .bn .ic {
+      background: transparent;
+      width: 44px;
+      height: 44px
+    }
+
+    #v-dash .bn a {
+      margin-left: auto;
+      background: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 14px 18px;
+      border-radius: 8px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      white-space: nowrap
+    }
+
+    #v-dash .kf {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+      font-size: 12.5px;
+      color: #374151
+    }
+
+    #v-dash .kf>span {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      color: #047857
+    }
+
+    #v-dash .kf>span b {
+      font-weight: 400;
+      color: #374151
+    }
+
+    #v-dash .kf .pgn {
+      background: #fff;
+      border-radius: 10px;
+      padding: 6px 8px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      font-size: 13px;
+      box-shadow: 0 1px 6px rgba(17, 24, 39, .06)
+    }
+
+    #v-dash .kf .pgn a {
+      width: 32px;
+      height: 32px;
+      display: grid;
+      place-items: center;
+      border-radius: 6px
+    }
+
+    #v-dash .kf .pgn a.on {
+      background: #1d4ed8;
+      color: #fff
+    }
+
+    @media(max-width:1100px) {
+      #v-dash .ks {
+        grid-template-columns: 1fr 1fr
+      }
+
+      #v-dash .kg {
+        grid-template-columns: 1fr
+      }
+
+      #v-dash .sbr {
+        grid-template-columns: 1fr
+      }
+
+      #v-dash .bn {
+        flex-wrap: wrap
+      }
+    }
+
+    /* ===== HALAMAN 8: JADWAL & SHIFT KERJA ===== */
+    #v-dash .sop.blue {
+      background: #1d4ed8;
+      color: #fff;
+      padding: 9px 14px
+    }
+
+    #v-dash .sop.blue i {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #111827
+    }
+
+    #v-dash .jd-h {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    #v-dash .jd-h .eb i {
+      background: #1d4ed8;
+      width: 7px;
+      height: 7px
+    }
+
+    #v-dash .jd-h h1 {
+      font-size: 34px;
+      font-weight: 500;
+      line-height: 1.2;
+      letter-spacing: -.01em;
+      margin-bottom: 12px;
+      max-width: 340px
+    }
+
+    #v-dash .jd-h p {
+      font-size: 14px;
+      line-height: 1.65;
+      color: #374151;
+      max-width: 430px
+    }
+
+    #v-dash .jd-b {
+      display: flex;
+      gap: 16px;
+      margin-top: 40px
+    }
+
+    #v-dash .jd-b a {
+      font-size: 14px;
+      font-weight: 500;
+      padding: 15px 20px;
+      border-radius: 10px;
+      background: #fff;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      box-shadow: 0 1px 6px rgba(17, 24, 39, .06)
+    }
+
+    #v-dash .jd-b a.p {
+      background: #1d4ed8;
+      color: #fff;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(29, 78, 216, .3)
+    }
+
+    #v-dash .js {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px
+    }
+
+    #v-dash .js .card {
+      padding: 20px;
+      min-height: 194px;
+      display: flex;
+      flex-direction: column
+    }
+
+    #v-dash .js .tp2 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      color: #4b5563;
+      line-height: 1.4
+    }
+
+    #v-dash .js .pp {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #7eead2;
+      color: #065f46;
+      line-height: 1.2;
+      max-width: 112px
+    }
+
+    #v-dash .js .pp.a {
+      background: #fde7c8;
+      color: #9a3412;
+      padding: 4px 10px
+    }
+
+    #v-dash .js .pp.t {
+      padding: 4px 10px
+    }
+
+    #v-dash .js h3 {
+      font-size: 17px;
+      font-weight: 600;
+      margin: 14px 0 4px
+    }
+
+    #v-dash .js .sm2 {
+      font-size: 12px;
+      color: #4b5563;
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    #v-dash .js .ft2 {
+      margin-top: auto;
+      border-top: 1px solid #eef0f6;
+      padding-top: 12px;
+      font-size: 11.5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px
+    }
+
+    #v-dash .js .ft2 b {
+      color: var(--green);
+      font-weight: 600
+    }
+
+    #v-dash .js .big2 {
+      font-size: 26px;
+      font-weight: 600;
+      margin: 14px 0 14px
+    }
+
+    #v-dash .js .big2 span {
+      font-size: 13px;
+      font-weight: 400;
+      color: #374151;
+      margin-left: 2px
+    }
+
+    #v-dash .js .pb2 {
+      height: 8px;
+      background: #e0e4fa;
+      border-radius: 99px;
+      overflow: hidden;
+      margin-bottom: auto
+    }
+
+    #v-dash .js .pb2 i {
+      display: block;
+      height: 100%;
+      width: 86%;
+      background: #1d4ed8;
+      border-radius: 99px
+    }
+
+    #v-dash .js .seg {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+      margin-bottom: auto
+    }
+
+    #v-dash .js .seg i {
+      height: 8px;
+      border-radius: 99px;
+      background: #e0e4fa
+    }
+
+    #v-dash .js .seg i.on {
+      background: #1d4ed8
+    }
+
+    #v-dash .js .bl {
+      color: #1d4ed8;
+      font-weight: 600
+    }
+
+    #v-dash .tgl {
+      width: 44px;
+      height: 26px;
+      border-radius: 99px;
+      background: #065f46;
+      position: relative;
+      flex-shrink: 0
+    }
+
+    #v-dash .tgl:after {
+      content: "";
+      position: absolute;
+      right: 3px;
+      top: 3px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #fff
+    }
+
+    #v-dash .cal {
+      padding: 20px
+    }
+
+    #v-dash .cb1 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #eef0f6;
+      margin-bottom: 20px
+    }
+
+    #v-dash .cb1>div {
+      display: flex;
+      gap: 10px;
+      align-items: center
+    }
+
+    #v-dash .wk2 {
+      background: #f1f2fb;
+      border-radius: 8px;
+      padding: 0 16px;
+      height: 42px;
+      gap: 24px !important;
+      font-size: 13px;
+      font-weight: 500;
+      color: #1f2937
+    }
+
+    #v-dash .mg {
+      background: #dbe4fb;
+      color: #1d4ed8;
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 11px 12px;
+      border-radius: 8px
+    }
+
+    #v-dash .fp {
+      font-size: 13px;
+      font-weight: 500;
+      padding: 9px 12px;
+      border-radius: 8px;
+      background: #f1f2fb;
+      color: #374151
+    }
+
+    #v-dash .fp.on {
+      background: #1d4ed8;
+      color: #fff;
+      font-weight: 600
+    }
+
+    #v-dash .dy {
+      display: flex;
+      gap: 16px;
+      overflow: hidden
+    }
+
+    #v-dash .dc {
+      flex: 0 0 190px;
+      background: #f4f5fc;
+      border: 2px solid #eef0fb;
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      min-height: 230px
+    }
+
+    #v-dash .dc.sm {
+      flex-basis: 190px;
+      min-height: 226px
+    }
+
+    #v-dash .dc .dh {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      color: #4b5563;
+      gap: 6px
+    }
+
+    #v-dash .dc .dd {
+      font-size: 17px;
+      font-weight: 600;
+      color: #111827;
+      letter-spacing: 0;
+      margin-top: 2px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #eef0f6;
+      margin-bottom: 22px
+    }
+
+    #v-dash .dc .sn {
+      font-size: 13px;
+      font-weight: 600;
+      color: #1d4ed8
+    }
+
+    #v-dash .dc .sn.am {
+      color: #92400e
+    }
+
+    #v-dash .dc .tm2 {
+      font-size: 14px;
+      font-weight: 600;
+      margin: 2px 0 6px
+    }
+
+    #v-dash .dc .ds2 {
+      font-size: 11.5px;
+      color: #047857;
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    #v-dash .dc .ds2.bl2 {
+      color: #1d4ed8
+    }
+
+    #v-dash .dc .st2 {
+      margin-top: auto;
+      font-size: 11px;
+      font-weight: 500;
+      color: #374151;
+      background: #e0e4fa;
+      padding: 4px 10px;
+      border-radius: 99px;
+      align-self: flex-start
+    }
+
+    #v-dash .dc.ac {
+      background: #eef0fb;
+      border-color: #9db4f0;
+      box-shadow: 0 0 0 2px #dbe4fb;
+      padding-top: 14px
+    }
+
+    #v-dash .dc.ac .dd {
+      padding-bottom: 10px;
+      margin-bottom: 12px
+    }
+
+    #v-dash .dc .hi {
+      background: #1d4ed8;
+      color: #fff;
+      font-size: 9px;
+      letter-spacing: .04em;
+      padding: 2px 6px;
+      border-radius: 99px;
+      margin-left: 6px
+    }
+
+    #v-dash .dc.ac .sn {
+      font-size: 14px
+    }
+
+    #v-dash .dc .pk {
+      background: #dbe4fb;
+      color: #1d4ed8;
+      font-size: 11.5px;
+      font-weight: 500;
+      padding: 6px 8px;
+      border-radius: 6px;
+      margin: 8px 0 12px;
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    #v-dash .dc .wb {
+      background: #1d4ed8;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      text-align: center;
+      padding: 10px;
+      border-radius: 8px;
+      margin-top: auto
+    }
+
+    #v-dash .bt2c {
+      display: grid;
+      grid-template-columns: 528px 1fr;
+      gap: 32px;
+      align-items: start
+    }
+
+    #v-dash .bt2c>.card {
+      padding: 32px 32px 32px
+    }
+
+    #v-dash .pk1 {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #eef0f6;
+      margin-bottom: 28px
+    }
+
+    #v-dash .pk1 .ic {
+      width: 40px;
+      height: 40px;
+      background: #e0e4fa;
+      flex-shrink: 0
+    }
+
+    #v-dash .pk1 h3,
+    #v-dash .rh h3 {
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 1.35
+    }
+
+    #v-dash .pk1 p {
+      font-size: 12px;
+      color: #4b5563;
+      line-height: 1.5;
+      max-width: 260px
+    }
+
+    #v-dash .pk1 .pp {
+      margin-left: auto;
+      font-size: 12px;
+      font-weight: 600;
+      background: #7eead2;
+      color: #065f46;
+      padding: 6px 14px;
+      border-radius: 99px;
+      max-width: 120px;
+      line-height: 1.3
+    }
+
+    #v-dash .dlg {
+      background: #eef0fb;
+      border-radius: 12px;
+      padding: 16px;
+      margin-top: 36px;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      font-size: 12.5px;
+      color: #374151;
+      line-height: 1.5
+    }
+
+    #v-dash .dlg svg {
+      color: #1d4ed8
+    }
+
+    #v-dash .dlg a {
+      margin-left: auto;
+      color: #1d4ed8;
+      font-weight: 500;
+      text-align: right;
+      max-width: 140px
+    }
+
+    #v-dash .rh {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #eef0f6;
+      margin-bottom: 24px
+    }
+
+    #v-dash .rh a {
+      font-size: 12px;
+      font-weight: 500;
+      color: #1d4ed8;
+      max-width: 50px;
+      text-align: center;
+      line-height: 1.4
+    }
+
+    @media(max-width:1100px) {
+      #v-dash .js {
+        grid-template-columns: 1fr 1fr
+      }
+
+      #v-dash .bt2c {
+        grid-template-columns: 1fr
+      }
+
+      #v-dash .jd-b {
+        margin-top: 0
+      }
+
+      #v-dash .dy {
+        overflow-x: auto
+      }
+    }
+
+    /* ===== HALAMAN 9: PENGATURAN PROFIL & SPESIALISASI ===== */
+    #v-dash .pf-t {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap
+    }
+
+    #v-dash .pf-t h1 {
+      font-size: 22px;
+      font-weight: 500;
+      letter-spacing: -.01em
+    }
+
+    #v-dash .pf-t p {
+      font-size: 12.5px;
+      color: #374151;
+      margin-top: 2px
+    }
+
+    #v-dash .pf-t div:last-child {
+      display: flex;
+      gap: 12px
+    }
+
+    #v-dash .pf-t a {
+      font-size: 13px;
+      font-weight: 600;
+      padding: 11px 16px;
+      border-radius: 6px;
+      background: #dfe4fa;
+      color: #1f2937;
+      display: flex;
+      gap: 8px;
+      align-items: center
+    }
+
+    #v-dash .pf-t a.p {
+      background: #1d4ed8;
+      color: #fff;
+      box-shadow: 0 3px 8px rgba(29, 78, 216, .3)
+    }
+
+    #v-dash .pf-id {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 16px;
+      margin-top: -6px
+    }
+
+    #v-dash .pf-av {
+      width: 64px;
+      height: 64px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #cbd5e1, #94a3b8);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 20px;
+      color: #fff;
+      position: relative;
+      flex-shrink: 0
+    }
+
+    #v-dash .pf-av i {
+      position: absolute;
+      right: -6px;
+      bottom: -6px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #1d4ed8;
+      border: 2px solid #fff;
+      display: grid;
+      place-items: center;
+      color: #fff
+    }
+
+    #v-dash .pf-id h2 {
+      font-size: 20px;
+      font-weight: 500;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap
+    }
+
+    #v-dash .pf-id h2 span {
+      font-family: ui-monospace, Menlo, monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: #e0e4fa;
+      padding: 3px 8px;
+      border-radius: 99px;
+      letter-spacing: .03em
+    }
+
+    #v-dash .pf-id p {
+      font-size: 12.5px;
+      color: #4b5563;
+      margin-top: 6px
+    }
+
+    #v-dash .pf-id p b {
+      color: #047857;
+      font-weight: 500;
+      margin-left: 10px
+    }
+
+    #v-dash .pf-k {
+      margin-left: auto;
+      margin-right: -6px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px
+    }
+
+    #v-dash .pf-k span {
+      background: #1d4ed8;
+      color: #fff;
+      box-shadow: 0 3px 8px rgba(29, 78, 216, .3);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      display: flex;
+      gap: 7px;
+      align-items: center;
+      white-space: nowrap
+    }
+
+    #v-dash .pf-k span small {
+      font-size: 12px;
+      font-weight: 400;
+      color: #dbe4ff
+    }
+
+    #v-dash .pf-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: -6px
+    }
+
+    #v-dash .pf-tabs a {
+      font-size: 13px;
+      font-weight: 600;
+      padding: 11px 14px;
+      border-radius: 8px;
+      background: #e9ecfb;
+      color: #374151;
+      display: flex;
+      gap: 8px;
+      align-items: center
+    }
+
+    #v-dash .pf-tabs a.on {
+      background: #1d4ed8;
+      color: #fff;
+      box-shadow: 0 3px 8px rgba(29, 78, 216, .25)
+    }
+
+    #v-dash .pf-g {
+      display: grid;
+      grid-template-columns: 1fr 372px;
+      gap: 24px;
+      align-items: start
+    }
+
+    #v-dash .pf-c {
+      padding: 20px 16px
+    }
+
+    #v-dash .pf-c h3 {
+      font-size: 15.5px;
+      font-weight: 500;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 12px;
+      color: #111827
+    }
+
+    #v-dash .pf-c h3 svg {
+      color: #1d4ed8
+    }
+
+    #v-dash .pf-c h3 em {
+      font-style: normal;
+      margin-left: auto;
+      font-size: 12px;
+      font-weight: 400;
+      color: #374151
+    }
+
+    #v-dash .pf-c h3 em b {
+      color: var(--green);
+      font-weight: 600
+    }
+
+    #v-dash .pf-c h3 small {
+      margin-left: auto;
+      font-size: 12px;
+      font-weight: 500;
+      color: #047857;
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    #v-dash .fg2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 12px
+    }
+
+    #v-dash .fl2 {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: .05em;
+      color: #374151;
+      margin-top: 6px;
+      display: flex;
+      justify-content: space-between
+    }
+
+    #v-dash .fl2 em {
+      font-style: normal;
+      font-weight: 400;
+      letter-spacing: 0;
+      font-size: 11.5px;
+      color: #4b5563
+    }
+
+    #v-dash .pfi {
+      width: 100%;
+      height: 40px;
+      border: 0;
+      border-radius: 6px;
+      background: #f1f2fb;
+      font: inherit;
+      font-size: 13px;
+      padding: 0 12px;
+      color: #1f2937;
+      display: flex;
+      align-items: center;
+      gap: 12px
+    }
+
+    #v-dash .pfi svg {
+      color: #047857
+    }
+
+    #v-dash input.pfi:focus,
+    #v-dash textarea.pfi:focus {
+      outline: 2px solid #1d4ed8
+    }
+
+    #v-dash textarea.pfi {
+      height: 58px;
+      padding: 10px 12px;
+      line-height: 1.55;
+      resize: none;
+      display: block
+    }
+
+    #v-dash .pf-card2 {
+      padding: 16px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px
+    }
+
+    #v-dash .asg {
+      background: #f1f2fb;
+      border-radius: 8px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px
+    }
+
+    #v-dash .asg b {
+      font-size: 12.5px;
+      font-weight: 600;
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    #v-dash .asg b svg {
+      color: #1d4ed8
+    }
+
+    #v-dash .asg small {
+      display: block;
+      font-size: 11px;
+      color: #4b5563;
+      margin-top: 2px
+    }
+
+    #v-dash .sw {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 32px;
+      height: 18px;
+      border-radius: 99px;
+      background: #cbd5e1;
+      position: relative;
+      cursor: pointer;
+      flex-shrink: 0;
+      margin-left: auto;
+      transition: background .15s
+    }
+
+    #v-dash .sw:after {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 2px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #fff;
+      transition: left .15s
+    }
+
+    #v-dash .sw:checked {
+      background: #065f46
+    }
+
+    #v-dash .sw:checked:after {
+      left: 16px
+    }
+
+    #v-dash .sw.bg {
+      width: 36px;
+      height: 20px;
+      background: #1d4ed8
+    }
+
+    #v-dash .sw.bg:after {
+      width: 16px;
+      height: 16px
+    }
+
+    #v-dash .sw.bg:checked {
+      background: #1d4ed8
+    }
+
+    #v-dash .sw.bg:checked:after {
+      left: 18px
+    }
+
+    #v-dash .chp {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px
+    }
+
+    #v-dash .chp span {
+      background: #eef0fb;
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 12.5px;
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    #v-dash .nf {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      padding: 5px 0
+    }
+
+    #v-dash .nf svg {
+      color: #374151
+    }
+
+    #v-dash .pf-sep {
+      border-top: 1px solid #e5e7eb;
+      margin: 8px 0 0;
+      padding-top: 12px
+    }
+
+    #v-dash .flr {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 6px
+    }
+
+    #v-dash .flr span {
+      background: #eef0fb;
+      border-radius: 6px;
+      padding: 10px 12px;
+      font-size: 13px;
+      display: flex;
+      gap: 8px;
+      align-items: center
+    }
+
+    #v-dash .flr svg {
+      color: #1d4ed8
+    }
+
+    #v-dash .flr small {
+      font-size: 11px;
+      color: #4b5563
+    }
+
+    #v-dash .pf-b {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+      margin-top: 8px
+    }
+
+    #v-dash .pill2 {
+      margin-left: auto;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .04em;
+      padding: 3px 10px;
+      border-radius: 99px;
+      background: #065f46;
+      color: #fff
+    }
+
+    #v-dash .pill2.b {
+      background: #dbe4fb;
+      color: #1d4ed8;
+      font-weight: 600
+    }
+
+    #v-dash .bk {
+      background: #f1f2fb;
+      border-radius: 10px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px
+    }
+
+    #v-dash .bk i {
+      font-style: normal;
+      background: #fff;
+      color: #1d4ed8;
+      font-weight: 800;
+      font-size: 12px;
+      padding: 10px 8px;
+      border-radius: 8px
+    }
+
+    #v-dash .bk b {
+      display: block;
+      font-size: 13px;
+      font-weight: 600
+    }
+
+    #v-dash .bk code {
+      font-family: ui-monospace, Menlo, monospace;
+      font-size: 11.5px;
+      color: #4b5563;
+      letter-spacing: .03em
+    }
+
+    #v-dash .bk a {
+      margin-left: auto;
+      background: #dbe4fb;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 5px;
+      color: #1f2937
+    }
+
+    #v-dash .nt2 {
+      font-size: 11.5px;
+      color: #047857;
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    #v-dash .nt2 span {
+      color: #374151
+    }
+
+    #v-dash .a2 {
+      background: #f1f2fb;
+      border-radius: 8px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      margin-bottom: 22px
+    }
+
+    #v-dash .a2 svg:last-child {
+      margin-left: auto;
+      color: #047857
+    }
+
+    #v-dash .pw {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+      color: #374151
+    }
+
+    #v-dash .pw a {
+      color: #1d4ed8;
+      font-weight: 600;
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    @media(max-width:1100px) {
+
+      #v-dash .pf-g,
+      #v-dash .pf-b {
+        grid-template-columns: 1fr
+      }
+
+      #v-dash .pf-id {
+        flex-wrap: wrap
+      }
+
+      #v-dash .pf-k {
+        margin-left: 0
+      }
+
+      #v-dash .fg2 {
+        grid-template-columns: 1fr
+      }
+    }
+
+    /* ===== POPUP: KONFIRMASI SERAH TERIMA HASIL PENGERJAAN ===== */
+    #v-dash .shm {
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, .4);
+      display: grid;
+      place-items: center;
+      z-index: 55;
+      padding: 16px
+    }
+
+    #v-dash .shc {
+      width: 100%;
+      max-width: 672px;
+      max-height: min(102.22vh, 720px);
+      overflow-y: auto;
+      background: #fff;
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 24px 60px rgba(17, 24, 39, .3)
+    }
+
+    #v-dash .sh-h {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding-bottom: 18px;
+      border-bottom: 1px solid #e5e7eb
+    }
+
+    #v-dash .sh-h .ic {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: #e0e4fa;
+      color: #1d4ed8;
+      flex-shrink: 0
+    }
+
+    #v-dash .sh-h .pl {
+      display: inline-block;
+      background: #1d4ed8;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px
+    }
+
+    #v-dash .sh-h h2 {
+      font-size: 22px;
+      font-weight: 500;
+      margin: 6px 0 4px
+    }
+
+    #v-dash .sh-h .mt2 {
+      font-size: 12px;
+      font-weight: 600;
+      color: #374151
+    }
+
+    #v-dash .sh-h .mt2 b {
+      color: #1d4ed8;
+      font-weight: 700
+    }
+
+    #v-dash .sh-h .gt {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--green);
+      margin-top: 6px
+    }
+
+    #v-dash .sh-x {
+      margin-left: auto;
+      background: none;
+      color: #374151;
+      font-size: 24px;
+      line-height: 1;
+      padding: 4px 8px
+    }
+
+    #v-dash .sh-l {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: .04em;
+      color: #374151;
+      margin: 18px 0 12px;
+      gap: 8px
+    }
+
+    #v-dash .sh-l span:first-child {
+      display: flex;
+      gap: 8px;
+      align-items: center
+    }
+
+    #v-dash .sh-l .ok {
+      color: var(--green);
+      letter-spacing: 0;
+      font-size: 12.5px;
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    #v-dash .sf {
+      background: #eef0fb;
+      border: 1px solid #e3e7fb;
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      gap: 14px;
+      margin-bottom: 12px;
+      align-items: flex-start
+    }
+
+    #v-dash .sf .ic {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      flex-shrink: 0;
+      margin-top: 2px
+    }
+
+    #v-dash .sf .bd2 {
+      flex: 1;
+      min-width: 0;
+      font-size: 12px;
+      line-height: 1.55;
+      color: #374151
+    }
+
+    #v-dash .sf .nm {
+      font-size: 13px;
+      font-weight: 500;
+      color: #111827;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 4px
+    }
+
+    #v-dash .tg2 {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+      background: #1d4ed8;
+      color: #fff;
+      display: inline-block
+    }
+
+    #v-dash .tg2.g {
+      background: #065f46
+    }
+
+    #v-dash .tg2.t {
+      background: #7eead2;
+      color: #065f46;
+      border-radius: 6px;
+      padding: 3px 10px
+    }
+
+    #v-dash .sf .sz {
+      font-size: 12px;
+      color: #4b5563;
+      white-space: nowrap;
+      margin-top: 2px
+    }
+
+    #v-dash .sf .ab {
+      background: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      color: #1d4ed8;
+      padding: 8px 10px;
+      border-radius: 6px;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      white-space: nowrap
+    }
+
+    #v-dash .sf .ab.g {
+      color: #065f46
+    }
+
+    #v-dash .sf .ls {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #065f46;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      white-space: nowrap
+    }
+
+    #v-dash .sf .rt4 {
+      margin-left: auto;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start
+    }
+
+    #v-dash .esc {
+      background: #eef0fb;
+      border: 1px solid #e3e7fb;
+      border-radius: 12px;
+      padding: 16px;
+      margin-top: 20px
+    }
+
+    #v-dash .esc .sh-l {
+      margin: 0 0 12px
+    }
+
+    #v-dash .esc .pl2 {
+      background: #7eead2;
+      color: #065f46;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 4px;
+      letter-spacing: 0
+    }
+
+    #v-dash .eg {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 12px
+    }
+
+    #v-dash .eg>div {
+      background: #fff;
+      border-radius: 8px;
+      padding: 12px;
+      min-height: 88px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #374151;
+      line-height: 1.4
+    }
+
+    #v-dash .eg b {
+      display: block;
+      font-size: 17px;
+      font-weight: 600;
+      color: #111827;
+      margin-top: 6px
+    }
+
+    #v-dash .eg .bn2 {
+      color: var(--green)
+    }
+
+    #v-dash .eg .bn2 b {
+      color: var(--green);
+      margin-top: 2px
+    }
+
+    #v-dash .eg .tt {
+      background: #e5eafd;
+      border: 1px solid #c9d4f6;
+      color: #1d4ed8
+    }
+
+    #v-dash .eg .tt b {
+      color: #1d4ed8
+    }
+
+    #v-dash .esn {
+      background: #fff;
+      border-radius: 10px;
+      padding: 14px;
+      margin-top: 14px;
+      display: flex;
+      gap: 12px;
+      font-size: 12.5px;
+      line-height: 1.6;
+      color: #374151
+    }
+
+    #v-dash .esn svg {
+      color: #065f46;
+      margin-top: 2px
+    }
+
+    #v-dash .esn b {
+      color: #111827;
+      font-weight: 600
+    }
+
+    #v-dash .sh-a {
+      display: flex;
+      justify-content: flex-end;
+      gap: 12px;
+      margin-top: 20px
+    }
+
+    #v-dash .sh-a button {
+      font-size: 13px;
+      font-weight: 600;
+      padding: 12px 18px;
+      border-radius: 8px
+    }
+
+    #v-dash .sh-a .c {
+      background: #dfe4fa;
+      color: #1f2937
+    }
+
+    #v-dash .sh-a .y {
+      background: #1d4ed8;
+      color: #fff;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      box-shadow: 0 3px 8px rgba(29, 78, 216, .3)
+    }
+
+    @media(max-width:600px) {
+      #v-dash .sf {
+        flex-wrap: wrap
+      }
+
+      #v-dash .sf .rt4 {
+        margin-left: 0
+      }
+
+      #v-dash .eg {
+        grid-template-columns: 1fr
+      }
+
+      #v-dash .sh-h {
+        flex-wrap: wrap
+      }
+    }
+
+    /* ===== MENU SAMPING: ukuran ringkas seperti desain awal ===== */
+    @media(min-width:761px) {
+      #v-dash .wrap {
+        grid-template-columns: 284px 1fr
+      }
+    }
+
+    #v-dash aside {
+      padding: 14px
+    }
+
+    #v-dash .nav {
+      gap: 4px
+    }
+
+    #v-dash .nav a,
+    #v-dash .nav a.first {
+      padding: 11px 10px;
+      font-size: 14px;
+      font-weight: 500;
+      gap: 8px;
+      color: #5b6280;
+      border-radius: 10px;
+      line-height: 1.3;
+      justify-content: flex-start;
+      white-space: nowrap
+    }
+
+    #v-dash .nav a svg {
+      width: 17px;
+      height: 17px;
+      flex: none
+    }
+
+    #v-dash .nav a .pill {
+      margin-left: auto
+    }
+
+    #v-dash .nav a.on,
+    #v-dash .nav a.first.on {
+      background: #2563eb;
+      color: #fff;
+      font-size: 14px;
+      padding: 11px 10px;
+      gap: 8px
+    }
+
+    #v-dash .nav a.on svg {
+      color: #fff
+    }
+
+    #v-dash .pill {
+      font-size: 10px;
+      padding: 3px 7px
+    }
+
+    #v-dash .logout {
+      font-size: 14px;
+      font-weight: 600;
+      padding: 9px 14px;
+      border-radius: 10px
+    }
+
+    /* ===== FITUR DINAMIS (utilitas selaras desain) ===== */
+    #v-dash .xc {
+      background: #fff;
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 1px 8px rgba(17, 24, 39, .05)
+    }
+
+    #v-dash .xin {
+      background: #f1f2fb;
+      border-radius: 8px;
+      padding: 12px;
+      margin-top: 12px
+    }
+
+    #v-dash .xr {
+      display: flex;
+      align-items: center;
+      gap: 10px
+    }
+
+    #v-dash .xsb {
+      justify-content: space-between
+    }
+
+    #v-dash .xw {
+      flex-wrap: wrap
+    }
+
+    #v-dash .xrowb {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 12px
+    }
+
+    #v-dash .xrowb button,
+    #v-dash .xbt {
+      font-size: 13px;
+      font-weight: 500;
+      padding: 9px 12px;
+      border-radius: 6px;
+      background: #e3e6f8;
+      color: #1f2937
+    }
+
+    #v-dash .xrowb button:disabled,
+    #v-dash .xbt:disabled {
+      opacity: .5;
+      cursor: not-allowed
+    }
+
+    #v-dash .xbp {
+      background: #0a47b8 !important;
+      color: #fff !important
+    }
+
+    #v-dash .xbg {
+      background: #047857 !important;
+      color: #fff !important
+    }
+
+    #v-dash .xb {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #e3e6f8;
+      color: #1f2937
+    }
+
+    #v-dash .xbb {
+      background: #dbe4fb;
+      color: #1d4ed8
+    }
+
+    #v-dash .xbm {
+      background: #d1f5ea;
+      color: #065f46
+    }
+
+    #v-dash .xbr {
+      background: #fee2e2;
+      color: #b91c1c
+    }
+
+    #v-dash .xba {
+      background: #fde8c8;
+      color: #92400e
+    }
+
+    #v-dash .xgr {
+      color: #047857
+    }
+
+    #v-dash .xrd {
+      color: #b91c1c
+    }
+
+    #v-dash .xday {
+      background: #f4f5fc;
+      border: 2px solid #eef0fb;
+      border-radius: 12px;
+      padding: 12px
+    }
+
+    #v-dash .xlg {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #dbe4fb;
+      color: #1d4ed8;
+      font-weight: 700;
+      font-size: 12px
+    }
+
+    #v-dash .tg.off,
+    #v-dash .tgl.off {
+      opacity: .35
+    }
+
+    #v-dash .acts a,
+    #v-dash .acts select {
+      cursor: pointer
+    }
+
+    #v-dash .chs span {
+      cursor: pointer
+    }
+
+    #v-dash .pg2 a {
+      cursor: pointer
+    }
+
+    #v-dash .acts select {
+      height: 36px;
+      border: 0;
+      border-radius: 6px;
+      background: #e3e6f8;
+      padding: 0 8px;
+      font: inherit;
+      font-size: 13px
+    }
+
+    #v-dash .lgk input {
+      width: auto
+    }
+
+    #toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #111827;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 12px;
+      display: none;
+      z-index: 99;
+      font-size: 13px;
+      max-width: 90vw
+    }
+
+    /* ===== PERBAIKAN: header lebih kecil & menu kiri seperti Portal Karyawan awal ===== */
+    #v-dash header {
+      height: 52px;
+      padding: 6px 18px;
+      gap: 14px;
+      position: sticky;
+      top: 0;
+      z-index: 30
+    }
+
+    #v-dash header .logo img {
+      height: 26px;
+      width: auto
+    }
+
+    #v-dash .ttl strong {
+      display: none
+    }
+
+    #v-dash .ttl span {
+      max-width: none;
+      white-space: nowrap;
+      font-size: 10px;
+      letter-spacing: .08em
+    }
+
+    #v-dash .status {
+      margin-left: 6px;
+      padding: 6px 12px;
+      font-size: 12px
+    }
+
+    #v-dash .sop {
+      padding: 8px 12px;
+      font-size: 12px
+    }
+
+    #v-dash .me i {
+      width: 30px;
+      height: 30px
+    }
+
+    #v-dash .wrap>* {
+      min-width: 0
+    }
+
+    @media(min-width:761px) {
+      #v-dash .wrap {
+        grid-template-columns: 276px 1fr;
+        min-height: calc(111.11vh - 52px)
+      }
+
+      #v-dash aside {
+        position: sticky;
+        top: 52px;
+        height: calc(111.11vh - 52px);
+        overflow-y: auto;
+        align-self: start;
+        padding: 14px
+      }
+    }
+
+    #v-dash .nav a,
+    #v-dash .nav a.first,
+    #v-dash .nav a.on,
+    #v-dash .nav a.first.on {
+      white-space: normal;
+      padding: 10px 12px;
+      font-size: 13.5px;
+      gap: 9px;
+      min-width: 0
+    }
+
+    #v-dash .nav a .pill {
+      flex: none;
+      white-space: nowrap;
+      margin-left: auto
+    }
+
+    @media(max-width:760px) {
+      #v-dash .wrap {
+        min-height: 0;
+        align-content: start
+      }
+
+      #v-dash aside {
+        align-self: start;
+        height: auto
+      }
+
+      #v-dash header {
+        height: auto;
+        min-height: 48px;
+        padding: 6px 12px;
+        gap: 10px
+      }
+
+      #v-dash .status {
+        margin-left: 0
+      }
+
+      #v-dash aside {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 6px;
+        overflow-x: auto;
+        padding: 8px 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, .04)
+      }
+
+      #v-dash .nav {
+        flex-direction: row;
+        flex: none;
+        gap: 6px
+      }
+
+      #v-dash .nav a,
+      #v-dash .nav a.first,
+      #v-dash .nav a.on,
+      #v-dash .nav a.first.on {
+        flex: none;
+        white-space: nowrap;
+        padding: 9px 12px
+      }
+
+      #v-dash .logout {
+        flex: none;
+        white-space: nowrap;
+        padding: 9px 14px
+      }
+
+      #v-dash section.main {
+        padding: 12px;
+        min-width: 0
+      }
+
+      #v-dash .prof {
+        flex-wrap: wrap;
+        border-radius: 14px
+      }
+
+      #v-dash .kpis {
+        margin-left: 0;
+        width: 100%;
+        flex-wrap: wrap
+      }
+    }
+
+    /* ===== PERBAIKAN: header halaman login sesuai desain ===== */
+    #v-login .top {
+      padding: 8px 24px;
+      flex-wrap: nowrap;
+      min-height: 60px
+    }
+
+    #v-login .logo {
+      gap: 8px;
+      font-weight: 500;
+      min-width: 0
+    }
+
+    #v-login .logo .wm {
+      margin-right: 10px
+    }
+
+    #v-login .wm b {
+      display: block;
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--ink)
+    }
+
+    #v-login .wm b span {
+      color: #2563eb
+    }
+
+    #v-login .logo .wm small {
+      font-size: 5.5px;
+      letter-spacing: .12em;
+      color: var(--mut);
+      margin-top: 3px;
+      max-width: none;
+      font-weight: 600
+    }
+
+    #v-login .logo img.lg {
+      width: 30px !important;
+      height: 30px !important;
+      border-radius: 0;
+      background: none;
+      display: block;
+      flex: none
+    }
+
+    #v-login .logo>div.tt {
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 1.15;
+      color: var(--ink)
+    }
+
+    #v-login .logo small {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      color: var(--mut);
+      max-width: 112px;
+      line-height: 1.3;
+      margin-top: 3px
+    }
+
+    #v-login .top>.b {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #e9f7f3;
+      color: #0b6b57;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      white-space: nowrap
+    }
+
+    @media(max-width:600px) {
+      #v-login .top {
+        padding: 8px 14px;
+        gap: 6px;
+        flex-wrap: wrap
+      }
+
+      #v-login .logo {
+        gap: 10px
+      }
+
+      #v-login .logo>div.tt {
+        font-size: 16px
+      }
+
+      #v-login .logo small {
+        font-size: 9px;
+        max-width: 92px
+      }
+
+      #v-login .top>.b {
+        font-size: 11px;
+        padding: 4px 10px;
+        white-space: nowrap;
+        margin: 0 auto 2px 0
+      }
+    }
+
+    /* ===== PERBAIKAN: header putih halaman login diperkecil ===== */
+    #v-login .top {
+      padding: 3px 20px;
+      min-height: 0;
+      gap: 8px
+    }
+
+    #v-login .logo {
+      gap: 6px
+    }
+
+    #v-login .logo img.lg {
+      width: 24px !important;
+      height: 24px !important
+    }
+
+    #v-login .logo .wm {
+      margin-right: 6px
+    }
+
+    #v-login .wm b {
+      font-size: 13px
+    }
+
+    #v-login .logo .wm small {
+      font-size: 5px;
+      margin-top: 2px
+    }
+
+    #v-login .logo>div.tt {
+      font-size: 14px;
+      line-height: 1.05
+    }
+
+    #v-login .logo>div.tt small {
+      font-size: 8.5px;
+      max-width: 92px;
+      margin-top: 1px;
+      line-height: 1.15;
+      letter-spacing: .05em
+    }
+
+    #v-login .top>.b {
+      font-size: 12px;
+      padding: 4px 12px
+    }
+
+    @media(max-width:600px) {
+      #v-login .top {
+        padding: 4px 12px
+      }
+
+      #v-login .logo>div.tt {
+        font-size: 14px
+      }
+
+      #v-login .top>.b {
+        font-size: 10px;
+        padding: 3px 9px
+      }
+    }
+
+    /* ===== PERBAIKAN: header login di HP satu baris, setinggi contoh admin ===== */
+    @media(max-width:600px) {
+      #v-login .top {
+        flex-wrap: nowrap;
+        padding: 6px 14px;
+        min-height: 44px
+      }
+
+      #v-login .top>.b {
+        display: none
+      }
+
+      #v-login .logo>div.tt small {
+        display: none
+      }
+
+      #v-login .logo>div.tt {
+        font-size: 16px;
+        line-height: 1.1
+      }
+
+      #v-login .logo img.lg {
+        width: 28px !important;
+        height: 28px !important
+      }
+
+      #v-login .wm b {
+        font-size: 15px
+      }
+
+      #v-login .logo .wm small {
+        font-size: 6px
+      }
+    }
+
+    /* ===== Zoom dimatikan (cubit/zoom dan ketuk dua kali) ===== */
+    html,
+    body {
+      touch-action: pan-x pan-y;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%
+    }
+
+    /* ===== Header login: ukuran disamakan dengan Admin Command Center (52px desktop, 46px HP) ===== */
+    #v-login .top {
+      height: 52px;
+      min-height: 0;
+      padding: 0 34px;
+      background: #fbfaff;
+      flex-wrap: nowrap;
+      gap: 12px;
+      box-shadow: 0 1px 3px rgba(19, 27, 46, .06)
+    }
+
+    #v-login .logo {
+      gap: 7px
+    }
+
+    #v-login .logo img.lg {
+      width: 28px !important;
+      height: 27px !important
+    }
+
+    #v-login .logo .wm {
+      margin-right: 0
+    }
+
+    #v-login .wm b {
+      font-size: 14px;
+      line-height: 1
+    }
+
+    #v-login .logo .wm small {
+      font-size: 5.5px;
+      margin-top: 2px;
+      letter-spacing: .12em;
+      font-weight: 600;
+      color: var(--pri)
+    }
+
+    #v-login .logo>div.tt {
+      margin-left: 23px;
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1.15
+    }
+
+    #v-login .logo>div.tt small {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      max-width: 110px;
+      margin-top: 4px;
+      line-height: 1.15
+    }
+
+    @media(max-width:860px) {
+      #v-login .top {
+        height: 46px;
+        padding: 0 16px
+      }
+
+      #v-login .logo img.lg {
+        width: 24px !important;
+        height: 23px !important
+      }
+
+      #v-login .logo>div.tt {
+        margin-left: 10px;
+        font-size: 16px
+      }
+
+      #v-login .logo>div.tt small {
+        display: none
+      }
+    }
+
+    @media(max-width:600px) {
+      #v-login .top>.b {
+        display: none
+      }
+    }
+
+    #v-dash .lgk {
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      margin-top: 14px
+    }
+
+    #v-dash .lgk input {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 24px !important;
+      height: 24px !important;
+      min-width: 24px;
+      margin: 0;
+      border-radius: 6px;
+      border: 2px solid #9ca3af;
+      background: #fff;
+      cursor: pointer;
+      position: relative;
+      flex: none
+    }
+
+    #v-dash .lgk input:checked {
+      background: #1d4ed8;
+      border-color: #1d4ed8
+    }
+
+    #v-dash .lgk input:checked::after {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 1px;
+      width: 6px;
+      height: 12px;
+      border: solid #fff;
+      border-width: 0 3px 3px 0;
+      transform: rotate(45deg)
+    }
+
+    /* ===== SAMA DENGAN WEBSITE UTAMA: tinggi header 56px, logo 26px, tulisan 17px ===== */
+    @media(min-width:601px) {
+      #v-login .top {
+        min-height: 56px;
+        height: 56px;
+        padding: 0 48px;
+        gap: 10px
+      }
+
+      #v-login .logo {
+        gap: 10px
+      }
+
+      #v-login .logo img.lg {
+        width: 26px !important;
+        height: 26px !important
+      }
+
+      #v-login .wm b {
+        font-size: 13px
+      }
+
+      #v-login .logo>div.tt {
+        font-size: 17px;
+        line-height: 1.1
+      }
+
+      #v-login .logo>div.tt small {
+        font-size: 8.5px
+      }
+    }
+
+    @media(min-width:761px) {
+      #v-dash header {
+        height: 56px;
+        padding: 0 24px;
+        box-sizing: border-box
+      }
+
+      #v-dash header .logo img {
+        height: 26px;
+        width: auto
+      }
+
+      #v-dash .wrap {
+        min-height: calc(111.11vh - 56px)
+      }
+
+      #v-dash aside {
+        top: 56px;
+        height: calc(111.11vh - 56px)
+      }
+    }
+  
+
+/* ===== blok style ===== */
+    #v-dash .bell:after {
+      display: none
+    }
+
+    #v-dash .bell.on:after {
+      display: block
+    }
+
+    #v-dash .rv-ch .r {
+      display: none
+    }
+
+    #v-dash #pf-nama,
+    #v-dash label.pfi,
+    #v-dash textarea.pfi {
+      background: #fff;
+      border: 1px solid #d1d5db;
+      cursor: text
+    }
+
+    #v-dash #pf-nama:focus,
+    #v-dash label.pfi:focus-within,
+    #v-dash textarea.pfi:focus {
+      border-color: #1d4ed8;
+      outline: 2px solid #bfdbfe
+    }
+
+    #v-dash label.pfi input {
+      flex: 1;
+      min-width: 0
+    }
+
+    #v-dash #pf-id {
+      background: #f1f2fb;
+      cursor: not-allowed
+    }
+
+    #v-dash .pf-av:hover {
+      filter: brightness(.95)
+    }
+
+    #v-dash .pf-av {
+      background-size: cover
+    }
+
+    #v-dash #pf-sert u {
+      text-decoration: none;
+      border-bottom: 1px dashed #6b7280;
+      cursor: pointer
+    }
+
+    @media(min-width:901px) {
+      #v-dash #p-riwayat .rr {
+        grid-template-columns: minmax(150px, 1.15fr) minmax(170px, 2fr) minmax(110px, 1fr) 84px minmax(110px, .9fr);
+        gap: 16px;
+        padding: 12px 18px;
+        align-items: center
+      }
+
+      #v-dash #p-riwayat .rr.th {
+        display: grid;
+        padding: 10px 18px;
+        font-size: 10.5px
+      }
+    }
+
+    #v-dash #p-riwayat .rr.th br {
+      display: none
+    }
+
+    #v-dash #p-riwayat .rr .id {
+      font-size: 12.5px;
+      white-space: nowrap
+    }
+
+    #v-dash #p-riwayat .rr small {
+      font-size: 11px;
+      margin-top: 2px
+    }
+
+    #v-dash #p-riwayat .rr h4 {
+      font-size: 13px;
+      margin-bottom: 2px
+    }
+
+    #v-dash #p-riwayat .rr h4+small {
+      font-size: 11.5px
+    }
+
+    #v-dash #p-riwayat .rr .au {
+      font-size: 10.5px;
+      margin-top: 3px
+    }
+
+    #v-dash #p-riwayat .rr .cat2,
+    #v-dash #p-riwayat .rr .tn {
+      font-size: 11.5px
+    }
+
+    #v-dash #p-riwayat .rr .rv2 .t {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      font-size: 12px
+    }
+  
+
+/* ===== blok style ===== */
+    /* Perkecil teks judul "EduService / INTERNAL & PARTNER PORTAL" di header login */
+    #v-login .logo>div.tt {
+      font-size: 14px !important;
+      line-height: 1.1 !important;
+      font-weight: 600 !important;
+      margin-left: 12px !important
+    }
+
+    #v-login .logo>div.tt small {
+      font-size: 8px !important;
+      letter-spacing: .05em !important;
+      max-width: none !important;
+      margin-top: 2px !important;
+      line-height: 1.1 !important;
+      white-space: nowrap
+    }
+
+    /* Koleksi & berkas: rapatkan jarak antar elemen kartu */
+    #v-dash .kg {
+      gap: 14px
+    }
+
+    #v-dash .kc {
+      padding: 14px
+    }
+
+    #v-dash .th2 {
+      height: 100px;
+      margin-bottom: 10px
+    }
+
+    #v-dash .th2 .ph {
+      top: 38%;
+      bottom: 10%
+    }
+
+    #v-dash .mt {
+      min-height: 0;
+      margin-bottom: 4px
+    }
+
+    #v-dash .kc h4 {
+      font-size: 15px;
+      line-height: 1.35;
+      margin-bottom: 6px
+    }
+
+    #v-dash .kc .ds {
+      min-height: 0;
+      margin-bottom: 8px;
+      line-height: 1.4
+    }
+
+    #v-dash .tgs {
+      min-height: 0;
+      gap: 6px;
+      margin-bottom: auto
+    }
+
+    #v-dash .tgs:empty {
+      display: none
+    }
+
+    #v-dash .kc .inf {
+      margin: 10px 0;
+      padding: 8px 10px
+    }
+
+    #v-dash .kc .kb {
+      margin-top: auto
+    }
+
+    #v-dash .kb a {
+      padding: 9px 8px
+    }
+
+    /* Seragamkan & kecilkan font header semua menu (Bursa, Dikerjakan, Revisi, Riwayat, Koleksi, Jadwal, Profil) */
+    #v-dash .bh h1,
+    #v-dash .ah h1,
+    #v-dash .rv-h h1,
+    #v-dash .rw-h h1,
+    #v-dash .kl-h h1,
+    #v-dash .jd-h h1,
+    #v-dash .pf-t h1 {
+      font-size: 22px !important;
+      font-weight: 600 !important;
+      line-height: 1.25 !important;
+      letter-spacing: -.005em !important;
+      margin-bottom: 6px !important
+    }
+
+    #v-dash .kl-h h1 span {
+      font-size: 11px !important;
+      padding: 3px 9px !important
+    }
+
+    #v-dash .bh p,
+    #v-dash .kl-h p,
+    #v-dash .jd-h p,
+    #v-dash .pf-t p,
+    #v-dash .ah p,
+    #v-dash .rv-h p,
+    #v-dash .rw-h p {
+      font-size: 13px !important;
+      line-height: 1.5 !important;
+      margin-top: 4px !important
+    }
+
+    #v-dash .eb {
+      font-size: 10px !important;
+      margin-bottom: 4px !important
+    }
+
+    #v-dash .bh .chip2,
+    #v-dash .bchip {
+      font-size: 11.5px !important;
+      padding: 4px 10px !important
+    }
+
+    #v-dash .kl-b a {
+      font-size: 12.5px !important;
+      padding: 10px 14px !important
+    }
+
+    /* kartu statistik Koleksi */
+    #v-dash .ks {
+      gap: 12px
+    }
+
+    #v-dash .ks .card {
+      min-height: 110px !important;
+      padding: 14px 16px !important
+    }
+
+    #v-dash .ks small {
+      font-size: 10.5px !important
+    }
+
+    #v-dash .ks .num {
+      font-size: 24px !important
+    }
+
+    #v-dash .ks p {
+      font-size: 12px !important
+    }
+
+    #v-dash .ks .ic {
+      width: 34px !important;
+      height: 34px !important
+    }
+
+    /* Kotak "Protokol Garansi EduService": perkecil sedikit */
+    #v-dash .pr {
+      padding: 16px 18px !important;
+      gap: 12px !important;
+      border-radius: 12px !important
+    }
+
+    #v-dash .pr .ic {
+      width: 38px !important;
+      height: 38px !important;
+      border-radius: 10px !important
+    }
+
+    #v-dash .pr .ic svg {
+      width: 18px;
+      height: 18px
+    }
+
+    #v-dash .pr h3 {
+      font-size: 14.5px !important;
+      gap: 6px !important
+    }
+
+    #v-dash .pr h3 span {
+      font-size: 9.5px !important;
+      padding: 2px 6px !important
+    }
+
+    #v-dash .pr p {
+      font-size: 12.5px !important;
+      line-height: 1.5 !important;
+      max-width: 480px !important;
+      margin-top: 2px !important
+    }
+
+    #v-dash .pr .sm {
+      font-size: 10px !important
+    }
+
+    #v-dash .pr .sm b {
+      font-size: 11.5px !important
+    }
+
+    #v-dash .pr .pg {
+      font-size: 12px !important;
+      padding: 8px 12px !important
+    }
+
+    @media(max-width:860px) {
+      #v-login .logo>div.tt {
+        font-size: 13px !important
+      }
+
+      #v-login .logo>div.tt small {
+        display: none !important
+      }
+    }
+
+    /* ===== Jadwal & Beban Kerja v2 (mengikuti desain "Main Interactive Weekly Schedule") ===== */
+    #v-dash .cal {
+      padding: 18px 20px 20px !important
+    }
+
+    #v-dash .cb1 {
+      display: flex !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      flex-wrap: wrap !important;
+      gap: 12px !important;
+      padding-bottom: 16px !important;
+      margin-bottom: 18px !important;
+      border-bottom: 1px solid #eef0f6
+    }
+
+    #v-dash .cb1>div:first-child {
+      display: flex !important;
+      align-items: center !important;
+      gap: 12px !important;
+      flex: 0 0 auto !important;
+      width: auto !important;
+      max-width: none !important
+    }
+
+    #v-dash .wk2 {
+      display: flex !important;
+      align-items: center;
+      justify-content: space-between !important;
+      gap: 18px !important;
+      height: 40px !important;
+      min-width: 230px;
+      width: auto !important;
+      padding: 0 12px !important;
+      border-radius: 10px !important;
+      background: #f1f2fb;
+      font-size: 13px !important;
+      font-weight: 600;
+      color: #1f2937
+    }
+
+    #v-dash .wk2>span[data-act] {
+      width: 24px;
+      height: 24px;
+      display: grid;
+      place-items: center;
+      border-radius: 6px;
+      font-size: 19px;
+      line-height: 1;
+      color: #374151
+    }
+
+    #v-dash .wk2>span[data-act]:hover {
+      background: #e3e6f8
+    }
+
+    #v-dash .wk2 #jd-rentang {
+      flex: none;
+      text-align: center;
+      white-space: nowrap
+    }
+
+    #v-dash .mg {
+      background: #dbe4fb !important;
+      color: #1d4ed8 !important;
+      font-size: 12.5px !important;
+      font-weight: 600;
+      padding: 10px 14px !important;
+      border-radius: 10px !important;
+      white-space: nowrap
+    }
+
+    #v-dash #jd-filter {
+      display: flex !important;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: flex-end
+    }
+
+    #v-dash #jd-filter .fp {
+      margin-left: 0 !important;
+      font-size: 12.5px !important;
+      padding: 9px 14px !important;
+      border-radius: 999px;
+      background: #f1f2fb;
+      color: #374151;
+      font-weight: 500;
+      white-space: nowrap
+    }
+
+    #v-dash #jd-filter .fp.on {
+      background: #1d4ed8;
+      color: #fff;
+      font-weight: 600
+    }
+
+    #v-dash .dy {
+      display: flex !important;
+      gap: 16px !important;
+      overflow-x: auto !important;
+      padding: 3px 3px 8px;
+      scroll-snap-type: x proximity
+    }
+
+    #v-dash .dc,
+    #v-dash .dc.sm {
+      flex: 0 0 205px !important;
+      min-height: 250px !important;
+      padding: 16px !important;
+      border-radius: 14px !important;
+      background: #f6f7fe;
+      border: 2px solid #eef0fb;
+      display: flex;
+      flex-direction: column;
+      scroll-snap-align: start
+    }
+
+    #v-dash .dc.ac {
+      background: #f0f4ff;
+      border-color: #8fb0f0;
+      box-shadow: 0 0 0 3px #dbe7fd
+    }
+
+    #v-dash .dc .dtop {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid #e6e9f7
+    }
+
+    #v-dash .dc .dh {
+      display: flex;
+      align-items: center;
+      font-size: 11px !important;
+      font-weight: 600;
+      letter-spacing: .06em;
+      color: #6b7280
+    }
+
+    #v-dash .dc.ac .dh {
+      color: #1d4ed8
+    }
+
+    #v-dash .dc .hi {
+      background: #1d4ed8;
+      color: #fff;
+      font-size: 9.5px !important;
+      font-weight: 700;
+      letter-spacing: .04em;
+      padding: 2px 8px;
+      border-radius: 99px;
+      margin-left: 6px
+    }
+
+    #v-dash .dc .dd {
+      font-size: 18px !important;
+      font-weight: 700;
+      color: #111827;
+      border: 0 !important;
+      padding: 0 !important;
+      margin: 3px 0 0 !important
+    }
+
+    #v-dash .dc .di {
+      width: 22px;
+      height: 22px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 5px
+    }
+
+    #v-dash .dc .di svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    #v-dash .dc .di.ok {
+      color: #047857
+    }
+
+    #v-dash .dc .di.wt {
+      color: #6b7280
+    }
+
+    #v-dash .dc .dot {
+      display: block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #047857
+    }
+
+    #v-dash .dc .sn,
+    #v-dash .dc.ac .sn {
+      font-size: 14.5px !important;
+      font-weight: 600;
+      color: #1d4ed8
+    }
+
+    #v-dash .dc .sn.am {
+      color: #92400e
+    }
+
+    #v-dash .dc .sn.mu {
+      color: #6b7280
+    }
+
+    #v-dash .dc .tm2 {
+      font-size: 15px !important;
+      font-weight: 600;
+      color: #111827;
+      margin: 3px 0 8px !important
+    }
+
+    #v-dash .dc .ds2 {
+      font-size: 12px !important;
+      font-weight: 500;
+      color: #047857;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      margin-bottom: 14px
+    }
+
+    #v-dash .dc .ds2 svg {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    #v-dash .dc .ds2.bl2 {
+      color: #1d4ed8
+    }
+
+    #v-dash .dc .ds2.gr {
+      color: #4b5563;
+      font-weight: 400
+    }
+
+    #v-dash .dc .ds2.am {
+      color: #b45309
+    }
+
+    #v-dash .dc .pk {
+      background: #dbe4fb;
+      color: #1d4ed8;
+      font-size: 12px !important;
+      font-weight: 600;
+      padding: 8px 10px !important;
+      border-radius: 8px;
+      margin: 0 0 12px !important;
+      display: flex;
+      gap: 6px;
+      align-items: center
+    }
+
+    #v-dash .dc .pk svg {
+      width: 14px;
+      height: 14px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    #v-dash .dc .wb {
+      display: block;
+      background: #1d4ed8;
+      color: #fff;
+      font-size: 13px !important;
+      font-weight: 600;
+      text-align: center;
+      padding: 11px !important;
+      border-radius: 8px;
+      margin-top: auto !important
+    }
+
+    #v-dash .dc .st2 {
+      margin-top: auto !important;
+      font-size: 11.5px !important;
+      font-weight: 500;
+      color: #374151;
+      background: #e3e6f8;
+      padding: 5px 12px !important;
+      border-radius: 99px;
+      align-self: flex-start
+    }
+
+    #v-dash .js .ft2 b.bad,
+    #v-dash .js .bl.bad {
+      color: #b91c1c
+    }
+
+    @media(max-width:700px) {
+      #v-dash .cb1 {
+        flex-direction: column !important;
+        align-items: stretch !important
+      }
+
+      #v-dash .cb1>div:first-child {
+        justify-content: space-between
+      }
+
+      #v-dash #jd-filter {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        justify-content: flex-start;
+        padding-bottom: 2px
+      }
+
+      #v-dash .dc,
+      #v-dash .dc.sm {
+        flex-basis: 180px !important
+      }
+    }
+  
+
+/* ===== blok style ===== */
+    /* ===== Header Portal Karyawan: urutan & posisi sesuai gambar contoh =====
+   [logo] [EduService / PORTAL KARYAWAN] ........ [Status] [lonceng] [nama + jabatan] [avatar] */
+    @media(min-width:761px) {
+      #v-dash header {
+        gap: 14px
+      }
+
+      #v-dash header .logo {
+        order: 0
+      }
+
+      #v-dash header .ttl {
+        order: 1;
+        display: block
+      }
+
+      #v-dash header .ttl strong {
+        display: block;
+        font-size: 13px;
+        font-weight: 600;
+        line-height: 1.2
+      }
+
+      #v-dash header .ttl span {
+        display: block;
+        max-width: 80px;
+        white-space: normal;
+        font-size: 10px;
+        line-height: 1.2;
+        letter-spacing: .06em
+      }
+
+      #v-dash header .sop {
+        order: 2
+      }
+
+      #v-dash header .status {
+        order: 3;
+        display: flex;
+        margin-left: auto;
+        padding: 6px 14px;
+        font-size: 12px;
+        white-space: nowrap
+      }
+
+      #v-dash header .bell {
+        order: 4;
+        margin-left: 6px
+      }
+
+      #v-dash header .me {
+        order: 5;
+        margin-left: 10px
+      }
+
+      #v-dash header .me div {
+        display: block
+      }
+
+      #v-dash header .me b {
+        font-size: 12px;
+        font-weight: 600
+      }
+
+      #v-dash header .me small {
+        display: block;
+        font-size: 11px
+      }
+    }
+  
+
+/* ===== blok style (id="rv-fig") ===== */
+    /* ===== Halaman Permintaan Revisi: mengikuti desain Figma ===== */
+    #v-dash #p-revisi {
+      gap: 20px
+    }
+
+    #v-dash #p-revisi .rv-h {
+      align-items: flex-end;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    #v-dash #p-revisi .rv-h .eb {
+      font-size: 10.5px !important;
+      letter-spacing: .07em;
+      color: #374151;
+      margin-bottom: 6px !important
+    }
+
+    #v-dash #p-revisi .rv-h .eb i {
+      width: 6px;
+      height: 6px;
+      background: #dc2626
+    }
+
+    #v-dash #p-revisi .rv-h h1 {
+      font-size: 30px !important;
+      font-weight: 500 !important;
+      letter-spacing: -.015em !important;
+      line-height: 1.2 !important;
+      margin: 0 !important;
+      color: #141a33
+    }
+
+    #v-dash #p-revisi .rv-ch {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 4px;
+      flex-wrap: wrap
+    }
+
+    #v-dash #p-revisi .rv-ch span {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 9px 15px;
+      border-radius: 999px;
+      display: flex;
+      gap: 8px;
+      align-items: center
+    }
+
+    #v-dash #p-revisi .rv-ch .r {
+      display: flex !important;
+      background: #fee2e2;
+      color: #b91c1c
+    }
+
+    #v-dash #p-revisi .rv-ch .r span {
+      padding: 0;
+      font-size: 12px
+    }
+
+    #v-dash #p-revisi .rv-ch .b {
+      background: #e0e4fa;
+      color: #374151;
+      font-weight: 500
+    }
+
+    #v-dash #p-revisi .rv-ch .b b {
+      color: #b91c1c;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: .02em
+    }
+
+    /* protokol garansi */
+    #v-dash #p-revisi .pr {
+      background: #eef0fb;
+      display: flex !important;
+      align-items: center;
+      gap: 18px !important;
+      padding: 22px 26px !important;
+      border-radius: 14px !important;
+      flex-wrap: nowrap
+    }
+
+    #v-dash #p-revisi .pr .ic {
+      width: 46px !important;
+      height: 46px !important;
+      border-radius: 12px !important;
+      background: #6ee7d0;
+      color: #065f46;
+      flex: none;
+      align-self: flex-start;
+      display: grid;
+      place-items: center
+    }
+
+    #v-dash #p-revisi .pr .ic svg {
+      width: 22px;
+      height: 22px
+    }
+
+    #v-dash #p-revisi .pr h3 {
+      font-size: 16px !important;
+      font-weight: 500 !important;
+      gap: 10px !important;
+      flex-wrap: wrap;
+      color: #141a33
+    }
+
+    #v-dash #p-revisi .pr h3 span {
+      font-size: 10px !important;
+      font-weight: 700;
+      background: #065f46;
+      color: #fff;
+      padding: 3px 8px !important;
+      border-radius: 4px;
+      letter-spacing: .04em
+    }
+
+    #v-dash #p-revisi .pr p {
+      font-size: 13px !important;
+      line-height: 1.65 !important;
+      max-width: 520px !important;
+      margin-top: 4px !important;
+      color: #374151
+    }
+
+    #v-dash #p-revisi .pr p b {
+      color: #1d4ed8;
+      font-weight: 600
+    }
+
+    #v-dash #p-revisi .pr .sm {
+      margin-left: auto !important;
+      text-align: left;
+      font-size: 10px !important;
+      font-weight: 600;
+      letter-spacing: .05em;
+      color: #4b5563;
+      white-space: nowrap;
+      flex: none
+    }
+
+    #v-dash #p-revisi .pr .sm b {
+      display: block;
+      color: #047857;
+      font-size: 12px !important;
+      margin-top: 3px;
+      letter-spacing: 0
+    }
+
+    #v-dash #p-revisi .pr .pg {
+      margin-left: 0 !important;
+      background: #fff;
+      font-size: 12px !important;
+      font-weight: 500;
+      padding: 10px 16px !important;
+      border-radius: 8px;
+      white-space: nowrap;
+      flex: none;
+      box-shadow: 0 1px 3px rgba(17, 24, 39, .06)
+    }
+
+    /* kartu tiket */
+    #v-dash #p-revisi .tkt {
+      padding: 0;
+      overflow: hidden;
+      border-radius: 16px;
+      box-shadow: 0 2px 14px rgba(42, 47, 122, .08);
+      margin-bottom: 6px
+    }
+
+    #v-dash #p-revisi .tkh {
+      background: #eef0fb;
+      padding: 22px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    #v-dash #p-revisi .tkh h3 {
+      font-size: 16px;
+      font-weight: 500;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin: 0 0 10px;
+      flex-wrap: wrap
+    }
+
+    #v-dash #p-revisi .tkh .pills {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap
+    }
+
+    #v-dash #p-revisi .urg {
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+      background: #fee2e2;
+      color: #b91c1c;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px
+    }
+
+    #v-dash #p-revisi .urg svg {
+      width: 12px;
+      height: 12px
+    }
+
+    #v-dash #p-revisi .urg.m {
+      background: #fde8c8;
+      color: #8a4b00
+    }
+
+    #v-dash #p-revisi .urg.n {
+      background: #e0e4fa;
+      color: #374151
+    }
+
+    #v-dash #p-revisi .urg.k {
+      background: #fff;
+      color: #374151;
+      box-shadow: inset 0 0 0 1px #d9dcf2
+    }
+
+    #v-dash #p-revisi .when {
+      display: flex;
+      gap: 8px;
+      font-size: 11.5px;
+      color: #374151;
+      max-width: 250px;
+      line-height: 1.5;
+      align-items: center
+    }
+
+    #v-dash #p-revisi .when svg {
+      width: 16px;
+      height: 16px;
+      flex: none;
+      color: #6b7280
+    }
+
+    #v-dash #p-revisi .tkb {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 340px;
+      gap: 30px;
+      padding: 26px 28px 30px;
+      align-items: start
+    }
+
+    #v-dash #p-revisi .pem {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      background: #f1f2fb;
+      border-radius: 12px;
+      padding: 13px 16px;
+      margin-bottom: 22px
+    }
+
+    #v-dash #p-revisi .pem .av {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: #dbe4fb;
+      color: #1d4ed8;
+      font-weight: 600;
+      font-size: 13px;
+      display: grid;
+      place-items: center;
+      flex: none
+    }
+
+    #v-dash #p-revisi .pem small {
+      display: block;
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: .07em;
+      color: #6b7280;
+      margin-bottom: 2px
+    }
+
+    #v-dash #p-revisi .pem b {
+      display: block;
+      font-size: 14px;
+      font-weight: 500;
+      color: #141a33
+    }
+
+    #v-dash #p-revisi .pem span {
+      display: block;
+      font-size: 12px;
+      color: #4b5563;
+      line-height: 1.4
+    }
+
+    #v-dash #p-revisi .fk {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      color: #4b5563;
+      margin-bottom: 8px
+    }
+
+    #v-dash #p-revisi .tkb h3.t {
+      font-size: 21px;
+      font-weight: 500;
+      line-height: 1.35;
+      margin: 0 0 24px;
+      color: #141a33
+    }
+
+    #v-dash #p-revisi .nh {
+      display: flex;
+      gap: 10px;
+      font-size: 13.5px;
+      font-weight: 500;
+      line-height: 1.5;
+      align-items: flex-start;
+      margin-bottom: 12px;
+      color: #141a33
+    }
+
+    #v-dash #p-revisi .nh svg {
+      width: 17px;
+      height: 17px;
+      color: #1d4ed8;
+      flex: none;
+      margin-top: 1px
+    }
+
+    #v-dash #p-revisi .nh em {
+      margin-left: auto;
+      font-style: normal;
+      font-size: 11.5px;
+      color: #4b5563;
+      font-weight: 500;
+      max-width: 90px;
+      line-height: 1.4;
+      text-align: right
+    }
+
+    #v-dash #p-revisi .qt {
+      background: #eef0fb;
+      border-radius: 12px;
+      padding: 18px 20px;
+      font-style: italic;
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: #1f2937;
+      margin-bottom: 16px;
+      position: relative;
+      overflow: hidden
+    }
+
+    #v-dash #p-revisi .qt:after {
+      content: "\201D";
+      position: absolute;
+      right: 14px;
+      top: -6px;
+      font-size: 64px;
+      font-weight: 700;
+      color: #e0e4fa;
+      font-style: normal;
+      line-height: 1
+    }
+
+    #v-dash #p-revisi .dlb {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      background: #eef0fb;
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 11px 14px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+      color: #141a33;
+      cursor: pointer
+    }
+
+    #v-dash #p-revisi .dlb svg {
+      width: 16px;
+      height: 16px;
+      color: #1d4ed8
+    }
+
+    #v-dash #p-revisi .dl2 {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      font-size: 12px;
+      color: #374151;
+      margin: 0 0 22px 14px;
+      cursor: pointer;
+      background: none;
+      padding: 0;
+      font-weight: 400;
+      text-align: left
+    }
+
+    #v-dash #p-revisi .dl2 svg {
+      width: 14px;
+      height: 14px;
+      flex: none
+    }
+
+    #v-dash #p-revisi .dl2.off {
+      cursor: default;
+      color: #9ca3af
+    }
+
+    #v-dash #p-revisi .vf {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      background: #f1f2fb;
+      border-radius: 12px;
+      padding: 16px 18px;
+      flex-wrap: wrap
+    }
+
+    #v-dash #p-revisi .vf .ic {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: #dbe4fb;
+      color: #1d4ed8;
+      display: grid;
+      place-items: center;
+      flex: none
+    }
+
+    #v-dash #p-revisi .vf .ic svg {
+      width: 17px;
+      height: 17px
+    }
+
+    #v-dash #p-revisi .vf .tx2 {
+      flex: 1;
+      min-width: 180px
+    }
+
+    #v-dash #p-revisi .vf b {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.45;
+      color: #141a33
+    }
+
+    #v-dash #p-revisi .vf small {
+      display: block;
+      font-size: 11.5px;
+      color: #4b5563;
+      line-height: 1.5;
+      margin-top: 2px
+    }
+
+    #v-dash #p-revisi .vf .ok {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #fde8c8;
+      color: #8a4b00;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      white-space: nowrap
+    }
+
+    #v-dash #p-revisi .vf .ok:before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor
+    }
+
+    /* form unggah */
+    #v-dash #p-revisi .fm {
+      background: #f1f2fb;
+      border-radius: 14px;
+      padding: 18px
+    }
+
+    #v-dash #p-revisi .fm .ft {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin-bottom: 14px
+    }
+
+    #v-dash #p-revisi .fm .ft .ic {
+      color: #1d4ed8;
+      flex: none;
+      margin-top: 1px
+    }
+
+    #v-dash #p-revisi .fm .ft .ic svg {
+      width: 18px;
+      height: 18px
+    }
+
+    #v-dash #p-revisi .fm h5 {
+      font-size: 15px;
+      font-weight: 500;
+      line-height: 1.4;
+      max-width: 150px;
+      margin: 0;
+      color: #141a33
+    }
+
+    #v-dash #p-revisi .fm .ft small {
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: .07em;
+      color: #4b5563;
+      margin: 3px 0 0 auto;
+      max-width: 64px;
+      line-height: 1.4
+    }
+
+    #v-dash #p-revisi .fm .lb {
+      font-size: 11.5px;
+      font-weight: 600;
+      margin: 0 0 8px;
+      color: #141a33
+    }
+
+    #v-dash #p-revisi .fm textarea.tx {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      background: #fff;
+      border: 0;
+      border-radius: 8px;
+      padding: 12px;
+      font: inherit;
+      font-size: 12.5px;
+      line-height: 1.65;
+      color: #1f2937;
+      height: 118px;
+      resize: vertical;
+      margin: 0 0 18px;
+      outline: none
+    }
+
+    #v-dash #p-revisi .fm textarea.tx:focus {
+      box-shadow: 0 0 0 2px #bfd0fa
+    }
+
+    #v-dash #p-revisi .fm .fc {
+      background: #fff;
+      border-radius: 8px;
+      padding: 10px 12px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      margin: 0 0 12px;
+      font-size: 11px;
+      color: #4b5563
+    }
+
+    #v-dash #p-revisi .fm .fc .ic {
+      background: #dbe4fb;
+      color: #1d4ed8;
+      width: 34px;
+      height: 34px;
+      border-radius: 7px;
+      display: grid;
+      place-items: center;
+      flex: none
+    }
+
+    #v-dash #p-revisi .fm .fc .ic svg {
+      width: 16px;
+      height: 16px
+    }
+
+    #v-dash #p-revisi .fm .fc .nm {
+      flex: 1;
+      min-width: 0
+    }
+
+    #v-dash #p-revisi .fm .fc b {
+      display: block;
+      font-weight: 500;
+      color: #141a33;
+      font-size: 11.5px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap
+    }
+
+    #v-dash #p-revisi .fm .fc button {
+      background: none;
+      padding: 4px;
+      border-radius: 6px;
+      display: grid;
+      place-items: center;
+      color: #6b7280;
+      cursor: pointer;
+      border: 0
+    }
+
+    #v-dash #p-revisi .fm .fc button.x {
+      color: #dc2626
+    }
+
+    #v-dash #p-revisi .fm .fc button svg {
+      width: 14px;
+      height: 14px
+    }
+
+    #v-dash #p-revisi .fm .pil {
+      background: #fff;
+      border: 1.5px dashed #c7cdea;
+      border-radius: 8px;
+      padding: 13px 12px;
+      text-align: center;
+      font-size: 12px;
+      color: #1d4ed8;
+      font-weight: 500;
+      margin: 0 0 12px;
+      cursor: pointer;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      box-sizing: border-box
+    }
+
+    #v-dash #p-revisi .fm .pil svg {
+      width: 16px;
+      height: 16px
+    }
+
+    #v-dash #p-revisi .fm .up2 {
+      background: #fff;
+      border-radius: 8px;
+      padding: 14px;
+      text-align: center;
+      font-size: 11px;
+      color: #6b7280;
+      line-height: 1.6;
+      margin: 0 0 18px;
+      cursor: pointer
+    }
+
+    #v-dash #p-revisi .fm .up2 svg {
+      width: 18px;
+      height: 18px;
+      color: #6b7280
+    }
+
+    #v-dash #p-revisi .fm .up2 b {
+      display: block;
+      color: #141a33;
+      font-weight: 500;
+      font-size: 11.5px;
+      margin: 3px 0 4px
+    }
+
+    #v-dash #p-revisi .fm .go {
+      width: 100%;
+      background: #1d4ed8;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 13px;
+      border-radius: 8px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      justify-content: center;
+      margin: 0 0 12px;
+      cursor: pointer;
+      border: 0
+    }
+
+    #v-dash #p-revisi .fm .go svg {
+      width: 15px;
+      height: 15px
+    }
+
+    #v-dash #p-revisi .fm .nt {
+      display: flex;
+      gap: 8px;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: #374151;
+      letter-spacing: .01em;
+      line-height: 1.5
+    }
+
+    #v-dash #p-revisi .fm .nt svg {
+      width: 14px;
+      height: 14px;
+      color: #047857;
+      flex: none
+    }
+
+    /* riwayat */
+    #v-dash #p-revisi .hs {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      margin-top: 14px;
+      flex-wrap: wrap
+    }
+
+    #v-dash #p-revisi .hs h2 {
+      font-size: 21px;
+      font-weight: 500;
+      color: #141a33;
+      margin: 0
+    }
+
+    #v-dash #p-revisi .hs p {
+      font-size: 11.5px;
+      color: #4b5563;
+      margin-top: 3px
+    }
+
+    #v-dash #p-revisi .hs .chip2 {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: #e3f6f1 !important;
+      color: #065f46;
+      font-size: 11.5px !important;
+      font-weight: 600;
+      padding: 6px 12px !important;
+      border-radius: 999px;
+      margin-bottom: 4px !important
+    }
+
+    #v-dash #p-revisi .hs .chip2:before {
+      display: none
+    }
+
+    #v-dash #p-revisi .hs .chip2 svg {
+      width: 15px;
+      height: 15px
+    }
+
+    #v-dash #p-revisi .tbl {
+      background: #fff;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 1px 8px rgba(17, 24, 39, .05)
+    }
+
+    #v-dash #p-revisi .tr {
+      display: grid;
+      grid-template-columns: 1.1fr 1.25fr 1.7fr 1.15fr 1.2fr .75fr;
+      gap: 16px;
+      padding: 0 20px;
+      align-items: center
+    }
+
+    #v-dash #p-revisi .tr.th {
+      display: grid;
+      background: #eef0fb;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      color: #374151;
+      padding: 13px 20px;
+      line-height: 1.4
+    }
+
+    #v-dash #p-revisi .tr:not(.th) {
+      padding: 18px 20px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      min-height: 0;
+      border-top: 1px solid #f0f1fa
+    }
+
+    #v-dash #p-revisi .tr b {
+      font-weight: 500;
+      display: block;
+      color: #141a33
+    }
+
+    #v-dash #p-revisi .tr small {
+      display: block;
+      font-size: 11px;
+      color: #4b5563;
+      margin-top: 2px;
+      line-height: 1.45
+    }
+
+    #v-dash #p-revisi .tr .mo {
+      font-family: ui-monospace, Menlo, monospace;
+      font-size: 10px;
+      color: #6b7280;
+      letter-spacing: .03em;
+      display: block;
+      line-height: 1.5;
+      word-break: break-all;
+      margin-top: 2px
+    }
+
+    #v-dash #p-revisi .tr .wk {
+      font-size: 11.5px;
+      color: #047857;
+      font-weight: 600;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      margin: 0 0 4px
+    }
+
+    #v-dash #p-revisi .tr .wk svg {
+      width: 13px;
+      height: 13px;
+      flex: none
+    }
+
+    #v-dash #p-revisi .tr .ac {
+      background: #6ee7d0;
+      color: #065f46;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      line-height: 1.3;
+      display: inline-block
+    }
+
+    #v-dash #p-revisi .tr .rt3 {
+      display: block;
+      text-align: right;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #6b7280
+    }
+
+
+    /* perbaikan kecil */
+    #v-dash #p-revisi .nh>span {
+      margin-left: 0 !important;
+      max-width: none !important;
+      font-size: 13.5px !important;
+      color: #141a33 !important;
+      font-weight: 500 !important;
+      line-height: 1.5 !important;
+      flex: 1;
+      min-width: 0
+    }
+
+    #v-dash #p-revisi .pem .av:before,
+    #v-dash #p-revisi .pem .av:after {
+      display: none !important;
+      content: none !important
+    }
+
+    #v-dash #p-revisi .tr .rt3 {
+      background: none !important;
+      padding: 0 !important
+    }
+
+    /* layar kecil: kolom ditumpuk */
+    @media(max-width:1039px) {
+      #v-dash #p-revisi .tkb {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 20px
+      }
+
+      #v-dash #p-revisi .tkh {
+        padding: 18px 20px
+      }
+
+      #v-dash #p-revisi .pr {
+        flex-wrap: wrap !important
+      }
+
+      #v-dash #p-revisi .pr .sm {
+        margin-left: 0 !important
+      }
+
+      #v-dash #p-revisi .tr {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 10px 16px
+      }
+
+      #v-dash #p-revisi .tr.th {
+        display: none !important
+      }
+
+      #v-dash #p-revisi .tr .rt3 {
+        text-align: left
+      }
+
+      #v-dash #p-revisi .rv-h h1 {
+        font-size: 24px !important
+      }
+    }
+  
+
+/* ===== blok style ===== */
+    /* Kotak Protokol Garansi: lebar ke samping tetap, tinggi dipipihkan */
+    #v-dash #p-revisi .pr { padding: 8px 14px !important; gap: 10px !important; min-height: 0 !important; margin-top: 8px !important; margin-bottom: 12px !important; align-items: center !important }
+    #v-dash #p-revisi .pr .ic { width: 30px !important; height: 30px !important; min-width: 30px }
+    #v-dash #p-revisi .pr .ic svg { width: 15px !important; height: 15px !important }
+    #v-dash #p-revisi .pr > div:nth-child(2) { flex: 1 1 0; min-width: 0 }
+    #v-dash #p-revisi .pr h3 { font-size: 13px !important; margin: 0 0 2px !important; line-height: 1.3 !important }
+    #v-dash #p-revisi .pr p { font-size: 11px !important; margin: 0 !important; line-height: 1.4 !important; max-width: none !important }
+    #v-dash #p-revisi .pr .sm { font-size: 10px !important }
+    #v-dash #p-revisi .pr .sm b { font-size: 12px !important }
+    #v-dash #p-revisi .pr .pg { padding: 5px 10px !important; font-size: 11.5px !important }
+  
+
+/* ===== blok style ===== */
+    /* Tombol SOP & Jeda Istirahat diperkecil */
+    #v-dash header #sopbtn, #v-dash header #jedabtn { padding: 5px 9px; font-size: 11px; gap: 5px; border-radius: 6px; white-space: nowrap }
+    #v-dash header #sopbtn svg { width: 13px; height: 13px }
+    /* Kotak Tugas Aktif / Revisi SLA / Tugas Selesai diperkecil */
+    #v-dash .kpis { gap: 8px }
+    #v-dash .kpi { min-width: 90px; padding: 5px 9px; gap: 7px; font-size: 10.5px; line-height: 1.3; border-radius: 7px }
+    #v-dash .kpi b { font-size: 12px }
+    #v-dash .kpi svg { width: 14px; height: 14px }
+    /* Halaman Tugas Sedang Dikerjakan: judul diturunkan, kotak diperkecil */
+    #v-dash #p-aktif { padding-top: 28px }
+    #v-dash #p-aktif .mini { gap: 8px }
+    #v-dash #p-aktif .mini .card { padding: 6px 10px; gap: 8px; min-width: 0; min-height: 0; border-radius: 8px; font-size: 10.5px; line-height: 1.3 }
+    #v-dash #p-aktif .mini .card b { font-size: 12px }
+    #v-dash #p-aktif .mini .ic { width: 26px; height: 26px; min-width: 26px; border-radius: 6px }
+    #v-dash #p-aktif .mini .ic svg { width: 13px; height: 13px }
+    /* Tombol Tukar Shift & Atur Ketersediaan diperkecil */
+    #v-dash #p-jadwal .jd-b { gap: 8px }
+    #v-dash #p-jadwal .jd-b a { padding: 6px 11px; min-height: 0; font-size: 11px; gap: 6px; border-radius: 7px }
+    #v-dash #p-jadwal .jd-b a svg { width: 13px; height: 13px }
+    /* Form pengajuan */
+    #m-pengajuan .pgf { max-width: 440px; width: 100%; max-height: 102.22vh; overflow-y: auto }
+    #m-pengajuan .pg-sub { font-size: 12px; color: #6b7280; margin-top: 3px }
+    #m-pengajuan .fl2 { margin: 12px 0 6px }
+    #m-pengajuan .pg-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: #eef1fb; padding: 4px; border-radius: 10px }
+    #m-pengajuan .pg-tabs button { border: 0; background: transparent; padding: 8px 6px; border-radius: 7px; font: 600 12px inherit; font-family: inherit; color: #4b5563; cursor: pointer }
+    #m-pengajuan .pg-tabs button.on { background: #1d4ed8; color: #fff }
+    #m-pengajuan .pg-list { display: flex; flex-direction: column; gap: 6px; max-height: 176px; overflow-y: auto }
+    #m-pengajuan .pg-org { display: flex; flex-shrink: 0; align-items: center; gap: 10px; text-align: left; border: 1.5px solid #e5e7eb; background: #fff; border-radius: 10px; padding: 8px 10px; cursor: pointer; font-family: inherit; color: #111827 }
+    #m-pengajuan .pg-org.on { border-color: #1d4ed8; background: #eff4ff }
+    #m-pengajuan .pg-org .pg-av { width: 32px; height: 32px; flex-shrink: 0; border-radius: 50%; display: grid; place-items: center; background: #dbe4ff; color: #1d4ed8; font-size: 11px; font-weight: 700 }
+    #m-pengajuan .pg-org .nm { flex: 1; min-width: 0; font-size: 12.5px }
+    #m-pengajuan .pg-org .pg-sf { font-size: 11px; font-weight: 700; color: #0b6b57; text-align: right }
+    #m-pengajuan .pg-org small { display: block; font-size: 10.5px; font-weight: 500; color: #6b7280 }
+    #m-pengajuan .pg-kosong { font-size: 12px; color: #92400e; background: #fef3c7; border-radius: 8px; padding: 10px }
+    #m-pengajuan textarea.pfi { height: 70px; padding: 10px }
+    /* Tampilan awal (login) */
+    #v-login #login .lx { min-height:111.11vh; width:100%; display:flex; flex-direction:column; background:#f9f8ff; color:#111a2e; text-align:left; font-family:Inter,system-ui,sans-serif }
+    #v-login #login .lx * { box-sizing:border-box; margin:0; padding:0 }
+    #v-login #login .lx h1,#v-login #login .lx h3,#v-login #login .lx label,#v-login #login .lx .lx-tt,#v-login #login .lx .lx-go,#v-login #login .lx .lx-stat b { font-family:'Plus Jakarta Sans',Inter,system-ui,sans-serif }
+    #v-login #login .lx .lx-top { position:sticky; top:0; z-index:50; display:flex; justify-content:space-between; align-items:center; gap:12px; padding:0 48px; height:56px; background:rgba(255,255,255,.9); backdrop-filter:blur(10px); box-shadow:0 4px 18px rgba(30,60,120,.08); border-radius:0 0 18px 18px }
+    #v-login #login .lx .lx-brand { display:flex; align-items:center; gap:10px }
+    #v-login #login .lx .lx-brand img { width:26px; height:26px; object-fit:contain; border-radius:8px }
+    #v-login #login .lx .lx-wm b { display:block; font-size:13px; line-height:1.1 }
+    #v-login #login .lx .lx-wm span { color:#2563eb }
+    #v-login #login .lx .lx-wm small { display:block; font-size:6.2px; font-weight:700; color:#555; letter-spacing:.5px; margin-top:2px }
+    #v-login #login .lx .lx-tt { margin-left:8px; font-size:17px; font-weight:600; letter-spacing:-.3px; line-height:1.1 }
+    #v-login #login .lx .lx-tt small { display:block; font-size:8px; letter-spacing:.5px; color:#454b5c; line-height:1.1; margin-top:2px }
+    #v-login #login .lx .lx-secure { display:flex; align-items:center; gap:5px; font-size:12px; font-weight:600; color:#0b6b57; background:#eef3fd; padding:5px 10px; border-radius:99px }
+    #v-login #login .lx .lx-main { flex:1; display:grid; grid-template-columns:minmax(0,7fr) minmax(0,10fr); gap:32px; align-content:center; align-items:start; width:100%; max-width:1280px; margin:0 auto; padding:40px }
+    #v-login #login .lx .lx-sop { background:#f2f2ff; border-radius:12px; padding:24px; box-shadow:0 1px 4px rgba(20,30,80,.06) }
+    #v-login #login .lx .lx-head { display:flex; align-items:center; gap:8px }
+    #v-login #login .lx .lx-ic { width:40px; height:40px; flex-shrink:0; display:grid; place-items:center; border-radius:8px; background:#dbe1ff }
+    #v-login #login .lx .lx-head > div { flex:1; min-width:0 }
+    #v-login #login .lx .lx-head h3,#v-login #login .lx .lx-hr h3 { font-size:16px; font-weight:700 }
+    #v-login #login .lx .lx-head small { display:block; font-size:11.5px; font-weight:600; color:#454b5c; letter-spacing:.3px }
+    #v-login #login .lx .lx-wajib { font-size:12px; font-weight:600; color:#0b6b57; background:#e8effd; padding:4px 9px; border-radius:99px; white-space:nowrap }
+    #v-login #login .lx .lx-intro { margin:22px 0 18px; font-size:14px; line-height:1.55; color:#454b5c }
+    #v-login #login .lx ul { list-style:none; display:flex; flex-direction:column; gap:6px }
+    #v-login #login .lx li { display:flex; gap:5px; font-size:12.5px; line-height:1.45; color:#454b5c }
+    #v-login #login .lx li svg { flex-shrink:0; color:#1d4ed8; margin-top:1px }
+    #v-login #login .lx li b { color:#111a2e }
+    #v-login #login .lx .lx-stat { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:22px }
+    #v-login #login .lx .lx-stat div { background:#fff; border-radius:8px; padding:12px 8px }
+    #v-login #login .lx .lx-stat small { display:block; font-size:10.5px; font-weight:600; letter-spacing:.5px; color:#454b5c; margin-bottom:6px }
+    #v-login #login .lx .lx-stat b { font-size:16px }
+    #v-login #login .lx .lx-hr { display:flex; align-items:center; gap:10px; margin-top:24px; background:#fff; border-radius:12px; padding:20px 16px; box-shadow:0 1px 4px rgba(20,30,80,.06) }
+    #v-login #login .lx .lx-hr > svg { flex-shrink:0; color:#6b7280 }
+    #v-login #login .lx .lx-hr > div { flex:1 }
+    #v-login #login .lx .lx-hr small { font-size:12.5px; color:#454b5c }
+    #v-login #login .lx .lx-hr button { width:auto; border:0; border-radius:8px; background:#e9ecff; color:#111a2e; font:500 13px Inter,system-ui,sans-serif; padding:9px 8px; cursor:pointer; white-space:nowrap }
+    #v-login #login .lx .lx-card { background:#fff; border-radius:12px; padding:34px 32px; box-shadow:0 4px 14px rgba(20,30,80,.1) }
+    #v-login #login .lx h1 { font-size:32px; font-weight:700; letter-spacing:-.8px; line-height:1.2 }
+    #v-login #login .lx .lx-sub { margin:6px 0 26px; font-size:16px; line-height:1.6; color:#454b5c }
+    #v-login #login .lx label { display:block; font-size:16px; font-weight:700; margin:0; color:#111a2e }
+    #v-login #login .lx .lx-row { display:flex; justify-content:space-between; align-items:center; margin-top:20px }
+    #v-login #login .lx .lx-lupa { width:auto; border:0; background:none; font:13px Inter,system-ui,sans-serif; color:#454b5c; cursor:pointer }
+    #v-login #login .lx .lx-in { display:flex; align-items:center; gap:10px; margin-top:10px; padding:0 14px; height:44px; background:#fff; border-radius:8px; box-shadow:0 1px 5px rgba(20,30,80,.09); color:#6b7280 }
+    #v-login #login .lx .lx-in:focus-within { box-shadow:0 0 0 2px #2563eb }
+    #v-login #login .lx .lx-in svg { flex-shrink:0 }
+    #v-login #login .lx .lx-in input { flex:1; min-width:0; width:auto; height:100%; border:0; outline:0; background:transparent; box-shadow:none; font-size:14px; color:#111a2e }
+    #v-login #login .lx .lx-in input::placeholder { color:#b9bdd0 }
+    #v-login #login .lx .lx-eye { width:auto; display:flex; border:0; background:none; color:#6b7280; cursor:pointer }
+    #v-login #login .lx .lx-eye.on { color:#2563eb }
+    #v-login #login .lx .lx-go { display:block; width:100%; margin-top:16px; height:48px; border:0; border-radius:8px; background:#2563eb; color:#fff; font-size:20px; font-weight:600; cursor:pointer }
+    #v-login #login .lx .lx-go:disabled { opacity:.6 }
+    #v-login #login .lx .lx-foot { display:flex; justify-content:center; align-items:center; gap:5px; margin-top:22px; font-size:12.5px; color:#454b5c }
+    #v-login #login .lx .lx-foot svg { color:#0b6b57; flex-shrink:0 }
+    @media (max-width:860px) {
+      #v-login #login .lx .lx-main { grid-template-columns:minmax(0,1fr); padding:16px; gap:16px }
+      #v-login #login .lx .lx-card { order:-1; padding:22px 18px }
+      #v-login #login .lx .lx-top { padding:0 16px; height:52px; flex-wrap:nowrap }
+      #v-login #login .lx h1 { font-size:24px }
+    }
+    /* Jendela Keluar Akun diperkecil */
+    #v-dash #m-out { padding: 12px; align-items: safe center; overflow-y: auto }
+    #v-dash #m-out .lgc { width: 100%; max-width: 420px; max-height: calc(111.11vh - 24px); max-height: calc(100dvh - 24px); overflow-y: auto; margin: auto; border-radius: 12px }
+    #v-dash #m-out .lgb { padding: 14px 16px }
+    #v-dash #m-out .lgt { gap: 10px; margin: 0; flex-wrap: nowrap }
+    #v-dash #m-out .lgt .ic { width: 32px; height: 32px; min-width: 32px; border-radius: 8px }
+    #v-dash #m-out .lgt .ic svg { width: 16px; height: 16px }
+    #v-dash #m-out .lgt small { font-size: 9px }
+    #v-dash #m-out .lgt h2 { font-size: 16px; line-height: 1.25; margin: 1px 0 3px }
+    #v-dash #m-out .lgt p { font-size: 11px; line-height: 1.45; margin: 0 }
+    #v-dash #m-out .eid { display: none }
+    #v-dash #m-out .lgs { margin-top: 10px; padding: 9px; border-radius: 9px }
+    #v-dash #m-out .lgs .h { font-size: 11.5px; margin: 0 0 6px; padding: 0 }
+    #v-dash #m-out .lgs .h span { font-size: 8.5px; padding: 2px 6px }
+    #v-dash #m-out .lr { padding: 6px 9px; gap: 8px; margin: 0 0 5px; min-height: 0; border-radius: 7px }
+    #v-dash #m-out .lr svg { width: 14px; height: 14px }
+    #v-dash #m-out .lr small { font-size: 8.5px }
+    #v-dash #m-out .lr b { font-size: 11px; line-height: 1.35 }
+    #v-dash #m-out .lr .st { font-size: 9.5px; padding: 2px 7px; white-space: nowrap }
+    #v-dash #m-out .lgk { margin: 6px 0 0; padding: 0; gap: 7px; font-size: 10.5px; line-height: 1.4 }
+    #v-dash #m-out .lgk input { width: 14px !important; height: 14px !important; min-width: 14px; flex: 0 0 14px; margin: 1px 0 0; border-radius: 3px; border-width: 1.5px }
+    #v-dash #m-out .lgk input:checked::after { left: 3.5px; top: 0.5px; width: 3px; height: 7px; border-width: 0 2px 2px 0 }
+    #v-dash #m-out .lgn { margin-top: 8px; padding: 7px 9px; gap: 7px; font-size: 10px; line-height: 1.4; border-radius: 7px }
+    #v-dash #m-out .lgn svg { width: 13px; height: 13px; min-width: 13px }
+    #v-dash #m-out .lga { margin-top: 10px; padding: 0; gap: 7px }
+    #v-dash #m-out .lga button { padding: 7px 12px; min-height: 0; font-size: 11.5px; border-radius: 7px }
+    #v-dash #m-out .lga button svg { width: 13px; height: 13px }
+    #v-dash #m-out .lgf { padding: 7px 16px; font-size: 9px; gap: 8px }
+    /* Shift seluruh karyawan */
+    #v-dash #p-jadwal #jd-tim { margin: 12px 0 }
+    #v-dash #p-jadwal .tm-judul { font-size: 12px; font-weight: 700; margin-bottom: 7px }
+    #v-dash #p-jadwal .tm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px }
+    #v-dash #p-jadwal .tm-box { background: #f2f4ff; border-radius: 9px; padding: 9px 11px; font-size: 12px }
+    #v-dash #p-jadwal .tm-box small { display: block; font-size: 10.5px; color: #6b7280; margin-bottom: 4px }
+    #v-dash #p-jadwal .tm-box span { display: block; line-height: 1.6; overflow-wrap: anywhere }
+    #v-dash #p-jadwal .tm-box span.tm-me { font-weight: 700; color: #1d4ed8 }
+    #v-dash #p-jadwal .tm-info { font-size: 12px; color: #92400e; background: #fef3c7; border-radius: 8px; padding: 9px 11px }
+    #v-dash #p-jadwal .tm-rekan { margin: 7px 0; display: flex; flex-direction: column; gap: 3px }
+    #v-dash #p-jadwal .tm-rekan span { font-size: 10px; line-height: 1.35; background: #eef1fb; color: #374151; border-radius: 5px; padding: 3px 6px; overflow-wrap: anywhere }
+    /* Halaman Bursa: judul diturunkan */
+    #v-dash #p-bursa { padding-top: 32px }
+    #v-dash #p-bursa .bs-ket { display: block; margin-top: 5px; font-style: normal; font-size: 10.5px; line-height: 1.4; color: #6b7280 }
+    /* Menu samping: tetap satu baris walau ada label jumlah */
+    @media (min-width: 861px) {
+      #v-dash [id^="nb-"] { font-size: 9.5px !important; line-height: 1.3; padding: 1px 6px !important; margin-left: auto; white-space: nowrap; flex-shrink: 0 }
+      #v-dash .nav a:has(> .pill), #v-dash .nav a.on:has(> .pill) { white-space: nowrap !important; gap: 8px !important; padding-right: 8px !important; font-size: 13px !important; letter-spacing: -.1px }
+      #v-dash .nav a > .pill { margin-left: auto; flex-shrink: 0 }
+    }
+    /* Tombol Tukar Shift & Standby sedikit diperbesar */
+    #v-dash #p-jadwal .jd-b { gap: 10px }
+    #v-dash #p-jadwal .jd-b a { padding: 10px 16px; font-size: 13px; gap: 7px; border-radius: 8px }
+    #v-dash #p-jadwal .jd-b a svg { width: 15px; height: 15px }
+    #v-dash #p-jadwal .tk-item { margin-bottom: 8px }
+    #v-dash #p-jadwal .tk-aksi { display: flex; gap: 7px; margin-top: 8px }
+    #v-dash #p-jadwal .tk-aksi button { width: auto; border: 0; border-radius: 7px; padding: 7px 16px; font: 600 12px Inter, system-ui, sans-serif; background: #fee2e2; color: #b91c1c; cursor: pointer }
+    #v-dash #p-jadwal .tk-aksi button.ya { background: #1d4ed8; color: #fff }
+    #v-dash #p-jadwal .tk-aksi button:disabled { opacity: .6 }
+    #v-dash #p-jadwal .tk-tanda { margin-top: 7px; font-size: 10.5px; font-weight: 700; color: #1d4ed8; overflow-wrap: anywhere }
+    /* Label status tugas (otomatis) */
+    #v-dash .st-lbl { display: inline-block; padding: 5px 12px; margin-right: 4px; border-radius: 99px; font-size: 11.5px; font-weight: 700; background: #fef3c7; color: #92400e }
+    #v-dash .st-lbl.ok { background: #d1fae5; color: #065f46 }
+    #v-dash .st-lbl.rv { background: #fee2e2; color: #b91c1c }
+  
+
+/* ===== blok style (id="fix-sop-revisi") ===== */
+    /* SOP Jam Kerja: teks biru saja, tanpa latar biru dan tanpa titik hitam */
+    #v-dash .sop.blue { background: transparent !important; color: #1d4ed8 !important; padding: 8px 4px !important; font-weight: 700; box-shadow: none }
+    #v-dash .sop.blue i { display: none !important }
+    /* Permintaan Revisi: judul turun mendekati Protokol Garansi, Riwayat naik mendekati juga */
+    #v-dash #p-revisi { padding-top: 28px; gap: 14px }
+    #v-dash #p-revisi .rv-ch .r { display: none !important }
+    #v-dash #p-revisi .rv-h { margin-bottom: 0 }
+    #v-dash #p-revisi #rv-list:empty { display: none }
+    #v-dash #p-revisi .pr { margin-top: 0 !important; margin-bottom: 0 !important }
+    #v-dash #p-revisi .hs { margin-top: 10px }
+  
+
+/* ===== blok style (id="fix-rekening") ===== */
+    #m-bank .bk-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: #eef1fb; padding: 4px; border-radius: 10px }
+    #m-bank .bk-tabs button { border: 0; background: transparent; padding: 9px 6px; border-radius: 7px; font: 600 13px inherit; font-family: inherit; color: #4b5563; cursor: pointer }
+    #m-bank .bk-tabs button.on { background: #1d4ed8; color: #fff }
+    #m-bank .fl2 { margin: 12px 0 6px }
+    #m-bank select.pfi { height: 40px }
+  
+
+/* ===== blok style (id="fix-posisi-atas") ===== */
+    /* Semua halaman: judul/isi paling atas dimulai di tinggi yang sama (sejajar "Ringkasan & Antrean Tugas") */
+    @media (min-width: 761px) {
+      #v-dash section.main, #v-dash section.main.pb { padding-top: 28px !important }
+    }
+  
+    /* SOP Jam Kerja: digeser ke kanan, sejajar dengan teks "PORTAL MANDIRI KONSULTAN AKADEMIK" (posisi vertikal tetap) */
+    @media (min-width: 761px) {
+      #v-dash header #sopjam { position: relative; left: 56.3px }
+    }
+
+    /* ===== Halaman login: ukuran teks & kotak sedang-besar (desktop) ===== */
+    @media (min-width: 861px) {
+      #v-login #login .lx .lx-main { max-width: 1360px; gap: 38px; padding: 44px 48px; align-items: center }
+      #v-login #login .lx .lx-sop { padding: 30px }
+      #v-login #login .lx .lx-ic { width: 44px; height: 44px }
+      #v-login #login .lx .lx-head h3, #v-login #login .lx .lx-hr h3 { font-size: 18.5px }
+      #v-login #login .lx .lx-head small { font-size: 12.5px }
+      #v-login #login .lx .lx-wajib { font-size: 13px; padding: 5px 12px }
+      #v-login #login .lx .lx-intro { font-size: 15.5px; margin: 22px 0 18px }
+      #v-login #login .lx ul { gap: 12px }
+      #v-login #login .lx li { font-size: 14.5px; gap: 8px; line-height: 1.5 }
+      #v-login #login .lx li svg { width: 19px; height: 19px }
+      #v-login #login .lx .lx-stat { gap: 12px; margin-top: 24px }
+      #v-login #login .lx .lx-stat div { padding: 15px 14px }
+      #v-login #login .lx .lx-stat small { font-size: 12px }
+      #v-login #login .lx .lx-stat b { font-size: 18.5px }
+      #v-login #login .lx .lx-hr { padding: 22px 19px; gap: 14px; margin-top: 24px }
+      #v-login #login .lx .lx-hr small { font-size: 13.5px }
+      #v-login #login .lx .lx-hr button { font-size: 14.5px; padding: 11px 16px; background: #25d366; color: #fff; font-weight: 600 }
+      #v-login #login .lx .lx-card { padding: 44px 42px; max-width: 680px; width: 100%; justify-self: center }
+      #v-login #login .lx h1 { font-size: 35px; letter-spacing: -.7px }
+      #v-login #login .lx .lx-sub { font-size: 17.5px; margin: 8px 0 30px; line-height: 1.6 }
+      #v-login #login .lx label { font-size: 16.5px }
+      #v-login #login .lx .lx-row { margin-top: 20px }
+      #v-login #login .lx .lx-lupa { font-size: 14.5px; color: #1d4ed8; font-weight: 600 }
+      #v-login #login .lx .lx-in { height: 54px; margin-top: 11px; padding: 0 16px }
+      #v-login #login .lx .lx-in input { font-size: 16px }
+      #v-login #login .lx .lx-go { height: 56px; font-size: 20px; margin-top: 22px }
+      #v-login #login .lx .lx-foot { font-size: 14px; margin-top: 24px }
+    }
+
+    /* ===== Koleksi: kotak putih = pratinjau isi berkas ===== */
+    #v-dash .th2 { height: 150px; margin-bottom: 10px }
+    #v-dash .th2 .ph {
+      left: 12px; right: 12px; top: 40px; bottom: 10px;
+      background: rgba(255, 255, 255, .94); border-radius: 6px;
+      border: 1px solid rgba(100, 116, 139, .25);
+      padding: 7px 9px; overflow: hidden; font-size: 10px; line-height: 1.45; color: #1f2937;
+      -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent)
+    }
+    #v-dash .th2 .ph.code { font-family: ui-monospace, Consolas, monospace; font-size: 9.5px; white-space: pre; color: #0f172a }
+    #v-dash .th2 .ph.code .cm { color: #059669 }
+    #v-dash .th2 .ph.code .kw { color: #1d4ed8; font-weight: 600 }
+    #v-dash .th2 .ph b { display: block; font-size: 10.5px; margin-bottom: 2px; color: #111827 }
+    #v-dash .th2 .ph ol { margin: 0; padding-left: 14px }
+    #v-dash .th2 .ph table { border-collapse: collapse; width: 100%; font-size: 9px }
+    #v-dash .th2 .ph td, #v-dash .th2 .ph th { border: 1px solid #e5e7eb; padding: 1px 4px; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 90px }
+    #v-dash .th2 .ph th { background: #eef2ff }
+    #v-dash .th2 .ph .sl { border-radius: 4px; padding: 6px 8px; height: 100%; display: flex; flex-direction: column; gap: 3px }
+    #v-dash .th2 .ph .sl b { color: inherit; font-size: 11px }
+    #v-dash .th2 .ph .sl span { opacity: .85 }
+    #v-dash .th2 .ph.link { color: #1d4ed8; word-break: break-all }
+    
+
+/* ===== blok style (id="zoom90") ===== */
+html{zoom:.9}
+
+/* ===== blok style (id="tarik-css") ===== */
+#v-dash .tk{margin:8px 4px 2px;display:flex;flex-direction:column;align-items:flex-end;gap:3px;text-align:right}
+#v-dash .tk a{color:#1d4ed8;font-size:13px;font-weight:600;text-decoration:none}
+#v-dash .tk a:hover{text-decoration:underline}
+#v-dash .tk a.off{color:#9ca3af;pointer-events:none;cursor:not-allowed;text-decoration:none}
+#v-dash .tk small{color:#6b7280;font-size:12px}

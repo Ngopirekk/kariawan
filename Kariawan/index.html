@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
+  <title>EduService - Portal Karyawan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png"
+    href="images/gambar-1.png">
+</head>
+
+<body>
+  <!-- HALAMAN 1: LOGIN -->
+  <div id="v-login">
+    <section id="login">
+      <div class="lx">
+      <header class="lx-top">
+        <div class="lx-brand"><img class="lg" alt="EduService"
+            src="images/gambar-1.png"
+           ><div class="lx-wm"><b>Edu<span>Service</span></b><small>ACADEMIC SOLUTIONS</small></div>
+          <div class="lx-tt">EduService<small>INTERNAL &amp;<br>PARTNER PORTAL</small></div></div>
+        <span class="lx-secure"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.2 7.8 8 9 4.8-1.2 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>Koneksi Terenkripsi (HTTPS)</span>
+      </header>
+      <div class="lx-main">
+        <div class="lx-left">
+          <div class="lx-sop">
+            <div class="lx-head"><span class="lx-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 2.4 2.2 3.2-.2.6 3.2 2.7 1.8-1.3 3 1.3 3-2.7 1.8-.6 3.2-3.2-.2L12 22l-2.4-2.2-3.2.2-.6-3.2-2.7-1.8 1.3-3-1.3-3 2.7-1.8.6-3.2 3.2.2z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <div><h3>SOP Karyawan In-House</h3><small>SOP 2024 / Standar Mutu Akademik</small></div><span class="lx-wajib">Wajib Dipatuhi</span></div>
+            <p class="lx-intro">Pedoman operasional standar bagi konsultan akademik in-house dalam menangani tugas &amp; riset klien secara bertanggung jawab:</p>
+            <ul>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><p><b>Turnitin &lt; 15%:</b> Batas maksimal plagiarisme ketat dan wajib melampirkan Similarity Report resmi.</p></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.2 7.8 8 9 4.8-1.2 8-4.5 8-9V6z"/></svg><p><b>Kerahasiaan Data:</b> Berkas mahasiswa terenkripsi &amp; dilarang membagikan kontak atau identitas pribadi.</p></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4M9 2h6"/></svg><p><b>Respons Kilat ≤ 4 Jam:</b> Penyelesaian permintaan revisi mahasiswa maksimal 4 jam kerja.</p></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2-1.5-5-2-9-1.5v14c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5v-14c-4-.5-7 0-9 1.5zM12 6v14"/></svg><p><b>Rujukan Bereputasi:</b> Wajib berbasis referensi jurnal terverifikasi (Scopus, SINTA, DOAJ).</p></li>
+            </ul>
+            <div class="lx-stat"><div><small>MAX PLAGIARISME</small><b>&lt; 15% Similarity</b></div><div><small>SLA REVISI</small><b>≤ 4 Jam Kerja</b></div></div>
+          </div>
+          <div class="lx-hr"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v5H4zM17 14h3v5h-3zM20 19c0 2-3 2-6 2"/></svg>
+            <div><h3>Kendala Akses Kerja?</h3><small>Lupa NIK atau reset PIN kerja? Hubungi Admin lewat WhatsApp.</small></div>
+            <button type="button" onclick="kirimHR('hubungi_hr')">Hubungi HR</button></div>
+        </div>
+        <div class="lx-card">
+          <h1>Masuk Portal Karyawan Tetap</h1>
+          <p class="lx-sub">Akses antrean pengerjaan tugas, log revisi, dan komunikasi pengerjaan tugas mahasiswa secara aman.</p>
+          <label for="nik">Nomor Induk Karyawan (NIK)</label>
+          <div class="lx-in"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="15" rx="2"/><path d="M10 6V3h4v3M7 17c0-2 4-2 4 0M14 12h4M14 16h4"/><circle cx="9" cy="12" r="1.5"/></svg><input id="nik" placeholder="EDU-STAFF-......" autocomplete="off"></div>
+          <div class="lx-row"><label for="pw">Kata Sandi</label><button type="button" class="lx-lupa" onclick="kirimHR('reset_sandi')">Lupa PIN / Sandi?</button></div>
+          <div class="lx-in"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 15v2"/></svg><input id="pw" type="password" placeholder="Masukkan kata sandi terverifikasi" autocomplete="new-password">
+            <button type="button" class="lx-eye" aria-label="Tampilkan kata sandi" onclick="var i=document.getElementById('pw');i.type=i.type==='password'?'text':'password';this.classList.toggle('on')"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+          <p id="lerr" role="alert" style="display:none;color:#dc2626;font-size:13px;margin-top:12px"></p>
+          <button type="button" class="bp lx-go" onclick="masuk()">Masuk ke Dashboard &rarr;</button>
+          <p class="lx-foot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Sesi terenkripsi &amp; diverifikasi akun EduService</p>
+        </div>
+      </div>
+    </div>
+    </section>
+  </div>
+
+  <!-- HALAMAN 2: DASHBOARD -->
+  <div id="v-dash" hidden>
+
+
+    <div class="shm mdl" id="m-serah" hidden>
+      <div class="shc" style="max-width:520px">
+        <div class="sh-h">
+          <div><span class="pl">Verifikasi Akhir Sebelum Kirim</span>
+            <h2>Konfirmasi Serah Terima Hasil</h2>
+            <div class="mt2" id="sr-info"></div>
+          </div><button type="button" class="sh-x" onclick="md()">&#10005;</button>
+        </div>
+        <div class="fl2">RINGKASAN TINDAKAN / CATATAN UNTUK KLIEN</div><textarea id="sr-ring" class="pfi"
+          style="height:70px;padding:10px" placeholder="Contoh: Diagram REST API ditambahkan di slide 10..."></textarea>
+        <div class="fl2" style="margin-top:12px">BERKAS HASIL (WAJIB, MAKS. 25 MB)</div><input type="file"
+          id="sr-file" class="pfi" style="padding-top:8px">
+        <div class="fl2" style="margin-top:14px">VERIFIKASI KEPATUHAN MUTU (WAJIB DICENTANG)</div>
+        <label class="lgk"><input type="checkbox" class="sr-c"><span>Format &amp; desain sesuai permintaan
+            klien</span></label><label class="lgk"><input type="checkbox" class="sr-c"><span>Bebas plagiarisme (Turnitin
+            &lt; 15%)</span></label><label class="lgk"><input type="checkbox" class="sr-c"><span>Seluruh permintaan di
+            catatan klien sudah dipenuhi</span></label>
+        <p id="sr-err" style="display:none;color:#b91c1c;font-size:13px;margin-top:8px"></p>
+        <div class="sh-a"><button type="button" class="c" onclick="md()">Batal</button><button type="button" class="y"
+            id="sr-ok" onclick="kirimHasil()">Konfirmasi &amp; Kirim Hasil</button></div>
+      </div>
+    </div>
+    <div class="shm mdl" id="m-detail" hidden>
+      <div class="shc" style="max-width:520px">
+        <div class="sh-h">
+          <div>
+            <h2 id="dt-title">Detail</h2>
+          </div><button type="button" class="sh-x" onclick="md()">&#10005;</button>
+        </div>
+        <div id="dt-body"></div>
+      </div>
+    </div>
+    <div class="shm mdl" id="m-chat" hidden>
+      <div class="shc" style="max-width:520px">
+        <div class="sh-h">
+          <div>
+            <h2 id="ch-title">Chat ke Klien</h2>
+          </div><button type="button" class="sh-x" onclick="chatTutup()">&#10005;</button>
+        </div>
+        <div id="ch-list" style="max-height:55.56vh;overflow:auto;display:flex;flex-direction:column;gap:8px;padding:4px 2px"></div>
+        <div style="display:flex;gap:8px;margin-top:12px">
+          <button type="button" id="ch-at" title="Kirim foto / gambar / PDF" onclick="document.getElementById('ch-f').click()" style="padding:10px 12px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;cursor:pointer">&#128206;</button><input type="file" id="ch-f" accept="image/*,application/pdf" hidden onchange="chatLampir(this.files[0]);this.value=''">
+          <input id="ch-in" type="text" placeholder="Tulis balasan untuk klien..." style="flex:1;padding:10px 12px;border:1px solid #cbd5e1;border-radius:10px;font:inherit" onkeydown="if(event.key==='Enter')chatKirim()">
+          <button type="button" id="ch-go" onclick="chatKirim()" style="padding:10px 16px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-weight:600;cursor:pointer">Kirim</button>
+        </div>
+      </div>
+    </div>
+    <div class="shm mdl" id="m-klaim" hidden>
+      <div class="shc" style="max-width:420px">
+        <div class="sh-h">
+          <div>
+            <h2>Aturan Klaim Tugas</h2>
+          </div><button type="button" class="sh-x" onclick="md()">&#10005;</button>
+        </div>
+        <p><b>Kuota maksimal sesuai pengaturan profil.</b> Selesaikan atau kirim hasil tugas lama untuk membuka slot
+          baru.</p><br>
+        <p><b>Siapa cepat dia dapat.</b> Jika tugas sudah diambil orang lain, klaim ditolak otomatis.</p><br>
+        <p><b>Patuhi tenggat &amp; SOP mutu.</b> Turnitin &lt; 15%, kerahasiaan data klien, dan rujukan bereputasi.</p>
+      </div>
+    </div>
+    <div class="shm mdl" id="m-kl" hidden>
+      <div class="shc" style="max-width:480px;max-height:102.22vh;overflow-y:auto">
+        <div class="sh-h">
+          <div>
+            <h2 id="klf-title">Tambah Referensi</h2>
+          </div><button type="button" class="sh-x" onclick="md()">&#10005;</button>
+        </div>
+        <div class="fl2">JUDUL</div><input id="klf-judul" class="pfi" maxlength="120" placeholder="Contoh: Template PPT Sidang Skripsi">
+        <div class="fl2">KATEGORI</div>
+        <select id="klf-kat" class="pfi"><option value="ppt">Template PPT</option><option value="syntax">Syntax &amp; Olah Data</option><option value="format">Kaidah Format &amp; Ejaan</option><option value="jurnal">Bank Jurnal &amp; Literatur</option></select>
+        <div class="fl2">KETERANGAN</div><textarea id="klf-ket" class="pfi" maxlength="300" placeholder="Isi singkat berkas / cara memakainya"></textarea>
+        <div class="fl2">TAG (PISAHKAN DENGAN KOMA)</div><input id="klf-tags" class="pfi" maxlength="120" placeholder="SPSS, Regresi, APA 7">
+        <div class="fl2">BERKAS (APA SAJA)</div>
+        <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><button type="button" class="c" style="padding:9px 14px;border-radius:8px;border:0;background:#dfe4fa;font-weight:600;cursor:pointer" onclick="document.getElementById('kl-file').click()">Pilih Berkas</button><small id="klf-file-n">Belum ada berkas</small></div>
+        <div class="fl2">ATAU TAUTAN</div><input id="klf-tautan" class="pfi" maxlength="400" placeholder="https://...">
+        <div class="fl2">ATAU ISI TEKS / SINTAKS</div><textarea id="klf-teks" class="pfi" style="min-height:90px" placeholder="Tempel isi sintaks atau template berupa teks"></textarea>
+        <div class="sh-a"><button type="button" class="c" id="klf-hapus" style="display:none;color:#b91c1c" data-act="kldel">Hapus</button><button type="button" class="c" onclick="md()">Batal</button><button type="button" class="y" id="klf-simpan" onclick="klSimpan()">Simpan</button></div>
+      </div>
+    </div>
+    <div class="shm mdl" id="m-pengajuan" hidden>
+      <div class="shc pgf">
+        <div class="sh-h">
+          <div>
+            <h2>Form Pengajuan</h2>
+            <p class="pg-sub">Pilih jenis pengajuan dan rekan yang dituju.</p>
+          </div><button type="button" class="sh-x" onclick="md()">&#10005;</button>
+        </div>
+        <input type="hidden" id="pg-jenis" value="Tukar Shift">
+        <div class="fl2">JENIS PENGAJUAN</div>
+        <div class="pg-tabs">
+          <button type="button" data-pgj="Tukar Shift">&#8644; Tukar Shift</button>
+          <button type="button" data-pgj="Standby / Ketersediaan">&#9200; Standby / Ketersediaan</button>
+        </div>
+        <div class="fl2" id="pg-lbl">TUKAR SHIFT DENGAN</div>
+        <div id="pg-list" class="pg-list"></div>
+        <div class="fl2">TANGGAL</div><input type="date" id="pg-tgl" class="pfi">
+        <div class="fl2">CATATAN / ALASAN</div><textarea id="pg-cat" class="pfi" maxlength="300"
+          placeholder="Contoh: ada jadwal kuliah pagi"></textarea>
+        <div class="sh-a"><button type="button" class="c" onclick="md()">Batal</button><button type="button" class="y"
+            id="pg-kirim" onclick="simpanPengajuan()">Kirim Pengajuan</button></div>
+      </div>
+    </div>
+    <div class="shm mdl" id="m-bank" hidden>
+      <div class="shc" style="max-width:420px">
+        <div class="sh-h">
+          <div>
+            <h2>Rekening Pencairan Honor</h2>
+          </div><button type="button" class="sh-x" onclick="md()">&#10005;</button>
+        </div>
+        <div class="fl2">JENIS REKENING</div>
+        <div class="bk-tabs"><button type="button" data-bkj="Bank">Bank</button><button type="button" data-bkj="E-Wallet">E-Wallet</button></div>
+        <div class="fl2" id="bk-lbl1">NAMA BANK</div>
+        <select id="bk-prov" class="pfi"></select>
+        <input id="bk-lain" class="pfi" style="margin-top:6px" placeholder="Tulis nama bank / e-wallet" hidden>
+        <div class="fl2" id="bk-lbl2">NOMOR REKENING</div>
+        <input id="bk-no" class="pfi" inputmode="numeric" maxlength="24" autocomplete="off">
+        <div class="fl2">ATAS NAMA</div>
+        <input id="bk-an" class="pfi" maxlength="60" autocomplete="off" placeholder="Sesuai nama pemilik rekening / akun">
+        <p id="bk-err" style="display:none;color:#b91c1c;font-size:13px;margin-top:8px"></p>
+        <div class="sh-a"><button type="button" class="c" onclick="md()">Batal</button><button type="button" class="y" onclick="bankSimpan()">Simpan Rekening</button></div>
+      </div>
+    </div>
+    <div class="shm mdl" id="m-sandi" hidden>
+      <div class="shc" style="max-width:420px">
+        <div class="sh-h">
+          <div>
+            <h2>Ganti Kata Sandi</h2>
+          </div><button type="button" class="sh-x" onclick="md()">&#10005;</button>
+        </div>
+        <div class="fl2">SANDI BARU (MIN. 6 KARAKTER)</div><input type="password" id="sd-baru" class="pfi"
+          autocomplete="new-password">
+        <div class="fl2" style="margin-top:10px">ULANGI SANDI BARU</div><input type="password" id="sd-ulang" class="pfi"
+          autocomplete="new-password">
+        <p id="sd-err" style="display:none;color:#b91c1c;font-size:13px;margin-top:8px"></p>
+        <div class="sh-a"><button type="button" class="c" onclick="md()">Batal</button><button type="button" class="y"
+            onclick="gantiSandi()">Simpan Sandi</button></div>
+      </div>
+    </div>
+    <div class="shm mdl" id="m-mfa" hidden>
+      <div class="shc" style="max-width:420px">
+        <div class="sh-h">
+          <div>
+            <h2>Aktifkan Verifikasi 2 Langkah</h2>
+          </div><button type="button" class="sh-x" onclick="md()">&#10005;</button>
+        </div>
+        <p style="font-size:13px;margin:0 0 10px">1. Buka Google atau Microsoft Authenticator, pilih tambah akun, lalu
+          pindai kode QR ini.</p>
+        <div style="text-align:center"><img id="mfa-qr" alt="Kode QR 2FA" width="180" height="180"
+            style="background:#fff;border-radius:8px;padding:6px"></div>
+        <p style="font-size:12px;margin:8px 0">Tidak bisa memindai? Masukkan kunci ini manual:<br><code id="mfa-secret"
+            style="word-break:break-all;user-select:all"></code></p>
+        <p style="font-size:13px;margin:10px 0 6px">2. Masukkan 6 digit kode dari aplikasi.</p>
+        <input id="mfa-kode" class="pfi" inputmode="numeric" maxlength="6" autocomplete="one-time-code"
+          placeholder="123456">
+        <p id="mfa-err" style="display:none;color:#b91c1c;font-size:13px;margin-top:8px"></p>
+        <div class="sh-a"><button type="button" class="c" onclick="md()">Batal</button><button type="button" class="y"
+            onclick="mfaVerifikasi()">Aktifkan</button></div>
+      </div>
+    </div>
+    <div class="shm mdl" id="m-mfalogin" hidden>
+      <div class="shc" style="max-width:420px">
+        <div class="sh-h">
+          <div>
+            <h2>Verifikasi 2 Langkah</h2>
+          </div><button type="button" class="sh-x" onclick="mfaBatal()">&#10005;</button>
+        </div>
+        <p style="font-size:13px;margin:0 0 10px">Masukkan 6 digit kode dari aplikasi Authenticator kamu.</p>
+        <input id="ml-kode" class="pfi" inputmode="numeric" maxlength="6" autocomplete="one-time-code"
+          placeholder="123456">
+        <p id="ml-err" style="display:none;color:#b91c1c;font-size:13px;margin-top:8px"></p>
+        <div class="sh-a"><button type="button" class="c" onclick="mfaBatal()">Batal</button><button type="button"
+            class="y" onclick="mfaMasuk()">Verifikasi</button></div>
+      </div>
+    </div>
+    <div class="lgm mdl" id="m-out" hidden>
+      <div class="lgc" role="dialog" aria-label="Konfirmasi Keluar Akun">
+        <div class="lgb">
+          <div class="lgt">
+            <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24">
+                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+              </svg></div>
+            <div><small>KEAMANAN AKUN EDUSERVICE</small>
+              <h2>Konfirmasi Keluar Akun</h2>
+              <p>Apakah Anda yakin ingin keluar dari Portal Karyawan EduService? Pastikan seluruh pengerjaan tugas aktif
+                telah disimpan atau draf hasil file telah diunggah.</p>
+            </div>
+            <span class="eid" id="lo-id">ID: -</span>
+          </div>
+          <div class="lgs">
+            <div class="h">Ringkasan Status Sebelum Keluar<span id="lo-sync">SINKRON OTOMATIS</span></div>
+            <div class="lr"><svg width="18" height="18" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+              <div><small>STATUS SHIFT KERJA</small><b id="lo-shift">-</b></div><span class="st g">Tersedia</span>
+            </div>
+            <div class="lr"><svg width="18" height="18" viewBox="0 0 24 24" style="color:#1d4ed8">
+                <path d="M7 18a5 5 0 0 1-.5-10A6 6 0 0 1 18 9a4.5 4.5 0 0 1 0 9zM9 13l2 2 4-4" />
+              </svg>
+              <div><small>TUGAS BERJALAN SAAT INI</small><b id="lo-tugas">-</b></div><span class="st n">Tersimpan di
+                Cloud</span>
+            </div>
+            <div class="lr"><svg width="18" height="18" viewBox="0 0 24 24" style="color:#92400e">
+                <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4" />
+              </svg>
+              <div><small>ANTREAN TINDAK LANJUT</small><b>Tiket Revisi Klien</b></div><span class="st r"
+                id="lo-rev">-</span>
+            </div>
+            <label class="lgk"><input type="checkbox" id="lg-shift" checked><span>Otomatis ubah status menjadi
+                <b>Nonaktif / Selesai Shift</b> di sistem operasional saat logout</span></label>
+          </div>
+          <div class="lgn"><svg width="16" height="16" viewBox="0 0 24 24">
+              <rect x="4" y="11" width="16" height="10" rx="2" />
+              <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+            </svg>Sesi Anda akan diakhiri di perangkat ini untuk menjaga privasi dan keamanan akun EduService.</div>
+          <div class="lga"><button type="button" class="c" onclick="md()">Batal / Tetap di Sini</button><button
+              type="button" class="y" onclick="md();keluar()"><svg width="16" height="16" viewBox="0 0 24 24">
+                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+              </svg>Ya, Keluar Akun</button></div>
+        </div>
+        <div class="lgf"><span>SOP Layanan Akademik Konsultan v2.4</span><span>Koneksi HTTPS Terenkripsi</span></div>
+      </div>
+    </div>
+    <div class="sopm mdl" id="m-sop" class="sopm mdl" hidden>
+      <div class="sopc" role="dialog" aria-label="Standar Layanan Operasional (SOP) Shift">
+        <h3><svg width="20" height="20" viewBox="0 0 24 24">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM9 12l2 2 4-4" />
+          </svg>Standar Layanan Operasional (SOP) Shift</h3>
+        <ul>
+          <li><svg width="20" height="20" viewBox="0 0 24 24">
+              <circle cx="12" cy="13" r="8" />
+              <path d="M12 9v4l2 2M9 2h6" />
+            </svg><span><b>Maksimal Respon 15 Menit:</b> Pesanan kilat yang masuk wajib dikonfirmasi maksimal 15 menit
+              setelah masuk antrean.</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24">
+              <path d="M3 8h14v5a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5zM17 9h2a2 2 0 0 1 0 5h-2M6 2v3M10 2v3M14 2v3" />
+            </svg><span><b>Istirahat Terencana:</b> Konsultan berhak jeda 60 menit dengan menekan 'Jeda Istirahat' di
+              navigasi atas.</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24">
+              <path d="M12 3 2 20h20zM12 10v4M12 17v.5" />
+            </svg><span><b>Standby Weekend:</b> Wajib mengaktifkan koneksi seluler/email pengerjaan cepat saat status
+              siaga aktif.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <header>
+      <div class="logo"><img alt="EduService"
+          src="images/gambar-1.png"
+          style="width:30px;height:30px;object-fit:contain">
+        <div><b>Edu<span>Service</span></b><small>ACADEMIC SOLUTIONS</small></div>
+      </div>
+      <div class="ttl"><strong>EduService</strong><span>PORTAL KARYAWAN</span></div>
+      <div class="status">Status: <b id="top-status">-</b></div>
+      <a href="#" class="sop" id="sopbtn" onclick="return openSop(true)"><svg width="16" height="16"
+          viewBox="0 0 24 24">
+          <path d="M2 4h7a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H2zM22 4h-7a3 3 0 0 0-3 3v14a2 2 0 0 1 2-2h8z" />
+        </svg>Panduan SOP Pengerjaan</a>
+      <a href="#" class="sop" id="jedabtn" onclick="return jeda()">Jeda Istirahat</a>
+      <a href="#" class="sop blue" id="sopjam" hidden onclick="return openSop(true)">SOP Jam Kerja</a>
+      <a href="#" class="bell" onclick="return bell()"><svg width="20" height="20" viewBox="0 0 24 24">
+          <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4" />
+        </svg></a>
+      <div class="me">
+        <div><b id="me-nama">Karyawan</b><small id="me-sub">Karyawan</small></div><i><svg width="16" height="16"
+            viewBox="0 0 24 24">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 21c0-4 4-6 8-6s8 2 8 6" />
+          </svg></i>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <aside>
+        <nav class="nav">
+          <a href="#" class="on first" data-page="ringkasan" onclick="return showPage('ringkasan')"><svg width="20"
+              height="20" viewBox="0 0 24 24">
+              <rect x="3" y="3" width="7" height="7" rx="1" />
+              <rect x="14" y="3" width="7" height="7" rx="1" />
+              <rect x="3" y="14" width="7" height="7" rx="1" />
+              <rect x="14" y="14" width="7" height="7" rx="1" />
+            </svg>Ringkasan &amp; Antrean Tugas</a>
+          <a href="#" data-page="bursa" onclick="return showPage('bursa')"><svg width="20" height="20"
+              viewBox="0 0 24 24">
+              <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h6M14 3l5 5v3M8 11h6M8 15h3" />
+              <circle cx="18" cy="18" r="3" />
+            </svg>Bursa Tugas Masuk<span class="pill p1" id="nb-bursa">0 Baru</span></a>
+          <a href="#" data-page="aktif" onclick="return showPage('aktif')"><svg width="20" height="20"
+              viewBox="0 0 24 24">
+              <rect x="4" y="4" width="16" height="17" rx="2" />
+              <path d="M9 4V2h6v2M9 13l2 2 4-4" />
+            </svg>Tugas Sedang Dikerjakan<span class="pill p2" id="nb-tugas">0 Aktif</span></a>
+          <a href="#" data-page="revisi" onclick="return showPage('revisi')"><svg width="20" height="20"
+              viewBox="0 0 24 24">
+              <rect x="3" y="4" width="18" height="14" rx="2" />
+              <path d="m8 14 3-3 2 2 3-4M8 21h8" />
+            </svg>Permintaan Revisi<span class="pill p3" id="nb-revisi">0 Butuh Respon</span></a>
+          <a href="#" data-page="riwayat" onclick="return showPage('riwayat')"><svg width="20" height="20"
+              viewBox="0 0 24 24">
+              <path d="M4 4h14v10M4 4v16h8M8 9h6M8 13h3" />
+              <circle cx="17" cy="17" r="4" />
+            </svg>Riwayat Pekerjaan &amp; Audit</a>
+          <a href="#" data-page="koleksi" onclick="return showPage('koleksi')"><svg width="20" height="20"
+              viewBox="0 0 24 24">
+              <path d="M7 7V4h14v13h-3M3 7h14v13H3z" />
+            </svg>Koleksi Berkas &amp; Referensi</a>
+          <a href="#" data-page="jadwal" onclick="return showPage('jadwal')"><svg width="20" height="20"
+              viewBox="0 0 24 24">
+              <rect x="4" y="5" width="16" height="16" rx="2" />
+              <path d="M8 3v4M16 3v4M4 10h16M9 15l2 2 4-4" />
+            </svg>Jadwal Shift &amp; Beban Kerja</a>
+          <a href="#" data-page="profil" onclick="return showPage('profil')"><svg width="20" height="20"
+              viewBox="0 0 24 24">
+              <circle cx="9" cy="8" r="3.5" />
+              <path d="M2 20c0-4 3-6 7-6M16 16h5M18.5 13.5v5" />
+            </svg>Pengaturan Akun &amp; Profil</a>
+        </nav>
+        <a href="#" class="logout" onclick="return openLogout(true)"><svg width="16" height="16" viewBox="0 0 24 24">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+          </svg>Keluar Akun</a>
+      </aside>
+
+      <section class="main" id="p-ringkasan">
+        <div class="card prof">
+          <div class="av" id="rk-av">DP</div>
+          <div>
+            <h2><u style="text-decoration:none" id="rk-nama">-</u> <span class="chip" id="rk-shift">-</span></h2>
+            <p>Konsultan Tugas SMA/SMK &amp; Kuliah Dasar • Kuota Beban: <b id="rk-kuota">0/5 Tugas</b></p>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><svg width="18" height="18" viewBox="0 0 24 24" style="color:#1d4ed8">
+                <rect x="4" y="4" width="16" height="16" rx="2" />
+                <path d="m8 12 3 3 5-6" />
+              </svg>
+              <div><b id="rk-n-aktif">0</b>Tugas Aktif</div>
+            </div>
+            <div class="kpi"><svg width="18" height="18" viewBox="0 0 24 24" style="color:#dc2626">
+                <path d="M12 3 2 20h20zM12 10v4M12 17v.5" />
+              </svg>
+              <div><b style="color:#b91c1c" id="rk-n-revisi">0</b>Revisi SLA</div>
+            </div>
+            <div class="kpi"><svg width="18" height="18" viewBox="0 0 24 24" style="color:#92400e;fill:#92400e">
+                <path d="m12 2 3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z" />
+              </svg>
+              <div><b id="rk-n-selesai">0</b>Tugas Selesai</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cols">
+          <div class="stack">
+            <div class="card">
+              <div class="hd"><svg width="20" height="20" viewBox="0 0 24 24">
+                  <rect x="4" y="4" width="16" height="17" rx="2" />
+                  <path d="M9 4V2h6v2M9 13l2 2 4-4" />
+                </svg>
+                <h3>Tugas Sedang Dikerjakan</h3><span class="tag amber" id="rk-sisa">-</span>
+              </div>
+              <div id="rk-aktif"></div>
+            </div>
+            <div class="card rev">
+              <div class="hd"><svg width="20" height="20" viewBox="0 0 24 24" style="color:#dc2626">
+                  <rect x="3" y="4" width="18" height="14" rx="2" />
+                  <path d="m8 14 3-3 2 2 3-4" />
+                </svg>
+                <h3>Permintaan Revisi Segera</h3><span class="tag rose" id="rk-rev-b">0 Tiket</span>
+              </div>
+              <div id="rk-revisi"></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="hd"><svg width="20" height="20" viewBox="0 0 24 24">
+                <rect x="3" y="4" width="18" height="14" rx="2" />
+                <path d="m8 14 3-3 2 2 3-4" />
+              </svg>
+              <h3>Riwayat Tugas Terakhir</h3><a class="all" href="#" id="rk-lihat" data-act="go" data-p="riwayat">Lihat
+                Semua ›</a>
+            </div>
+            <div class="hist" id="rk-riwayat"></div>
+          </div>
+        </div>
+      </section>
+      <section class="main pb" id="p-bursa" hidden>
+        <div class="bh">
+          <div>
+            <h1>Bursa Tugas Masuk</h1>
+            <p>Tugas terverifikasi untuk jenjang SMA/SMK &amp; Kuliah Semester 1-2 siap dikerjakan.</p>
+          </div>
+          <div class="ctl">
+            <div data-act="notif" style="cursor:pointer"><svg width="16" height="16" viewBox="0 0 24 24"
+                style="color:#1d4ed8">
+                <path d="M13 2 4 14h7l-1 8 9-12h-7z" />
+              </svg>Notifikasi Instan<span class="tg" id="sw-notif"></span></div>
+            <div class="ar" data-act="aturan" style="cursor:pointer"><svg width="16" height="16" viewBox="0 0 24 24">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>Aturan Klaim</div>
+          </div>
+        </div>
+        <div class="stats3">
+          <div class="card sc">
+            <div><small>TUGAS COCOK SPESIALISASI</small><strong><u style="text-decoration:none"
+                  id="bs-n">0</u><span>Antrean Aktif</span></strong><em class="bs-ket" id="bs-n-s"></em></div>
+            <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="3" />
+                <path d="M12 2v3M12 19v3M2 12h3M19 12h3" />
+              </svg></div>
+          </div>
+          <div class="card sc">
+            <div><small>ESTIMASI TOTAL HONOR</small><strong style="color:var(--green)"><span id="bs-honor"
+                  style="font-size:inherit;color:inherit">Rp 0</span></strong><em class="bs-ket" id="bs-honor-s"></em></div>
+            <div class="ic t"><svg width="20" height="20" viewBox="0 0 24 24">
+                <rect x="2" y="6" width="20" height="12" rx="2" />
+                <circle cx="12" cy="12" r="2.5" />
+              </svg></div>
+          </div>
+          <div class="card sc">
+            <div><small>RATA-RATA DEADLINE</small><strong><u style="text-decoration:none" id="bs-dl">-</u><span
+                  id="bs-dl-u">Hari</span></strong><em class="bs-ket" id="bs-dl-s"></em></div>
+            <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg></div>
+          </div>
+        </div>
+        <div class="tasks" id="bursa"></div>
+        <div id="tugasku" hidden></div>
+        <div class="card quota">
+          <div class="ic t" style="border-radius:50%"><svg width="20" height="20" viewBox="0 0 24 24">
+              <rect x="4" y="4" width="16" height="17" rx="2" />
+              <path d="m9 13 2 2 4-4" />
+            </svg></div>
+          <div>
+            <h5 id="bs-kuota-h">Status Kuota</h5>
+            <p id="bs-kuota-s"></p>
+          </div><span class="sl" id="bs-slot">-</span>
+        </div>
+      </section>
+      <section class="main pb" id="p-aktif" hidden>
+        <div class="ah">
+          <div>
+            <div class="eb">RUANG KERJA AKTIF <i></i> <span>SISTEM PENJAMINAN MUTU AKADEMIK</span></div>
+            <h1>Tugas Sedang Dikerjakan</h1><span class="chip2"><span id="tg-badge">0 Tugas Aktif</span></span>
+          </div>
+          <div class="mini">
+            <div class="card">
+              <div class="ic"><svg width="16" height="16" viewBox="0 0 24 24">
+                  <rect x="3" y="6" width="18" height="13" rx="2" />
+                  <circle cx="12" cy="12" r="2.5" />
+                </svg></div>
+              <div>Akumulasi Honor<br>Aktif<b id="tg-honor">Rp 0</b></div>
+            </div>
+            <div class="card iso">
+              <div class="ic"><svg width="16" height="16" viewBox="0 0 24 24">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM9 12l2 2 4-4" />
+                </svg></div>
+              <div>Tugas<br>Selesai<b id="tg-selesai">0</b></div>
+            </div>
+          </div>
+        </div>
+        <div id="tg-list" style="display:flex;flex-direction:column;gap:16px"></div>
+      </section>
+      <section class="main pb" id="p-revisi" hidden>
+        <div class="rv-h">
+          <div>
+            <div class="eb"><i></i>GARANSI AKADEMIK &amp; KEPATUHAN SLA</div>
+            <h1>Permintaan Revisi Klien</h1>
+          </div>
+          <div class="rv-ch"><span class="r"><svg width="15" height="15" viewBox="0 0 24 24">
+                <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4" />
+              </svg><span id="rv-badge">-</span></span><span class="b"><svg width="16" height="16" viewBox="0 0 24 24"
+                style="color:#6b7280">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>Batas Respon: <b id="cd">3 Jam</b></span></div>
+        </div>
+        <div class="pr">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24">
+              <path d="m14 13-8 8M16 5l5 5-3 3-5-5zM9 8l5 5-3 3-5-5zM3 21h8" />
+            </svg></div>
+          <div>
+            <h3>Protokol Garansi EduService (SOP Karyawan Tetap) <span>Terkualifikasi</span></h3>
+            <p>Garansi revisi bebas biaya berlaku penuh sesuai catatan perbaikan klien dan instruksi dosen pengampu
+              matkul. Meliputi perbaikan layout visual, penambahan diagram arsitektur materi, serta perapian slide
+              hingga <b>100% Siap Dipresentasikan</b>.</p>
+          </div>
+          <div class="sm">STANDAR MUTU<b>Tingkat ACC 98.4%</b></div>
+          <a href="#" class="pg" data-act="pedoman">Pedoman Lengkap →</a>
+        </div>
+        <div id="rv-list"></div>
+        <div class="hs">
+          <div>
+            <h2>Riwayat Tiket Revisi Lolos ACC</h2>
+            <p>Arsip penuntasan garansi revisi PPT yang disetujui klien dalam 30 hari terakhir</p>
+          </div><span class="chip2" style="background:#e3f6f1;margin-bottom:6px;font-weight:600"><svg width="16"
+              height="16" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" />
+              <path d="m8 12 3 3 5-6" />
+            </svg><span id="rv-hist-b">0 Tiket</span></span>
+        </div>
+        <div class="tbl">
+          <div class="tr th"><span>TIKET &amp; PESANAN</span><span>KLIEN &amp; KAMPUS</span><span>FOKUS
+              REVISI</span><span>WAKTU PENYELESAIAN</span><span>STATUS ACC KLIEN</span><span
+              style="text-align:right">RATING MUTU</span></div>
+          <div id="rv-hist"></div>
+        </div>
+      </section>
+      <section class="main pb" id="p-riwayat" hidden>
+        <div class="rw-h">
+          <div>
+            <div class="eb">REKAM JEJAK KONSULTAN <i></i> <span>Arsip Tervalidasi</span></div>
+            <h1>Riwayat Pekerjaan &amp; Audit</h1><span class="bchip"><span id="rw-badge">0 Tugas Selesai</span></span>
+          </div>
+          <div class="rw-b"><a href="#" data-act="csv"><svg width="16" height="16" viewBox="0 0 24 24">
+                <path d="M12 3v12M7 11l5 5 5-5M5 21h14" />
+              </svg>Ekspor Rekap CSV</a><a href="#" class="p" data-act="cetak"><svg width="16" height="16"
+                viewBox="0 0 24 24">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM9 12l2 2 4-4" />
+              </svg>Cetak / Simpan PDF</a></div>
+        </div>
+        <div class="kp4" id="rw-stats"></div>
+        <div class="card fb" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><input id="rw-q"
+            class="pfi" style="flex:1;min-width:180px" placeholder="Cari ID pesanan, judul..."
+            oninput="rwRender(1)"><select id="rw-kat" class="pfi" style="width:auto"
+            onchange="rwRender(1)"></select><select id="rw-per" class="pfi" style="width:auto" onchange="rwRender(1)">
+            <option value="0">Semua Periode</option>
+            <option value="30">30 hari</option>
+            <option value="90">90 hari</option>
+          </select>
+          <div class="rs" data-act="rwreset" style="cursor:pointer">Reset Filter</div>
+        </div>
+        <div class="card rt">
+          <div class="rr th"><span>ID &amp;<br>TANGGAL</span><span>JUDUL TUGAS &amp;
+              KLIEN</span><span>KATEGORI</span><span style="text-align:center">HONOR</span><span>STATUS</span></div>
+          <div id="rw"></div>
+          <div class="pg2"><span id="rw-info"></span>
+            <div id="rw-pg" style="display:flex;gap:6px"></div>
+          </div>
+        </div>
+      </section>
+      <section class="main pb" id="p-koleksi" hidden>
+        <div class="kl-h">
+          <div>
+            <h1>Koleksi &amp; Referensi Akademik <span>Khusus Konsultan</span></h1>
+            <p>Bank materi acuan pengerjaan tugas joki kuliah: template PPT siap pakai, dataset &amp; syntax statistik,
+              panduan sitasi, dan arsip referensi terverifikasi.</p>
+          </div>
+          <div class="kl-b"><a href="#" data-act="kelola"><svg width="18" height="18" viewBox="0 0 24 24">
+                <path d="M7 7V4h14v13h-3M3 7h14v13H3z" />
+              </svg>Kelola Kategori / Folder</a><a href="#" class="p" data-act="unggahref"><svg width="18" height="18"
+                viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 8v8M8 12h8" />
+              </svg>Unggah Referensi Baru</a></div>
+        </div>
+        <div class="ks" id="kl-stats"></div>
+        <div class="card sb2">
+          <div style="display:flex;gap:10px;flex-wrap:wrap"><input id="kl-q" class="pfi" style="flex:1;min-width:200px"
+              placeholder="Cari template PPT, syntax, jurnal, format..." oninput="klRender()"><select id="kl-sort"
+              class="pfi" style="width:auto" onchange="klRender()">
+              <option value="baru">Terbaru Ditambahkan</option>
+              <option value="pakai">Paling Sering Dipakai</option>
+              <option value="az">A-Z</option>
+            </select></div>
+          <div class="chs" id="kl-cats" style="flex-wrap:wrap"></div>
+        </div>
+        <div class="kg" id="kol"></div>
+        <div class="bn">
+          <div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" style="color:#1d4ed8">
+              <path d="M7 18a5 5 0 0 1-.5-10A6 6 0 0 1 18 9a4.5 4.5 0 0 1 0 9M12 12v7M9 14l3-3 3 3" />
+            </svg></div>
+          <div>
+            <h5>Punya template atau sintaks baru yang teruji?</h5>
+            <p>Bagikan dengan rekan konsultan EduService untuk meningkatkan rating kontribusi dan bonus bulanan Anda.
+            </p>
+          </div><a href="#" data-act="unggahref"><svg width="16" height="16" viewBox="0 0 24 24">
+              <path d="M12 19V5M6 11l6-6 6 6M5 21h14" />
+            </svg>Kirim Berkas Referensi</a>
+        </div>
+        <div class="kf"><span><svg width="16" height="16" viewBox="0 0 24 24">
+              <path d="M3 12a9 9 0 0 1 15-6l3 3M21 12a9 9 0 0 1-15 6l-3-3" />
+            </svg><b>Semua template dan referensi diperbarui secara berkala sesuai standar kurikulum perguruan tinggi
+              terkini.</b></span></div>
+        <input type="file" id="kl-file" hidden>
+      </section>
+      <section class="main pb" id="p-jadwal" hidden>
+        <div class="jd-h">
+          <div>
+            <div class="eb"><i></i>PORTAL MANDIRI KONSULTAN AKADEMIK</div>
+            <h1>Jadwal &amp; Shift Kerja Konsultan</h1>
+            <p>Kelola jam operasional aktif, jadwal piket pengerjaan tugas kilat (express), ketersediaan standby, dan
+              kalender rotasi shift mingguan.</p>
+          </div>
+          <div class="jd-b"><a href="#" data-act="ajukan" data-j="Tukar Shift"><svg width="18" height="18"
+                viewBox="0 0 24 24">
+                <path d="M4 8h16M16 4l4 4-4 4M20 16H4M8 12l-4 4 4 4" />
+              </svg>Ajukan Tukar Shift</a><a href="#" class="p" data-act="ajukan" data-j="Standby / Ketersediaan"><svg
+                width="18" height="18" viewBox="0 0 24 24">
+                <path d="M4 7h10M18 7h2M4 12h4M12 12h8M4 17h12M20 17h0" />
+                <circle cx="16" cy="7" r="2" />
+                <circle cx="10" cy="12" r="2" />
+                <circle cx="18" cy="17" r="2" />
+              </svg>Atur Ketersediaan / Standby</a></div>
+        </div>
+        <div class="js">
+          <div class="card">
+            <div class="tp2"><span>SHIFT<br>HARI INI</span><span class="pp" id="jd-st">-</span></div>
+            <h3 id="jd-nama">-</h3>
+            <div class="sm2" id="jd-jam">-</div>
+            <div class="ft2"><span style="font-weight:600;color:#4b5563" id="jd-today">-</span><b id="jd-ket">-</b>
+            </div>
+          </div>
+          <div class="card">
+            <div class="tp2"><span>TARGET<br>JAM</span></div>
+            <div class="big2"><u style="text-decoration:none" id="jd-jam-n">0</u> <span id="jd-jam-t"></span></div>
+            <div class="pb2"><i id="jd-bar" style="width:0"></i></div>
+            <div class="ft2" style="border:0"><span style="font-weight:600;color:#4b5563" id="jd-jam-s"></span><span
+                class="bl" id="jd-track">&#8599; Minggu ini</span></div>
+          </div>
+          <div class="card">
+            <div class="tp2"><span>TUGAS KILAT</span><span class="pp a">SLA 6 Jam</span></div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:14px">
+              <div>
+                <div style="font-size:17px;font-weight:600" id="jd-kilat">-</div>
+                <div class="sm2" style="margin-top:4px" id="jd-kilat-s">-</div>
+              </div><span class="tgl" data-tog="kilat" style="cursor:pointer"></span>
+            </div>
+            <div class="ft2" style="border:0;padding-top:0"><b id="jd-kilat-f">&#9889; Insentif Kilat</b><span
+                style="color:#4b5563;font-weight:500">Ketuk saklar untuk ubah</span></div>
+          </div>
+          <div class="card">
+            <div class="tp2"><span>BEBAN KUOTA</span><span class="pp t" id="jd-beban">-</span></div>
+            <div class="big2"><u style="text-decoration:none" id="jd-kuota">0 / 5</u> <span>Slot Terpakai</span></div>
+            <div class="pb2"><i id="jd-kbar" style="width:0"></i></div>
+            <div class="ft2" style="border:0"><span style="color:#4b5563;font-weight:500" id="jd-kslot">-</span><span
+                class="bl">Bursa Terbuka</span></div>
+          </div>
+        </div>
+        <div class="card cal">
+          <div class="cb1">
+            <div>
+              <div class="wk2" style="display:flex"><span data-act="wk" data-d="-1"
+                  style="cursor:pointer">&#8249;</span><span id="jd-rentang">-</span><span data-act="wk" data-d="1"
+                  style="cursor:pointer">&#8250;</span></div><span class="mg" data-act="wk" data-d="0"
+                style="cursor:pointer">Minggu Ini</span>
+            </div>
+            <div id="jd-filter"></div>
+          </div>
+          <div class="dy" id="wk"></div>
+        </div>
+        <div class="bt2c">
+          <div class="card">
+            <div class="pk1">
+              <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="3" />
+                  <circle cx="12" cy="4" r="1.5" />
+                  <circle cx="5" cy="16" r="1.5" />
+                  <circle cx="19" cy="16" r="1.5" />
+                </svg></div>
+              <div>
+                <h3>Piket Tim Tugas Kilat Hari Ini</h3>
+                <p>Rekan konsultan piket express &amp; ketersediaan alokasi</p>
+              </div><span class="pp" id="jd-piket-b">0 Aktif</span>
+            </div>
+            <div id="jd-piket"></div>
+            
+          </div>
+          <div class="card" style="padding-bottom:40px">
+            <div class="rh">
+              <h3>Riwayat &amp; Pengajuan Shift</h3><a href="#" id="jd-arsip" data-act="arsip">Lihat Arsip</a>
+            </div>
+            <div id="jd-riw"></div>
+          </div>
+        </div>
+      </section>
+      <section class="main pb" id="p-profil" hidden style="padding-top:6px">
+        <div class="pf-t">
+          <div>
+            <h1>Pengaturan Profil &amp; Spesialisasi</h1>
+            <p>Kelola identitas, bidang tugas, kuota order, dan keamanan akun Anda.</p>
+          </div>
+          <div id="pf-aksi" style="display:none"><a href="#" data-act="pfbatal">Batal</a><a href="#" class="p" data-act="pfsimpan"><svg width="16"
+                height="16" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <path d="m8 12 3 3 5-6" />
+              </svg>Simpan Pembaruan</a></div>
+        </div>
+        <div class="card pf-id">
+          <div class="pf-av" id="pf-avbox" data-act="fotoadd" title="Klik untuk ganti foto profil"
+            style="cursor:pointer"><span id="pf-av">DP</span><i><svg width="10" height="10" viewBox="0 0 24 24">
+                <rect x="3" y="7" width="18" height="13" rx="2" />
+                <circle cx="12" cy="13" r="3" />
+              </svg></i></div>
+          <div>
+            <h2><u style="text-decoration:none" id="pf-h-nama">-</u> <span id="pf-h-nik">-</span></h2>
+            <p><span id="pf-h-sub">-</span></p>
+          </div>
+          <div class="pf-k"><span id="pf-s1"></span><span id="pf-s2"></span></div>
+        </div>
+        <div class="pf-tabs"><a href="#" class="on" onclick="return pfTab(this,'pf-ident')"><svg width="16" height="16"
+              viewBox="0 0 24 24">
+              <rect x="3" y="7" width="18" height="13" rx="2" />
+              <path d="M9 7V4h6v3" />
+            </svg>Profil &amp; Keahlian</a><a href="#" onclick="return pfTab(this,'pf-pref')"><svg width="16"
+              height="16" viewBox="0 0 24 24">
+              <path d="M4 7h10M18 7h2M4 12h4M12 12h8M4 17h12" />
+            </svg>Preferensi &amp; Notifikasi</a><a href="#" onclick="return pfTab(this,'pf-bank')"><svg width="16"
+              height="16" viewBox="0 0 24 24">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>Rekening &amp; Keamanan</a></div>
+        <div class="pf-g">
+          <div style="display:flex;flex-direction:column;gap:16px">
+            <div class="card pf-c" id="pf-ident">
+              <h3><svg width="18" height="18" viewBox="0 0 24 24">
+                  <rect x="2" y="5" width="20" height="14" rx="2" />
+                  <circle cx="9" cy="11" r="2" />
+                  <path d="M14 10h5M14 14h4M6 16c.5-1.2 1.6-1.6 3-1.6s2.5.4 3 1.6" />
+                </svg>Data Identitas &amp; Akademik</h3>
+              <div class="fg2">
+                <div>
+                  <div class="fl2">NAMA &amp; GELAR RESMI</div><input class="pfi" id="pf-nama" style="font-weight:600">
+                </div>
+                <div>
+                  <div class="fl2">ID AKUN</div><input class="pfi" id="pf-id" readonly>
+                </div>
+                <div>
+                  <div class="fl2">WHATSAPP DARURAT</div><label class="pfi"><svg width="16" height="16"
+                      viewBox="0 0 24 24">
+                      <path
+                        d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" />
+                    </svg><input id="pf-wa" placeholder="+62..."
+                      style="border:0;background:none;font:inherit;width:100%;outline:0"></label>
+                </div>
+                <div>
+                  <div class="fl2">EMAIL KORESPONDENSI</div><label class="pfi"><svg width="16" height="16"
+                      viewBox="0 0 24 24" style="color:#374151">
+                      <rect x="3" y="5" width="18" height="14" rx="2" />
+                      <path d="m3 7 9 6 9-6" />
+                    </svg><input id="pf-email" placeholder="email@..."
+                      style="border:0;background:none;font:inherit;width:100%;outline:0;min-width:0"></label>
+                </div>
+              </div>
+              <div class="fl2" style="margin-top:14px">ALMAMATER &amp; JENJANG PENDIDIKAN</div>
+              <label class="pfi"><svg width="16" height="16" viewBox="0 0 24 24" style="color:#374151">
+                  <path d="m2 9 10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5" />
+                </svg><input id="pf-alma" placeholder="Almamater &amp; jenjang"
+                  style="border:0;background:none;font:inherit;width:100%;outline:0"></label>
+              <div class="fl2" style="margin-top:14px">RINGKASAN KEAHLIAN PROFESIONAL <em>Ringkas</em></div>
+              <textarea class="pfi" style="height:58px" id="pf-ring"></textarea>
+            </div>
+            <div class="card pf-c">
+              <h3 style="margin-bottom:14px">Berkas Sertifikasi &amp; Ijazah<small><svg width="14" height="14"
+                    viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="m8 12 3 3 5-6" />
+                  </svg><span id="pf-sert-n"></span></small></h3>
+              <div class="flr" id="pf-sert"></div><a href="#" data-act="sertadd"
+                style="color:#1d4ed8;font-weight:600;font-size:12px;display:inline-block;margin-top:8px">+ Unggah
+                berkas</a><input type="file" id="pf-sert-f" hidden><input type="file" id="pf-foto-f" accept="image/*"
+                hidden>
+            </div>
+          </div>
+          <div class="card pf-c pf-card2" id="pf-pref">
+            <h3 style="margin-bottom:12px"><svg width="18" height="18" viewBox="0 0 24 24">
+                <path d="M4 7h10M18 7h2M4 12h4M12 12h8M4 17h12" />
+                <circle cx="16" cy="7" r="2" />
+                <circle cx="10" cy="12" r="2" />
+              </svg>Preferensi Alokasi &amp; Notifikasi<em><span id="pf-kap">Kapasitas Aktif: 0/5</span></em></h3>
+            <div class="asg">
+              <div><b><svg width="14" height="14" viewBox="0 0 24 24">
+                    <path d="M13 2 4 14h7l-1 8 9-12h-7z" />
+                  </svg>Auto-Assign Tugas Kilat (6 Jam)</b><small>Otomatis alokasikan tugas darurat sesuai
+                  keahlian.</small></div><input data-ck="c1" type="checkbox" class="sw bg">
+            </div>
+            <div class="fl2" style="margin-top:8px">BATAS KUOTA TUGAS SIMULTAN</div>
+            <select class="pfi" id="pf-kuota" style="height:36px;margin-bottom:10px">
+              <option value="3">3 Tugas Bersamaan</option>
+              <option value="5">5 Tugas Bersamaan</option>
+              <option value="7">7 Tugas Bersamaan</option>
+            </select>
+            <div class="fl2">BIDANG SPESIALISASI <em
+                style="color:#1d4ed8;font-weight:600;font-size:11.5px;cursor:pointer" data-act="spesadd">+Tambah</em>
+            </div>
+            <div class="chp" style="margin-top:6px" id="pf-spes"></div>
+            <div class="pf-sep">
+              <div class="fl2" style="margin:0 0 6px">NOTIFIKASI CEPAT</div>
+              <div class="nf"><svg width="16" height="16" viewBox="0 0 24 24">
+                  <path d="M4 4h16v12H8l-4 4zM8 9h8" />
+                </svg>Notifikasi Pesanan Baru<input data-ck="c2" type="checkbox" class="sw" checked></div>
+              <div class="nf"><svg width="16" height="16" viewBox="0 0 24 24">
+                  <circle cx="12" cy="13" r="8" />
+                  <path d="M12 9v4l2 2M5 3 2 6M19 3l3 3" />
+                </svg>Pengingat Deadline H-2 Jam<input data-ck="c3" type="checkbox" class="sw" checked></div>
+            </div>
+          </div>
+        </div>
+        <div class="pf-b" id="pf-bank">
+          <div class="card pf-c">
+            <h3><svg width="18" height="18" viewBox="0 0 24 24">
+                <rect x="2" y="6" width="20" height="12" rx="2" />
+                <circle cx="12" cy="12" r="2.5" />
+              </svg>Rekening Pencairan Honor<span class="pill2">Payroll Otomatis</span></h3>
+            <div class="bk"><i id="pf-bkjenis">Bank</i>
+              <div id="pf-bankbox"></div><a href="#" data-act="bankubah">Ubah</a>
+            </div>
+            <div class="tk"><a href="#" data-act="tarikhonor">Tarik honor</a><small id="tk-info"></small></div>
+            <div class="nt2"><svg width="14" height="14" viewBox="0 0 24 24">
+                <rect x="4" y="5" width="16" height="16" rx="2" />
+                <path d="M8 3v4M16 3v4M4 10h16" />
+              </svg><span>Cair rutin tiap tgl 10 &amp; 25 setelah garansi revisi tuntas.</span></div>
+          </div>
+          <div class="card pf-c">
+            <h3><svg width="18" height="18" viewBox="0 0 24 24">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>Keamanan &amp; Autentikasi</h3>
+            <div class="a2" id="mfa-row"><span id="mfa-txt">Memeriksa status verifikasi 2 langkah…</span><a href="#"
+                id="mfa-btn" data-act="mfa" style="margin-left:auto;color:#1d4ed8;font-weight:600">-</a></div>
+            <div class="pw"><span>Sandi diperbarui: <b id="pf-sandi-upd" style="color:#111827">-</b></span><a href="#"
+                data-act="sandi"><svg width="14" height="14" viewBox="0 0 24 24">
+                  <circle cx="8" cy="12" r="4" />
+                  <path d="M12 12h9M18 12v3" />
+                </svg>Ganti Sandi</a></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+  <div id="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+  <script src="js/script.js"></script>
+
+</body>
+
+</html>
